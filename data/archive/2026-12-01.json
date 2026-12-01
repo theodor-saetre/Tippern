@@ -1,0 +1,84 @@
+{
+  "generatedAt": "2026-12-01T23:17:30.654Z",
+  "date": "2026-12-01",
+  "fixtures": [
+    {
+      "id": 560668,
+      "label": "COV–IPS",
+      "homeName": "Coventry City FC",
+      "awayName": "Ipswich Town FC",
+      "kickoff": "2026-12-01T20:00:00Z",
+      "competition": "PL",
+      "formH": [
+        {
+          "r": "W",
+          "gf": 3,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 3,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 3,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 3,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 0,
+          "venue": "H"
+        }
+      ],
+      "formA": [
+        {
+          "r": "D",
+          "gf": 2,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 2,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 2,
+          "venue": "A"
+        }
+      ],
+      "odds": null
+    }
+  ],
+  "coupon": {
+    "kombikuponger": [],
+    "dagensKombi": null
+  },
+  "oddsUpdatedAt": "2026-12-01T23:17:30.938Z"
+}
