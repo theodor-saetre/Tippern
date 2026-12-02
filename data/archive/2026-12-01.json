@@ -73,12 +73,32 @@
           "venue": "A"
         }
       ],
-      "odds": null
+      "odds": null,
+      "result": {
+        "home": 2,
+        "away": 0
+      },
+      "outcomes": {
+        "pHome": true,
+        "pDraw": false,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": false,
+        "o15": true,
+        "o25": false,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": false
+      }
     }
   ],
   "coupon": {
     "kombikuponger": [],
     "dagensKombi": null
   },
-  "oddsUpdatedAt": "2026-12-01T23:17:30.938Z"
+  "oddsUpdatedAt": "2026-12-01T23:17:30.938Z",
+  "resultsChecked": true,
+  "resultsCheckedAt": "2026-12-02T08:06:52.398Z"
 }
