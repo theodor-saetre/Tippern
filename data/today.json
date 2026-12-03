@@ -1,37 +1,19 @@
 {
-  "generatedAt": "2026-12-01T23:17:30.654Z",
-  "date": "2026-12-01",
+  "generatedAt": "2026-12-03T04:26:20.834Z",
+  "date": "2026-12-03",
   "fixtures": [
     {
-      "id": 560668,
-      "label": "COV–IPS",
-      "homeName": "Coventry City FC",
-      "awayName": "Ipswich Town FC",
-      "kickoff": "2026-12-01T20:00:00Z",
+      "id": 560662,
+      "label": "TOT–FUL",
+      "homeName": "Tottenham Hotspur FC",
+      "awayName": "Fulham FC",
+      "kickoff": "2026-12-03T20:00:00Z",
       "competition": "PL",
       "formH": [
         {
           "r": "W",
-          "gf": 3,
-          "ga": 1,
-          "venue": "H"
-        },
-        {
-          "r": "L",
-          "gf": 1,
-          "ga": 3,
-          "venue": "A"
-        },
-        {
-          "r": "W",
-          "gf": 3,
-          "ga": 2,
-          "venue": "H"
-        },
-        {
-          "r": "L",
-          "gf": 0,
-          "ga": 3,
+          "gf": 2,
+          "ga": 0,
           "venue": "A"
         },
         {
@@ -39,13 +21,49 @@
           "gf": 2,
           "ga": 0,
           "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 0,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 0,
+          "venue": "A"
         }
       ],
       "formA": [
         {
+          "r": "W",
+          "gf": 1,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
           "r": "D",
-          "gf": 2,
-          "ga": 2,
+          "gf": 1,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
           "venue": "A"
         },
         {
@@ -53,52 +71,254 @@
           "gf": 1,
           "ga": 2,
           "venue": "H"
-        },
-        {
-          "r": "L",
-          "gf": 0,
-          "ga": 2,
-          "venue": "A"
-        },
-        {
-          "r": "D",
-          "gf": 2,
-          "ga": 2,
-          "venue": "H"
-        },
-        {
-          "r": "L",
-          "gf": 0,
-          "ga": 2,
-          "venue": "A"
         }
       ],
-      "odds": null,
-      "result": {
-        "home": 2,
-        "away": 0
+      "odds": {
+        "dcHD": 1.25,
+        "dcAD": 2.22,
+        "pHome": 1.82,
+        "pDraw": 3.98,
+        "pAway": 5,
+        "o15": null,
+        "o25": 1.94,
+        "o35": null,
+        "u35": null,
+        "u45": null,
+        "btts": null
       },
-      "outcomes": {
-        "pHome": true,
-        "pDraw": false,
-        "pAway": false,
-        "dcHD": true,
-        "dcAD": false,
-        "o15": true,
-        "o25": false,
-        "o35": false,
-        "o45": false,
-        "u35": true,
-        "u45": true,
-        "btts": false
-      }
+      "oddsHistory": [],
+      "oddsUnibet": {
+        "bookmaker": "unibet_se",
+        "dcReal": false,
+        "odds": {
+          "dcHD": 1.22,
+          "dcAD": 2.14,
+          "pHome": 1.8,
+          "pDraw": 3.8,
+          "pAway": 4.9,
+          "o15": null,
+          "o25": 1.89,
+          "o35": null,
+          "u35": null,
+          "u45": null,
+          "btts": null
+        },
+        "totals": {
+          "line": 2.5,
+          "over": 1.89,
+          "under": 1.92
+        }
+      },
+      "oddsRef": {
+        "bookmaker": "konsensus",
+        "n": 7,
+        "spread": 0.02218886384186891,
+        "odds": {
+          "pHome": 1.8412924684597927,
+          "pDraw": 3.931708651242343,
+          "pAway": 4.936787391272252
+        },
+        "totals": {
+          "line": 2.5,
+          "over": 1.9549276464144647,
+          "under": 2.0471997577562777
+        }
+      },
+      "combos": [
+        {
+          "key": "1X_u4.5",
+          "result": "1X",
+          "line": 4.5,
+          "over": false,
+          "label": "Tottenham Hotspur FC eller uavgjort + Under 4,5 mål",
+          "bb": "1X og Under 4,5",
+          "p": 0.7060962206413444,
+          "pMarket": 0.6922710142766243,
+          "pModel": null,
+          "edge": 0.019970800567414182,
+          "fairMarket": 1.4445209742674714,
+          "estBB": 1.4011853450394471
+        },
+        {
+          "key": "1X_o1.5",
+          "result": "1X",
+          "line": 1.5,
+          "over": true,
+          "label": "Tottenham Hotspur FC eller uavgjort + Over 1,5 mål",
+          "bb": "1X og Over 1,5",
+          "p": 0.6085637299253835,
+          "pMarket": 0.6251125184199958,
+          "pModel": null,
+          "edge": -0.026473295617947645,
+          "fairMarket": 1.5997120046924538,
+          "estBB": 1.5677177645986047
+        },
+        {
+          "key": "1X_u3.5",
+          "result": "1X",
+          "line": 3.5,
+          "over": false,
+          "label": "Tottenham Hotspur FC eller uavgjort + Under 3,5 mål",
+          "bb": "1X og Under 3,5",
+          "p": 0.5829032476877819,
+          "pMarket": 0.5617373004829079,
+          "pModel": null,
+          "edge": 0.037679440526164676,
+          "fairMarket": 1.7801915577625544,
+          "estBB": 1.7267858110296777
+        }
+      ],
+      "comboFit": {
+        "lambdaH": 1.7500000000000004,
+        "lambdaA": 0.98,
+        "err": 0.006358558732871081,
+        "marketTotal": 2.7300000000000004,
+        "leagueAdj": -0.11637623762376237,
+        "h2hAdj": 0,
+        "refBooks": 7,
+        "refSpread": 0.02218886384186891
+      },
+      "comboPick": {
+        "key": "1X_u4.5",
+        "result": "1X",
+        "line": 4.5,
+        "over": false,
+        "label": "Tottenham Hotspur FC eller uavgjort + Under 4,5 mål",
+        "bb": "1X og Under 4,5",
+        "p": 0.7060962206413444,
+        "pMarket": 0.6922710142766243,
+        "pModel": null,
+        "edge": 0.019970800567414182,
+        "fairMarket": 1.4445209742674714,
+        "estBB": 1.4011853450394471
+      },
+      "comboOver": {
+        "key": "1X_o1.5",
+        "result": "1X",
+        "line": 1.5,
+        "over": true,
+        "label": "Tottenham Hotspur FC eller uavgjort + Over 1,5 mål",
+        "bb": "1X og Over 1,5",
+        "p": 0.6085637299253835,
+        "pMarket": 0.6251125184199958,
+        "pModel": null,
+        "edge": -0.026473295617947645,
+        "fairMarket": 1.5997120046924538,
+        "estBB": 1.5677177645986047
+      },
+      "comboUnder": {
+        "key": "1X_u4.5",
+        "result": "1X",
+        "line": 4.5,
+        "over": false,
+        "label": "Tottenham Hotspur FC eller uavgjort + Under 4,5 mål",
+        "bb": "1X og Under 4,5",
+        "p": 0.7060962206413444,
+        "pMarket": 0.6922710142766243,
+        "pModel": null,
+        "edge": 0.019970800567414182,
+        "fairMarket": 1.4445209742674714,
+        "estBB": 1.4011853450394471
+      },
+      "comboAlts": [
+        {
+          "key": "1X_u4.5",
+          "result": "1X",
+          "line": 4.5,
+          "over": false,
+          "label": "Tottenham Hotspur FC eller uavgjort + Under 4,5 mål",
+          "bb": "1X og Under 4,5",
+          "p": 0.7060962206413444,
+          "pMarket": 0.6922710142766243,
+          "pModel": null,
+          "edge": 0.019970800567414182,
+          "fairMarket": 1.4445209742674714,
+          "estBB": 1.4011853450394471
+        },
+        {
+          "key": "1X_o1.5",
+          "result": "1X",
+          "line": 1.5,
+          "over": true,
+          "label": "Tottenham Hotspur FC eller uavgjort + Over 1,5 mål",
+          "bb": "1X og Over 1,5",
+          "p": 0.6085637299253835,
+          "pMarket": 0.6251125184199958,
+          "pModel": null,
+          "edge": -0.026473295617947645,
+          "fairMarket": 1.5997120046924538,
+          "estBB": 1.5677177645986047
+        },
+        {
+          "key": "1X_u3.5",
+          "result": "1X",
+          "line": 3.5,
+          "over": false,
+          "label": "Tottenham Hotspur FC eller uavgjort + Under 3,5 mål",
+          "bb": "1X og Under 3,5",
+          "p": 0.5829032476877819,
+          "pMarket": 0.5617373004829079,
+          "pModel": null,
+          "edge": 0.037679440526164676,
+          "fairMarket": 1.7801915577625544,
+          "estBB": 1.7267858110296777
+        },
+        {
+          "key": "12_o1.5",
+          "result": "12",
+          "line": 1.5,
+          "over": true,
+          "label": "Tottenham Hotspur FC eller Fulham FC (ikke uavgjort) + Over 1,5 mål",
+          "bb": "12 og Over 1,5",
+          "p": 0.566072459240014,
+          "pMarket": 0.5867364628949513,
+          "pModel": null,
+          "edge": -0.03521854352289833,
+          "fairMarket": 1.70434268745803,
+          "estBB": 1.6702558337088695
+        },
+        {
+          "key": "12_o2.5",
+          "result": "12",
+          "line": 2.5,
+          "over": true,
+          "label": "Tottenham Hotspur FC eller Fulham FC (ikke uavgjort) + Over 2,5 mål",
+          "bb": "12 og Over 2,5",
+          "p": 0.4309934950469253,
+          "pMarket": 0.45555111665282555,
+          "pModel": null,
+          "edge": -0.05390749952790819,
+          "fairMarket": 2.195143340548757,
+          "estBB": 2.151240473737782
+        }
+      ]
     }
   ],
   "coupon": {
-    "kombikuponger": [],
+    "kombikuponger": [
+      {
+        "slot": "21:00",
+        "single": true,
+        "legs": [
+          {
+            "match": "TOT–FUL",
+            "home": "Tottenham Hotspur FC",
+            "away": "Fulham FC",
+            "kickoff": "2026-12-03T20:00:00Z",
+            "key": "1X_u4.5",
+            "result": "1X",
+            "line": 4.5,
+            "over": false,
+            "label": "Tottenham Hotspur FC eller uavgjort + Under 4,5 mål",
+            "bb": "1X og Under 4,5",
+            "p": 0.7060962206413444,
+            "estBB": 1.4011853450394471,
+            "fair": 1.4445209742674714
+          }
+        ]
+      }
+    ],
     "dagensKombi": null
   },
-  "oddsUpdatedAt": "2026-12-01T23:17:30.938Z",
-  "resultsChecked": true,
-  "resultsCheckedAt": "2026-12-02T08:06:52.398Z"
+  "oddsUpdatedAt": "2026-12-03T04:26:21.275Z"
 }
