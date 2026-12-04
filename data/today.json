@@ -1,48 +1,54 @@
 {
-  "generatedAt": "2026-12-03T04:26:20.834Z",
-  "date": "2026-12-03",
+  "generatedAt": "2026-12-04T05:39:14.680Z",
+  "date": "2026-12-04",
   "fixtures": [
     {
-      "id": 560662,
-      "label": "TOT–FUL",
-      "homeName": "Tottenham Hotspur FC",
-      "awayName": "Fulham FC",
-      "kickoff": "2026-12-03T20:00:00Z",
-      "competition": "PL",
+      "id": 564770,
+      "label": "ALA–ESP",
+      "homeName": "Deportivo Alavés",
+      "awayName": "RCD Espanyol de Barcelona",
+      "kickoff": "2026-12-04T20:00:00Z",
+      "competition": "PD",
       "formH": [
         {
-          "r": "W",
-          "gf": 2,
-          "ga": 0,
-          "venue": "A"
-        },
-        {
-          "r": "W",
-          "gf": 2,
-          "ga": 0,
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
           "venue": "H"
         },
         {
           "r": "L",
+          "gf": 1,
+          "ga": 6,
+          "venue": "A"
+        },
+        {
+          "r": "D",
           "gf": 0,
-          "ga": 1,
+          "ga": 0,
           "venue": "A"
         },
         {
           "r": "W",
-          "gf": 2,
-          "ga": 0,
+          "gf": 3,
+          "ga": 1,
           "venue": "H"
         },
         {
           "r": "W",
           "gf": 2,
-          "ga": 0,
+          "ga": 1,
           "venue": "A"
         }
       ],
       "formA": [
         {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
           "r": "W",
           "gf": 1,
           "ga": 0,
@@ -50,37 +56,31 @@
         },
         {
           "r": "D",
-          "gf": 1,
-          "ga": 1,
-          "venue": "A"
-        },
-        {
-          "r": "D",
-          "gf": 1,
-          "ga": 1,
+          "gf": 0,
+          "ga": 0,
           "venue": "H"
         },
         {
-          "r": "D",
+          "r": "W",
           "gf": 1,
-          "ga": 1,
+          "ga": 0,
           "venue": "A"
         },
         {
-          "r": "L",
-          "gf": 1,
-          "ga": 2,
+          "r": "D",
+          "gf": 0,
+          "ga": 0,
           "venue": "H"
         }
       ],
       "odds": {
-        "dcHD": 1.25,
-        "dcAD": 2.22,
-        "pHome": 1.82,
-        "pDraw": 3.98,
-        "pAway": 5,
+        "dcHD": 1.31,
+        "dcAD": 1.99,
+        "pHome": 2.03,
+        "pDraw": 3.7,
+        "pAway": 4.3,
         "o15": null,
-        "o25": 1.94,
+        "o25": 2.17,
         "o35": null,
         "u35": null,
         "u45": null,
@@ -91,13 +91,13 @@
         "bookmaker": "unibet_se",
         "dcReal": false,
         "odds": {
-          "dcHD": 1.22,
-          "dcAD": 2.14,
-          "pHome": 1.8,
-          "pDraw": 3.8,
-          "pAway": 4.9,
+          "dcHD": 1.29,
+          "dcAD": 1.92,
+          "pHome": 2,
+          "pDraw": 3.6,
+          "pAway": 4.1,
           "o15": null,
-          "o25": 1.89,
+          "o25": 2,
           "o35": null,
           "u35": null,
           "u45": null,
@@ -105,23 +105,23 @@
         },
         "totals": {
           "line": 2.5,
-          "over": 1.89,
-          "under": 1.92
+          "over": 2,
+          "under": 1.81
         }
       },
       "oddsRef": {
         "bookmaker": "konsensus",
         "n": 7,
-        "spread": 0.02218886384186891,
+        "spread": 0.013293899049054148,
         "odds": {
-          "pHome": 1.8412924684597927,
-          "pDraw": 3.931708651242343,
-          "pAway": 4.936787391272252
+          "pHome": 2.031862969475207,
+          "pDraw": 3.6429792734544475,
+          "pAway": 4.28558770117969
         },
         "totals": {
           "line": 2.5,
-          "over": 1.9549276464144647,
-          "under": 2.0471997577562777
+          "over": 2.1534569377460415,
+          "under": 1.8669591098512006
         }
       },
       "combos": [
@@ -130,95 +130,95 @@
           "result": "1X",
           "line": 4.5,
           "over": false,
-          "label": "Tottenham Hotspur FC eller uavgjort + Under 4,5 mål",
+          "label": "Deportivo Alavés eller uavgjort + Under 4,5 mål",
           "bb": "1X og Under 4,5",
-          "p": 0.7060962206413444,
-          "pMarket": 0.6922710142766243,
+          "p": 0.689368086560965,
+          "pMarket": 0.689368086560965,
           "pModel": null,
-          "edge": 0.019970800567414182,
-          "fairMarket": 1.4445209742674714,
-          "estBB": 1.4011853450394471
+          "edge": 0,
+          "fairMarket": 1.4506038493726585,
+          "estBB": 1.4070857338914786
         },
         {
           "key": "1X_o1.5",
           "result": "1X",
           "line": 1.5,
           "over": true,
-          "label": "Tottenham Hotspur FC eller uavgjort + Over 1,5 mål",
+          "label": "Deportivo Alavés eller uavgjort + Over 1,5 mål",
           "bb": "1X og Over 1,5",
-          "p": 0.6085637299253835,
-          "pMarket": 0.6251125184199958,
+          "p": 0.5756176166796804,
+          "pMarket": 0.5756176166796804,
           "pModel": null,
-          "edge": -0.026473295617947645,
-          "fairMarket": 1.5997120046924538,
-          "estBB": 1.5677177645986047
+          "edge": 0,
+          "fairMarket": 1.7372644113435463,
+          "estBB": 1.7025191231166752
         },
         {
           "key": "1X_u3.5",
           "result": "1X",
           "line": 3.5,
           "over": false,
-          "label": "Tottenham Hotspur FC eller uavgjort + Under 3,5 mål",
+          "label": "Deportivo Alavés eller uavgjort + Under 3,5 mål",
           "bb": "1X og Under 3,5",
-          "p": 0.5829032476877819,
-          "pMarket": 0.5617373004829079,
+          "p": 0.5746295349660129,
+          "pMarket": 0.5746295349660129,
           "pModel": null,
-          "edge": 0.037679440526164676,
-          "fairMarket": 1.7801915577625544,
-          "estBB": 1.7267858110296777
+          "edge": 0,
+          "fairMarket": 1.7402516563287096,
+          "estBB": 1.6880441066388483
         }
       ],
       "comboFit": {
-        "lambdaH": 1.7500000000000004,
-        "lambdaA": 0.98,
-        "err": 0.006358558732871081,
-        "marketTotal": 2.7300000000000004,
-        "leagueAdj": -0.11637623762376237,
+        "lambdaH": 1.5600000000000003,
+        "lambdaA": 0.99,
+        "err": 0.00745122520805052,
+        "marketTotal": 2.5500000000000003,
+        "leagueAdj": 0,
         "h2hAdj": 0,
         "refBooks": 7,
-        "refSpread": 0.02218886384186891
+        "refSpread": 0.013293899049054148
       },
       "comboPick": {
         "key": "1X_u4.5",
         "result": "1X",
         "line": 4.5,
         "over": false,
-        "label": "Tottenham Hotspur FC eller uavgjort + Under 4,5 mål",
+        "label": "Deportivo Alavés eller uavgjort + Under 4,5 mål",
         "bb": "1X og Under 4,5",
-        "p": 0.7060962206413444,
-        "pMarket": 0.6922710142766243,
+        "p": 0.689368086560965,
+        "pMarket": 0.689368086560965,
         "pModel": null,
-        "edge": 0.019970800567414182,
-        "fairMarket": 1.4445209742674714,
-        "estBB": 1.4011853450394471
+        "edge": 0,
+        "fairMarket": 1.4506038493726585,
+        "estBB": 1.4070857338914786
       },
       "comboOver": {
         "key": "1X_o1.5",
         "result": "1X",
         "line": 1.5,
         "over": true,
-        "label": "Tottenham Hotspur FC eller uavgjort + Over 1,5 mål",
+        "label": "Deportivo Alavés eller uavgjort + Over 1,5 mål",
         "bb": "1X og Over 1,5",
-        "p": 0.6085637299253835,
-        "pMarket": 0.6251125184199958,
+        "p": 0.5756176166796804,
+        "pMarket": 0.5756176166796804,
         "pModel": null,
-        "edge": -0.026473295617947645,
-        "fairMarket": 1.5997120046924538,
-        "estBB": 1.5677177645986047
+        "edge": 0,
+        "fairMarket": 1.7372644113435463,
+        "estBB": 1.7025191231166752
       },
       "comboUnder": {
         "key": "1X_u4.5",
         "result": "1X",
         "line": 4.5,
         "over": false,
-        "label": "Tottenham Hotspur FC eller uavgjort + Under 4,5 mål",
+        "label": "Deportivo Alavés eller uavgjort + Under 4,5 mål",
         "bb": "1X og Under 4,5",
-        "p": 0.7060962206413444,
-        "pMarket": 0.6922710142766243,
+        "p": 0.689368086560965,
+        "pMarket": 0.689368086560965,
         "pModel": null,
-        "edge": 0.019970800567414182,
-        "fairMarket": 1.4445209742674714,
-        "estBB": 1.4011853450394471
+        "edge": 0,
+        "fairMarket": 1.4506038493726585,
+        "estBB": 1.4070857338914786
       },
       "comboAlts": [
         {
@@ -226,70 +226,70 @@
           "result": "1X",
           "line": 4.5,
           "over": false,
-          "label": "Tottenham Hotspur FC eller uavgjort + Under 4,5 mål",
+          "label": "Deportivo Alavés eller uavgjort + Under 4,5 mål",
           "bb": "1X og Under 4,5",
-          "p": 0.7060962206413444,
-          "pMarket": 0.6922710142766243,
+          "p": 0.689368086560965,
+          "pMarket": 0.689368086560965,
           "pModel": null,
-          "edge": 0.019970800567414182,
-          "fairMarket": 1.4445209742674714,
-          "estBB": 1.4011853450394471
+          "edge": 0,
+          "fairMarket": 1.4506038493726585,
+          "estBB": 1.4070857338914786
         },
         {
           "key": "1X_o1.5",
           "result": "1X",
           "line": 1.5,
           "over": true,
-          "label": "Tottenham Hotspur FC eller uavgjort + Over 1,5 mål",
+          "label": "Deportivo Alavés eller uavgjort + Over 1,5 mål",
           "bb": "1X og Over 1,5",
-          "p": 0.6085637299253835,
-          "pMarket": 0.6251125184199958,
+          "p": 0.5756176166796804,
+          "pMarket": 0.5756176166796804,
           "pModel": null,
-          "edge": -0.026473295617947645,
-          "fairMarket": 1.5997120046924538,
-          "estBB": 1.5677177645986047
+          "edge": 0,
+          "fairMarket": 1.7372644113435463,
+          "estBB": 1.7025191231166752
         },
         {
           "key": "1X_u3.5",
           "result": "1X",
           "line": 3.5,
           "over": false,
-          "label": "Tottenham Hotspur FC eller uavgjort + Under 3,5 mål",
+          "label": "Deportivo Alavés eller uavgjort + Under 3,5 mål",
           "bb": "1X og Under 3,5",
-          "p": 0.5829032476877819,
-          "pMarket": 0.5617373004829079,
+          "p": 0.5746295349660129,
+          "pMarket": 0.5746295349660129,
           "pModel": null,
-          "edge": 0.037679440526164676,
-          "fairMarket": 1.7801915577625544,
-          "estBB": 1.7267858110296777
+          "edge": 0,
+          "fairMarket": 1.7402516563287096,
+          "estBB": 1.6880441066388483
         },
         {
           "key": "12_o1.5",
           "result": "12",
           "line": 1.5,
           "over": true,
-          "label": "Tottenham Hotspur FC eller Fulham FC (ikke uavgjort) + Over 1,5 mål",
+          "label": "Deportivo Alavés eller RCD Espanyol de Barcelona (ikke uavgjort) + Over 1,5 mål",
           "bb": "12 og Over 1,5",
-          "p": 0.566072459240014,
-          "pMarket": 0.5867364628949513,
+          "p": 0.5468506508743052,
+          "pMarket": 0.5468506508743052,
           "pModel": null,
-          "edge": -0.03521854352289833,
-          "fairMarket": 1.70434268745803,
-          "estBB": 1.6702558337088695
+          "edge": 0,
+          "fairMarket": 1.8286528477221329,
+          "estBB": 1.7920797907676902
         },
         {
           "key": "12_o2.5",
           "result": "12",
           "line": 2.5,
           "over": true,
-          "label": "Tottenham Hotspur FC eller Fulham FC (ikke uavgjort) + Over 2,5 mål",
+          "label": "Deportivo Alavés eller RCD Espanyol de Barcelona (ikke uavgjort) + Over 2,5 mål",
           "bb": "12 og Over 2,5",
-          "p": 0.4309934950469253,
-          "pMarket": 0.45555111665282555,
+          "p": 0.4135769576142104,
+          "pMarket": 0.4135769576142104,
           "pModel": null,
-          "edge": -0.05390749952790819,
-          "fairMarket": 2.195143340548757,
-          "estBB": 2.151240473737782
+          "edge": 0,
+          "fairMarket": 2.4179296781152204,
+          "estBB": 2.369571084552916
         }
       ]
     }
@@ -301,24 +301,24 @@
         "single": true,
         "legs": [
           {
-            "match": "TOT–FUL",
-            "home": "Tottenham Hotspur FC",
-            "away": "Fulham FC",
-            "kickoff": "2026-12-03T20:00:00Z",
+            "match": "ALA–ESP",
+            "home": "Deportivo Alavés",
+            "away": "RCD Espanyol de Barcelona",
+            "kickoff": "2026-12-04T20:00:00Z",
             "key": "1X_u4.5",
             "result": "1X",
             "line": 4.5,
             "over": false,
-            "label": "Tottenham Hotspur FC eller uavgjort + Under 4,5 mål",
+            "label": "Deportivo Alavés eller uavgjort + Under 4,5 mål",
             "bb": "1X og Under 4,5",
-            "p": 0.7060962206413444,
-            "estBB": 1.4011853450394471,
-            "fair": 1.4445209742674714
+            "p": 0.689368086560965,
+            "estBB": 1.4070857338914786,
+            "fair": 1.4506038493726585
           }
         ]
       }
     ],
     "dagensKombi": null
   },
-  "oddsUpdatedAt": "2026-12-03T04:26:21.275Z"
+  "oddsUpdatedAt": "2026-12-04T05:39:14.977Z"
 }
