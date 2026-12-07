@@ -1,0 +1,338 @@
+{
+  "generatedAt": "2026-12-07T16:28:47.774Z",
+  "date": "2026-12-07",
+  "fixtures": [
+    {
+      "id": 564769,
+      "label": "SEV–MAL",
+      "homeName": "Sevilla FC",
+      "awayName": "Málaga CF",
+      "kickoff": "2026-12-07T20:00:00Z",
+      "competition": "PD",
+      "formH": [
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 0,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 3,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 0,
+          "ga": 0,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 4,
+          "ga": 2,
+          "venue": "A"
+        }
+      ],
+      "formA": [
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 3,
+          "ga": 4,
+          "venue": "H"
+        }
+      ],
+      "odds": {
+        "dcHD": 1.15,
+        "dcAD": 3.12,
+        "pHome": 1.5,
+        "pDraw": 4.9,
+        "pAway": 8.6,
+        "o15": null,
+        "o25": 1.84,
+        "o35": null,
+        "u35": null,
+        "u45": null,
+        "btts": null
+      },
+      "oddsHistory": [],
+      "oddsUnibet": {
+        "bookmaker": "unibet_se",
+        "dcReal": false,
+        "odds": {
+          "dcHD": 1.11,
+          "dcAD": 3.04,
+          "pHome": 1.43,
+          "pDraw": 4.9,
+          "pAway": 8,
+          "o15": null,
+          "o25": 1.73,
+          "o35": null,
+          "u35": null,
+          "u45": null,
+          "btts": null
+        },
+        "totals": {
+          "line": 2.5,
+          "over": 1.73,
+          "under": 2.12
+        }
+      },
+      "oddsRef": {
+        "bookmaker": "konsensus",
+        "n": 7,
+        "spread": 0.029351050333190742,
+        "odds": {
+          "pHome": 1.4881924807135334,
+          "pDraw": 4.947322435747174,
+          "pAway": 7.941905154882072
+        },
+        "totals": {
+          "line": 2.5,
+          "over": 1.822035049038488,
+          "under": 2.2164931424392096
+        }
+      },
+      "combos": [
+        {
+          "key": "1X_o1.5",
+          "result": "1X",
+          "line": 1.5,
+          "over": true,
+          "label": "Sevilla FC eller uavgjort + Over 1,5 mål",
+          "bb": "1X og Over 1,5",
+          "p": 0.7252806110242185,
+          "pMarket": 0.7125582615790238,
+          "pModel": null,
+          "edge": 0.017854469074573664,
+          "fairMarket": 1.403394015506897,
+          "estBB": 1.375326135196759
+        },
+        {
+          "key": "1X_u4.5",
+          "result": "1X",
+          "line": 4.5,
+          "over": false,
+          "label": "Sevilla FC eller uavgjort + Under 4,5 mål",
+          "bb": "1X og Under 4,5",
+          "p": 0.7220098440729789,
+          "pMarket": 0.7348309994365415,
+          "pModel": null,
+          "edge": -0.017447760605355134,
+          "fairMarket": 1.3608571232933648,
+          "estBB": 1.3200314095945638
+        },
+        {
+          "key": "12_o1.5",
+          "result": "12",
+          "line": 1.5,
+          "over": true,
+          "label": "Sevilla FC eller Málaga CF (ikke uavgjort) + Over 1,5 mål",
+          "bb": "12 og Over 1,5",
+          "p": 0.6619197786863399,
+          "pMarket": 0.6470680782719394,
+          "pModel": null,
+          "edge": 0.022952299631382678,
+          "fairMarket": 1.5454324414682934,
+          "estBB": 1.5145237926389274
+        }
+      ],
+      "comboFit": {
+        "lambdaH": 2.109999999999998,
+        "lambdaA": 0.78,
+        "err": 0.009199596675221253,
+        "marketTotal": 2.889999999999998,
+        "leagueAdj": 0.09183471074380163,
+        "h2hAdj": 0,
+        "refBooks": 7,
+        "refSpread": 0.029351050333190742
+      },
+      "comboPick": {
+        "key": "1X_o1.5",
+        "result": "1X",
+        "line": 1.5,
+        "over": true,
+        "label": "Sevilla FC eller uavgjort + Over 1,5 mål",
+        "bb": "1X og Over 1,5",
+        "p": 0.7252806110242185,
+        "pMarket": 0.7125582615790238,
+        "pModel": null,
+        "edge": 0.017854469074573664,
+        "fairMarket": 1.403394015506897,
+        "estBB": 1.375326135196759
+      },
+      "comboOver": {
+        "key": "1X_o1.5",
+        "result": "1X",
+        "line": 1.5,
+        "over": true,
+        "label": "Sevilla FC eller uavgjort + Over 1,5 mål",
+        "bb": "1X og Over 1,5",
+        "p": 0.7252806110242185,
+        "pMarket": 0.7125582615790238,
+        "pModel": null,
+        "edge": 0.017854469074573664,
+        "fairMarket": 1.403394015506897,
+        "estBB": 1.375326135196759
+      },
+      "comboUnder": {
+        "key": "1X_u4.5",
+        "result": "1X",
+        "line": 4.5,
+        "over": false,
+        "label": "Sevilla FC eller uavgjort + Under 4,5 mål",
+        "bb": "1X og Under 4,5",
+        "p": 0.7220098440729789,
+        "pMarket": 0.7348309994365415,
+        "pModel": null,
+        "edge": -0.017447760605355134,
+        "fairMarket": 1.3608571232933648,
+        "estBB": 1.3200314095945638
+      },
+      "comboAlts": [
+        {
+          "key": "1X_o1.5",
+          "result": "1X",
+          "line": 1.5,
+          "over": true,
+          "label": "Sevilla FC eller uavgjort + Over 1,5 mål",
+          "bb": "1X og Over 1,5",
+          "p": 0.7252806110242185,
+          "pMarket": 0.7125582615790238,
+          "pModel": null,
+          "edge": 0.017854469074573664,
+          "fairMarket": 1.403394015506897,
+          "estBB": 1.375326135196759
+        },
+        {
+          "key": "1X_u4.5",
+          "result": "1X",
+          "line": 4.5,
+          "over": false,
+          "label": "Sevilla FC eller uavgjort + Under 4,5 mål",
+          "bb": "1X og Under 4,5",
+          "p": 0.7220098440729789,
+          "pMarket": 0.7348309994365415,
+          "pModel": null,
+          "edge": -0.017447760605355134,
+          "fairMarket": 1.3608571232933648,
+          "estBB": 1.3200314095945638
+        },
+        {
+          "key": "12_o1.5",
+          "result": "12",
+          "line": 1.5,
+          "over": true,
+          "label": "Sevilla FC eller Málaga CF (ikke uavgjort) + Over 1,5 mål",
+          "bb": "12 og Over 1,5",
+          "p": 0.6619197786863399,
+          "pMarket": 0.6470680782719394,
+          "pModel": null,
+          "edge": 0.022952299631382678,
+          "fairMarket": 1.5454324414682934,
+          "estBB": 1.5145237926389274
+        },
+        {
+          "key": "1X_u3.5",
+          "result": "1X",
+          "line": 3.5,
+          "over": false,
+          "label": "Sevilla FC eller uavgjort + Under 3,5 mål",
+          "bb": "1X og Under 3,5",
+          "p": 0.5654800248953705,
+          "pMarket": 0.5834269706680034,
+          "pModel": null,
+          "edge": -0.03076125492121884,
+          "fairMarket": 1.714010579344721,
+          "estBB": 1.6625902619643793
+        },
+        {
+          "key": "12_o2.5",
+          "result": "12",
+          "line": 2.5,
+          "over": true,
+          "label": "Sevilla FC eller Málaga CF (ikke uavgjort) + Over 2,5 mål",
+          "bb": "12 og Over 2,5",
+          "p": 0.525354357133371,
+          "pMarket": 0.5064463134474445,
+          "pModel": null,
+          "edge": 0.03733474444155194,
+          "fairMarket": 1.9745429544009763,
+          "estBB": 1.9350520953129566
+        },
+        {
+          "key": "1X_o2.5",
+          "result": "1X",
+          "line": 2.5,
+          "over": true,
+          "label": "Sevilla FC eller uavgjort + Over 2,5 mål",
+          "bb": "1X og Over 2,5",
+          "p": 0.5047571269247,
+          "pMarket": 0.4854846644218339,
+          "pModel": null,
+          "edge": 0.039697366189347605,
+          "fairMarket": 2.059797298007147,
+          "estBB": 2.018601352047004
+        }
+      ]
+    }
+  ],
+  "coupon": {
+    "kombikuponger": [
+      {
+        "slot": "21:00",
+        "single": true,
+        "legs": [
+          {
+            "match": "SEV–MAL",
+            "home": "Sevilla FC",
+            "away": "Málaga CF",
+            "kickoff": "2026-12-07T20:00:00Z",
+            "key": "1X_o1.5",
+            "result": "1X",
+            "line": 1.5,
+            "over": true,
+            "label": "Sevilla FC eller uavgjort + Over 1,5 mål",
+            "bb": "1X og Over 1,5",
+            "p": 0.7252806110242185,
+            "estBB": 1.375326135196759,
+            "fair": 1.403394015506897
+          }
+        ]
+      }
+    ],
+    "dagensKombi": null
+  },
+  "oddsUpdatedAt": "2026-12-07T16:28:48.226Z"
+}
