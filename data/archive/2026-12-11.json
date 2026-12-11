@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T20:24:09.835Z",
+  "generatedAt": "2026-12-11T21:32:16.795Z",
   "date": "2026-12-11",
   "fixtures": [
     {
@@ -74,13 +74,13 @@
         }
       ],
       "odds": {
-        "dcHD": 1.98,
-        "dcAD": 1.32,
-        "pHome": 4.25,
-        "pDraw": 3.72,
-        "pAway": 2.04,
+        "dcHD": null,
+        "dcAD": null,
+        "pHome": null,
+        "pDraw": null,
+        "pAway": null,
         "o15": null,
-        "o25": 2.02,
+        "o25": null,
         "o35": null,
         "u35": null,
         "u45": null,
@@ -91,234 +91,26 @@
         "bookmaker": "unibet_se",
         "dcReal": false,
         "odds": {
-          "dcHD": 1.94,
-          "dcAD": 1.26,
-          "pHome": 4.2,
-          "pDraw": 3.6,
-          "pAway": 1.93,
+          "dcHD": 1.29,
+          "dcAD": 1.12,
+          "pHome": 5.5,
+          "pDraw": 1.68,
+          "pAway": 3.35,
           "o15": null,
-          "o25": 1.96,
+          "o25": null,
           "o35": null,
           "u35": null,
           "u45": null,
           "btts": null
         },
-        "totals": {
-          "line": 2.5,
-          "over": 1.96,
-          "under": 1.83
-        }
+        "totals": null
       },
-      "oddsRef": {
-        "bookmaker": "konsensus",
-        "n": 7,
-        "spread": 0.018698912618151486,
-        "odds": {
-          "pHome": 4.211426579483678,
-          "pDraw": 3.7186061638935635,
-          "pAway": 2.025797291787233
-        },
-        "totals": {
-          "line": 2.5,
-          "over": 2.036665090898216,
-          "under": 1.9646316913532338
-        }
-      },
-      "combos": [
-        {
-          "key": "X2_u4.5",
-          "result": "X2",
-          "line": 4.5,
-          "over": false,
-          "label": "Sevilla FC eller uavgjort + Under 4,5 mål",
-          "bb": "X2 og Under 4,5",
-          "p": 0.6611809163214533,
-          "pMarket": 0.6744217243897914,
-          "pModel": null,
-          "edge": -0.019632831490293823,
-          "fairMarket": 1.4827517617478705,
-          "estBB": 1.4382692088954343
-        },
-        {
-          "key": "X2_o1.5",
-          "result": "X2",
-          "line": 1.5,
-          "over": true,
-          "label": "Sevilla FC eller uavgjort + Over 1,5 mål",
-          "bb": "X2 og Over 1,5",
-          "p": 0.600360078908995,
-          "pMarket": 0.58597407791433,
-          "pModel": null,
-          "edge": 0.024550575762445792,
-          "fairMarket": 1.7065601324197162,
-          "estBB": 1.6724289297713217
-        },
-        {
-          "key": "12_o1.5",
-          "result": "12",
-          "line": 1.5,
-          "over": true,
-          "label": "Elche CF eller Sevilla FC (ikke uavgjort) + Over 1,5 mål",
-          "bb": "12 og Over 1,5",
-          "p": 0.5832641199299886,
-          "pMarket": 0.5640602920573411,
-          "pModel": null,
-          "edge": 0.03404570068671897,
-          "fairMarket": 1.7728601252050946,
-          "estBB": 1.7374029227009926
-        }
-      ],
-      "comboFit": {
-        "lambdaH": 1.04,
-        "lambdaA": 1.6100000000000003,
-        "err": 0.006880048956346386,
-        "marketTotal": 2.6500000000000004,
-        "leagueAdj": 0.11129508196721312,
-        "h2hAdj": 0,
-        "refBooks": 7,
-        "refSpread": 0.018698912618151486
-      },
-      "comboPick": {
-        "key": "X2_u4.5",
-        "result": "X2",
-        "line": 4.5,
-        "over": false,
-        "label": "Sevilla FC eller uavgjort + Under 4,5 mål",
-        "bb": "X2 og Under 4,5",
-        "p": 0.6611809163214533,
-        "pMarket": 0.6744217243897914,
-        "pModel": null,
-        "edge": -0.019632831490293823,
-        "fairMarket": 1.4827517617478705,
-        "estBB": 1.4382692088954343
-      },
-      "comboOver": {
-        "key": "X2_o1.5",
-        "result": "X2",
-        "line": 1.5,
-        "over": true,
-        "label": "Sevilla FC eller uavgjort + Over 1,5 mål",
-        "bb": "X2 og Over 1,5",
-        "p": 0.600360078908995,
-        "pMarket": 0.58597407791433,
-        "pModel": null,
-        "edge": 0.024550575762445792,
-        "fairMarket": 1.7065601324197162,
-        "estBB": 1.6724289297713217
-      },
-      "comboUnder": {
-        "key": "X2_u4.5",
-        "result": "X2",
-        "line": 4.5,
-        "over": false,
-        "label": "Sevilla FC eller uavgjort + Under 4,5 mål",
-        "bb": "X2 og Under 4,5",
-        "p": 0.6611809163214533,
-        "pMarket": 0.6744217243897914,
-        "pModel": null,
-        "edge": -0.019632831490293823,
-        "fairMarket": 1.4827517617478705,
-        "estBB": 1.4382692088954343
-      },
-      "comboAlts": [
-        {
-          "key": "X2_u4.5",
-          "result": "X2",
-          "line": 4.5,
-          "over": false,
-          "label": "Sevilla FC eller uavgjort + Under 4,5 mål",
-          "bb": "X2 og Under 4,5",
-          "p": 0.6611809163214533,
-          "pMarket": 0.6744217243897914,
-          "pModel": null,
-          "edge": -0.019632831490293823,
-          "fairMarket": 1.4827517617478705,
-          "estBB": 1.4382692088954343
-        },
-        {
-          "key": "X2_o1.5",
-          "result": "X2",
-          "line": 1.5,
-          "over": true,
-          "label": "Sevilla FC eller uavgjort + Over 1,5 mål",
-          "bb": "X2 og Over 1,5",
-          "p": 0.600360078908995,
-          "pMarket": 0.58597407791433,
-          "pModel": null,
-          "edge": 0.024550575762445792,
-          "fairMarket": 1.7065601324197162,
-          "estBB": 1.6724289297713217
-        },
-        {
-          "key": "12_o1.5",
-          "result": "12",
-          "line": 1.5,
-          "over": true,
-          "label": "Elche CF eller Sevilla FC (ikke uavgjort) + Over 1,5 mål",
-          "bb": "12 og Over 1,5",
-          "p": 0.5832641199299886,
-          "pMarket": 0.5640602920573411,
-          "pModel": null,
-          "edge": 0.03404570068671897,
-          "fairMarket": 1.7728601252050946,
-          "estBB": 1.7374029227009926
-        },
-        {
-          "key": "X2_u3.5",
-          "result": "X2",
-          "line": 3.5,
-          "over": false,
-          "label": "Sevilla FC eller uavgjort + Under 3,5 mål",
-          "bb": "X2 og Under 3,5",
-          "p": 0.5341876128134448,
-          "pMarket": 0.5540157950214489,
-          "pModel": null,
-          "edge": -0.03578992221194055,
-          "fairMarket": 1.805002689429251,
-          "estBB": 1.7508526087463734
-        },
-        {
-          "key": "12_o2.5",
-          "result": "12",
-          "line": 2.5,
-          "over": true,
-          "label": "Elche CF eller Sevilla FC (ikke uavgjort) + Over 2,5 mål",
-          "bb": "12 og Over 2,5",
-          "p": 0.45719974380055955,
-          "pMarket": 0.43428460903779625,
-          "pModel": null,
-          "edge": 0.05276524722700682,
-          "fairMarket": 2.3026374391107396,
-          "estBB": 2.2565846903285247
-        }
-      ]
+      "oddsRef": null
     }
   ],
   "coupon": {
-    "kombikuponger": [
-      {
-        "slot": "21:00",
-        "single": true,
-        "legs": [
-          {
-            "match": "ELC–SEV",
-            "home": "Elche CF",
-            "away": "Sevilla FC",
-            "kickoff": "2026-12-11T20:00:00Z",
-            "key": "X2_u4.5",
-            "result": "X2",
-            "line": 4.5,
-            "over": false,
-            "label": "Sevilla FC eller uavgjort + Under 4,5 mål",
-            "bb": "X2 og Under 4,5",
-            "p": 0.6611809163214533,
-            "estBB": 1.4382692088954343,
-            "fair": 1.4827517617478705
-          }
-        ]
-      }
-    ],
+    "kombikuponger": [],
     "dagensKombi": null
   },
-  "oddsUpdatedAt": "2026-12-10T20:24:10.252Z"
+  "oddsUpdatedAt": "2026-12-11T21:32:17.050Z"
 }
