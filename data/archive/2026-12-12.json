@@ -1,0 +1,849 @@
+{
+  "generatedAt": "2026-12-12T20:17:15.793Z",
+  "date": "2026-12-12",
+  "fixtures": [
+    {
+      "id": 560686,
+      "label": "IPS–NEW",
+      "homeName": "Ipswich Town FC",
+      "awayName": "Newcastle United FC",
+      "kickoff": "2026-12-12T15:00:00Z",
+      "competition": "PL",
+      "formH": [
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 2,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 3,
+          "venue": "H"
+        }
+      ],
+      "formA": [
+        {
+          "r": "D",
+          "gf": 2,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 1,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 3,
+          "ga": 0,
+          "venue": "A"
+        }
+      ],
+      "odds": null
+    },
+    {
+      "id": 560690,
+      "label": "LIV–LEE",
+      "homeName": "Liverpool FC",
+      "awayName": "Leeds United FC",
+      "kickoff": "2026-12-12T15:00:00Z",
+      "competition": "PL",
+      "formH": [
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 3,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 0,
+          "ga": 0,
+          "venue": "H"
+        }
+      ],
+      "formA": [
+        {
+          "r": "W",
+          "gf": 4,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 3,
+          "ga": 0,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 0,
+          "ga": 0,
+          "venue": "A"
+        }
+      ],
+      "odds": null
+    },
+    {
+      "id": 560691,
+      "label": "FUL–BRE",
+      "homeName": "Fulham FC",
+      "awayName": "Brentford FC",
+      "kickoff": "2026-12-12T15:00:00Z",
+      "competition": "PL",
+      "formH": [
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 2,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 2,
+          "venue": "H"
+        }
+      ],
+      "formA": [
+        {
+          "r": "W",
+          "gf": 4,
+          "ga": 0,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 4,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 0,
+          "venue": "A"
+        }
+      ],
+      "odds": null
+    },
+    {
+      "id": 560689,
+      "label": "MCI–CHE",
+      "homeName": "Manchester City FC",
+      "awayName": "Chelsea FC",
+      "kickoff": "2026-12-12T17:30:00Z",
+      "competition": "PL",
+      "formH": [
+        {
+          "r": "D",
+          "gf": 2,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 0,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 3,
+          "ga": 3,
+          "venue": "H"
+        }
+      ],
+      "formA": [
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 4,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 2,
+          "ga": 3,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 3,
+          "ga": 0,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 3,
+          "ga": 3,
+          "venue": "A"
+        }
+      ],
+      "odds": null
+    },
+    {
+      "id": 564782,
+      "label": "LEV–ALA",
+      "homeName": "Levante UD",
+      "awayName": "Deportivo Alavés",
+      "kickoff": "2026-12-12T13:00:00Z",
+      "competition": "PD",
+      "formH": [
+        {
+          "r": "D",
+          "gf": 0,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 3,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 3,
+          "ga": 3,
+          "venue": "H"
+        }
+      ],
+      "formA": [
+        {
+          "r": "D",
+          "gf": 0,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 3,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 2,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 3,
+          "ga": 3,
+          "venue": "A"
+        }
+      ],
+      "odds": null
+    },
+    {
+      "id": 564784,
+      "label": "VIL–RAY",
+      "homeName": "Villarreal CF",
+      "awayName": "Rayo Vallecano de Madrid",
+      "kickoff": "2026-12-12T15:15:00Z",
+      "competition": "PD",
+      "formH": [
+        {
+          "r": "W",
+          "gf": 1,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 3,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 4,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 0,
+          "venue": "H"
+        }
+      ],
+      "formA": [
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 1,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 5,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 2,
+          "venue": "A"
+        }
+      ],
+      "odds": null
+    },
+    {
+      "id": 564779,
+      "label": "MAL–FCB",
+      "homeName": "Málaga CF",
+      "awayName": "FC Barcelona",
+      "kickoff": "2026-12-12T17:30:00Z",
+      "competition": "PD",
+      "formH": [
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 3,
+          "ga": 4,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 6,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 6,
+          "venue": "H"
+        }
+      ],
+      "formA": [
+        {
+          "r": "W",
+          "gf": 5,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 4,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 6,
+          "ga": 0,
+          "venue": "A"
+        }
+      ],
+      "odds": null
+    },
+    {
+      "id": 564785,
+      "label": "BET–SAN",
+      "homeName": "Real Betis Balompié",
+      "awayName": "Real Racing Club de Santander",
+      "kickoff": "2026-12-12T20:00:00Z",
+      "competition": "PD",
+      "formH": [
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 6,
+          "ga": 5,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 0,
+          "ga": 0,
+          "venue": "H"
+        }
+      ],
+      "formA": [
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 3,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 3,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 3,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "H"
+        }
+      ],
+      "odds": {
+        "dcHD": 1.18,
+        "dcAD": 3.04,
+        "pHome": 1.5,
+        "pDraw": 5.5,
+        "pAway": 6.8,
+        "o15": null,
+        "o25": null,
+        "o35": 2.04,
+        "u35": 1.96,
+        "u45": null,
+        "btts": null
+      },
+      "oddsHistory": [],
+      "oddsUnibet": {
+        "bookmaker": "unibet_se",
+        "dcReal": false,
+        "odds": {
+          "dcHD": 1.08,
+          "dcAD": 2.61,
+          "pHome": 1.43,
+          "pDraw": 4.4,
+          "pAway": 6.4,
+          "o15": null,
+          "o25": null,
+          "o35": 1.88,
+          "u35": 1.85,
+          "u45": null,
+          "btts": null
+        },
+        "totals": {
+          "line": 3.5,
+          "over": 1.88,
+          "under": 1.85
+        }
+      },
+      "oddsRef": {
+        "bookmaker": "konsensus",
+        "n": 7,
+        "spread": 0.03485155336644974,
+        "odds": {
+          "pHome": 1.5640140618547962,
+          "pDraw": 4.978848498105842,
+          "pAway": 6.259001029715464
+        },
+        "totals": {
+          "line": 3.5,
+          "over": 2.007384612196834,
+          "under": 1.9926695205511127
+        }
+      },
+      "combos": [
+        {
+          "key": "1X_o1.5",
+          "result": "1X",
+          "line": 1.5,
+          "over": true,
+          "label": "Real Betis Balompié eller uavgjort + Over 1,5 mål",
+          "bb": "1X og Over 1,5",
+          "p": 0.7592877825059157,
+          "pMarket": 0.7508071462819894,
+          "pModel": null,
+          "edge": 0.011295358955921708,
+          "fairMarket": 1.3318999492106836,
+          "estBB": 1.30526195022647
+        },
+        {
+          "key": "12_o1.5",
+          "result": "12",
+          "line": 1.5,
+          "over": true,
+          "label": "Real Betis Balompié eller Real Racing Club de Santander (ikke uavgjort) + Over 1,5 mål",
+          "bb": "12 og Over 1,5",
+          "p": 0.7373796274098547,
+          "pMarket": 0.7258475170272312,
+          "pModel": null,
+          "edge": 0.015887786500743628,
+          "fairMarket": 1.377699828878086,
+          "estBB": 1.3501458323005242
+        },
+        {
+          "key": "12_o2.5",
+          "result": "12",
+          "line": 2.5,
+          "over": true,
+          "label": "Real Betis Balompié eller Real Racing Club de Santander (ikke uavgjort) + Over 2,5 mål",
+          "bb": "12 og Over 2,5",
+          "p": 0.6458183166789099,
+          "pMarket": 0.6294584775083234,
+          "pModel": null,
+          "edge": 0.025990338926478618,
+          "fairMarket": 1.5886671412520246,
+          "estBB": 1.556893798426984
+        },
+        {
+          "key": "1X_o2.5",
+          "result": "1X",
+          "line": 2.5,
+          "over": true,
+          "label": "Real Betis Balompié eller uavgjort + Over 2,5 mål",
+          "bb": "1X og Over 2,5",
+          "p": 0.6037875497402713,
+          "pMarket": 0.5871078942552119,
+          "pModel": null,
+          "edge": 0.028409864095284787,
+          "fairMarket": 1.703264442166241,
+          "estBB": 1.6691991533229162
+        }
+      ],
+      "comboFit": {
+        "lambdaH": 2.4599999999999995,
+        "lambdaA": 1.2,
+        "err": 0.0007820669477016108,
+        "marketTotal": 3.6599999999999993,
+        "leagueAdj": 0.11129508196721312,
+        "h2hAdj": 0,
+        "refBooks": 7,
+        "refSpread": 0.03485155336644974
+      },
+      "comboPick": {
+        "key": "1X_o1.5",
+        "result": "1X",
+        "line": 1.5,
+        "over": true,
+        "label": "Real Betis Balompié eller uavgjort + Over 1,5 mål",
+        "bb": "1X og Over 1,5",
+        "p": 0.7592877825059157,
+        "pMarket": 0.7508071462819894,
+        "pModel": null,
+        "edge": 0.011295358955921708,
+        "fairMarket": 1.3318999492106836,
+        "estBB": 1.30526195022647
+      },
+      "comboOver": {
+        "key": "1X_o1.5",
+        "result": "1X",
+        "line": 1.5,
+        "over": true,
+        "label": "Real Betis Balompié eller uavgjort + Over 1,5 mål",
+        "bb": "1X og Over 1,5",
+        "p": 0.7592877825059157,
+        "pMarket": 0.7508071462819894,
+        "pModel": null,
+        "edge": 0.011295358955921708,
+        "fairMarket": 1.3318999492106836,
+        "estBB": 1.30526195022647
+      },
+      "comboUnder": {
+        "key": "1X_u4.5",
+        "result": "1X",
+        "line": 4.5,
+        "over": false,
+        "label": "Real Betis Balompié eller uavgjort + Under 4,5 mål",
+        "bb": "1X og Under 4,5",
+        "p": 0.5642397150938379,
+        "pMarket": 0.5819560991473919,
+        "pModel": null,
+        "edge": -0.030442818761603818,
+        "fairMarket": 1.7183426747568638,
+        "estBB": 1.6667923945141578
+      },
+      "comboAlts": [
+        {
+          "key": "1X_o1.5",
+          "result": "1X",
+          "line": 1.5,
+          "over": true,
+          "label": "Real Betis Balompié eller uavgjort + Over 1,5 mål",
+          "bb": "1X og Over 1,5",
+          "p": 0.7592877825059157,
+          "pMarket": 0.7508071462819894,
+          "pModel": null,
+          "edge": 0.011295358955921708,
+          "fairMarket": 1.3318999492106836,
+          "estBB": 1.30526195022647
+        },
+        {
+          "key": "12_o1.5",
+          "result": "12",
+          "line": 1.5,
+          "over": true,
+          "label": "Real Betis Balompié eller Real Racing Club de Santander (ikke uavgjort) + Over 1,5 mål",
+          "bb": "12 og Over 1,5",
+          "p": 0.7373796274098547,
+          "pMarket": 0.7258475170272312,
+          "pModel": null,
+          "edge": 0.015887786500743628,
+          "fairMarket": 1.377699828878086,
+          "estBB": 1.3501458323005242
+        },
+        {
+          "key": "12_o2.5",
+          "result": "12",
+          "line": 2.5,
+          "over": true,
+          "label": "Real Betis Balompié eller Real Racing Club de Santander (ikke uavgjort) + Over 2,5 mål",
+          "bb": "12 og Over 2,5",
+          "p": 0.6458183166789099,
+          "pMarket": 0.6294584775083234,
+          "pModel": null,
+          "edge": 0.025990338926478618,
+          "fairMarket": 1.5886671412520246,
+          "estBB": 1.556893798426984
+        },
+        {
+          "key": "1X_o2.5",
+          "result": "1X",
+          "line": 2.5,
+          "over": true,
+          "label": "Real Betis Balompié eller uavgjort + Over 2,5 mål",
+          "bb": "1X og Over 2,5",
+          "p": 0.6037875497402713,
+          "pMarket": 0.5871078942552119,
+          "pModel": null,
+          "edge": 0.028409864095284787,
+          "fairMarket": 1.703264442166241,
+          "estBB": 1.6691991533229162
+        },
+        {
+          "key": "1X_u4.5",
+          "result": "1X",
+          "line": 4.5,
+          "over": false,
+          "label": "Real Betis Balompié eller uavgjort + Under 4,5 mål",
+          "bb": "1X og Under 4,5",
+          "p": 0.5642397150938379,
+          "pMarket": 0.5819560991473919,
+          "pModel": null,
+          "edge": -0.030442818761603818,
+          "fairMarket": 1.7183426747568638,
+          "estBB": 1.6667923945141578
+        }
+      ]
+    }
+  ],
+  "coupon": {
+    "kombikuponger": [
+      {
+        "slot": "21:00",
+        "single": true,
+        "legs": [
+          {
+            "match": "BET–SAN",
+            "home": "Real Betis Balompié",
+            "away": "Real Racing Club de Santander",
+            "kickoff": "2026-12-12T20:00:00Z",
+            "key": "1X_o1.5",
+            "result": "1X",
+            "line": 1.5,
+            "over": true,
+            "label": "Real Betis Balompié eller uavgjort + Over 1,5 mål",
+            "bb": "1X og Over 1,5",
+            "p": 0.7592877825059157,
+            "estBB": 1.30526195022647,
+            "fair": 1.3318999492106836
+          }
+        ]
+      }
+    ],
+    "dagensKombi": null
+  },
+  "oddsUpdatedAt": "2026-12-12T20:17:16.319Z"
+}
