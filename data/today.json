@@ -73,7 +73,25 @@
           "venue": "A"
         }
       ],
-      "odds": null
+      "odds": null,
+      "result": {
+        "home": 0,
+        "away": 3
+      },
+      "outcomes": {
+        "pHome": false,
+        "pDraw": false,
+        "pAway": true,
+        "dcHD": false,
+        "dcAD": true,
+        "o15": true,
+        "o25": true,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": false
+      }
     },
     {
       "id": 560690,
@@ -146,7 +164,25 @@
           "venue": "A"
         }
       ],
-      "odds": null
+      "odds": null,
+      "result": {
+        "home": 0,
+        "away": 0
+      },
+      "outcomes": {
+        "pHome": false,
+        "pDraw": true,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": true,
+        "o15": false,
+        "o25": false,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": false
+      }
     },
     {
       "id": 560691,
@@ -219,7 +255,25 @@
           "venue": "A"
         }
       ],
-      "odds": null
+      "odds": null,
+      "result": {
+        "home": 0,
+        "away": 2
+      },
+      "outcomes": {
+        "pHome": false,
+        "pDraw": false,
+        "pAway": true,
+        "dcHD": false,
+        "dcAD": true,
+        "o15": true,
+        "o25": false,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": false
+      }
     },
     {
       "id": 560689,
@@ -292,7 +346,25 @@
           "venue": "A"
         }
       ],
-      "odds": null
+      "odds": null,
+      "result": {
+        "home": 3,
+        "away": 3
+      },
+      "outcomes": {
+        "pHome": false,
+        "pDraw": true,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": true,
+        "o15": true,
+        "o25": true,
+        "o35": true,
+        "o45": true,
+        "u35": false,
+        "u45": false,
+        "btts": true
+      }
     },
     {
       "id": 564782,
@@ -365,7 +437,25 @@
           "venue": "A"
         }
       ],
-      "odds": null
+      "odds": null,
+      "result": {
+        "home": 3,
+        "away": 3
+      },
+      "outcomes": {
+        "pHome": false,
+        "pDraw": true,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": true,
+        "o15": true,
+        "o25": true,
+        "o35": true,
+        "o45": true,
+        "u35": false,
+        "u45": false,
+        "btts": true
+      }
     },
     {
       "id": 564784,
@@ -438,7 +528,25 @@
           "venue": "A"
         }
       ],
-      "odds": null
+      "odds": null,
+      "result": {
+        "home": 2,
+        "away": 0
+      },
+      "outcomes": {
+        "pHome": true,
+        "pDraw": false,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": false,
+        "o15": true,
+        "o25": false,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": false
+      }
     },
     {
       "id": 564779,
@@ -511,7 +619,25 @@
           "venue": "A"
         }
       ],
-      "odds": null
+      "odds": null,
+      "result": {
+        "home": 0,
+        "away": 6
+      },
+      "outcomes": {
+        "pHome": false,
+        "pDraw": false,
+        "pAway": true,
+        "dcHD": false,
+        "dcAD": true,
+        "o15": true,
+        "o25": true,
+        "o35": true,
+        "o45": true,
+        "u35": false,
+        "u45": false,
+        "btts": false
+      }
     },
     {
       "id": 564785,
@@ -648,7 +774,8 @@
           "pModel": null,
           "edge": 0.011295358955921708,
           "fairMarket": 1.3318999492106836,
-          "estBB": 1.30526195022647
+          "estBB": 1.30526195022647,
+          "hit": true
         },
         {
           "key": "12_o1.5",
@@ -662,7 +789,8 @@
           "pModel": null,
           "edge": 0.015887786500743628,
           "fairMarket": 1.377699828878086,
-          "estBB": 1.3501458323005242
+          "estBB": 1.3501458323005242,
+          "hit": false
         },
         {
           "key": "12_o2.5",
@@ -676,7 +804,8 @@
           "pModel": null,
           "edge": 0.025990338926478618,
           "fairMarket": 1.5886671412520246,
-          "estBB": 1.556893798426984
+          "estBB": 1.556893798426984,
+          "hit": false
         },
         {
           "key": "1X_o2.5",
@@ -690,7 +819,8 @@
           "pModel": null,
           "edge": 0.028409864095284787,
           "fairMarket": 1.703264442166241,
-          "estBB": 1.6691991533229162
+          "estBB": 1.6691991533229162,
+          "hit": false
         }
       ],
       "comboFit": {
@@ -715,7 +845,8 @@
         "pModel": null,
         "edge": 0.011295358955921708,
         "fairMarket": 1.3318999492106836,
-        "estBB": 1.30526195022647
+        "estBB": 1.30526195022647,
+        "hit": true
       },
       "comboOver": {
         "key": "1X_o1.5",
@@ -758,7 +889,8 @@
           "pModel": null,
           "edge": 0.011295358955921708,
           "fairMarket": 1.3318999492106836,
-          "estBB": 1.30526195022647
+          "estBB": 1.30526195022647,
+          "hit": true
         },
         {
           "key": "12_o1.5",
@@ -772,7 +904,8 @@
           "pModel": null,
           "edge": 0.015887786500743628,
           "fairMarket": 1.377699828878086,
-          "estBB": 1.3501458323005242
+          "estBB": 1.3501458323005242,
+          "hit": false
         },
         {
           "key": "12_o2.5",
@@ -786,7 +919,8 @@
           "pModel": null,
           "edge": 0.025990338926478618,
           "fairMarket": 1.5886671412520246,
-          "estBB": 1.556893798426984
+          "estBB": 1.556893798426984,
+          "hit": false
         },
         {
           "key": "1X_o2.5",
@@ -800,7 +934,8 @@
           "pModel": null,
           "edge": 0.028409864095284787,
           "fairMarket": 1.703264442166241,
-          "estBB": 1.6691991533229162
+          "estBB": 1.6691991533229162,
+          "hit": false
         },
         {
           "key": "1X_u4.5",
@@ -814,9 +949,28 @@
           "pModel": null,
           "edge": -0.030442818761603818,
           "fairMarket": 1.7183426747568638,
-          "estBB": 1.6667923945141578
+          "estBB": 1.6667923945141578,
+          "hit": true
         }
-      ]
+      ],
+      "result": {
+        "home": 1,
+        "away": 1
+      },
+      "outcomes": {
+        "pHome": false,
+        "pDraw": true,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": true,
+        "o15": true,
+        "o25": false,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": true
+      }
     }
   ],
   "coupon": {
@@ -838,12 +992,16 @@
             "bb": "1X og Over 1,5",
             "p": 0.7592877825059157,
             "estBB": 1.30526195022647,
-            "fair": 1.3318999492106836
+            "fair": 1.3318999492106836,
+            "hit": true
           }
-        ]
+        ],
+        "hit": true
       }
     ],
     "dagensKombi": null
   },
-  "oddsUpdatedAt": "2026-12-12T20:17:16.319Z"
+  "oddsUpdatedAt": "2026-12-12T20:17:16.319Z",
+  "resultsChecked": true,
+  "resultsCheckedAt": "2026-12-13T00:41:35.558Z"
 }
