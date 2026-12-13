@@ -105,7 +105,25 @@
         },
         "totals": null
       },
-      "oddsRef": null
+      "oddsRef": null,
+      "result": {
+        "home": 0,
+        "away": 0
+      },
+      "outcomes": {
+        "pHome": false,
+        "pDraw": true,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": true,
+        "o15": false,
+        "o25": false,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": false
+      }
     }
   ],
   "coupon": {
@@ -113,6 +131,6 @@
     "dagensKombi": null
   },
   "oddsUpdatedAt": "2026-12-11T21:32:17.050Z",
-  "resultsChecked": false,
-  "resultsCheckedAt": "2026-12-13T00:41:21.859Z"
+  "resultsChecked": true,
+  "resultsCheckedAt": "2026-12-13T19:35:46.621Z"
 }
