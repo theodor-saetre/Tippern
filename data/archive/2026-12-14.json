@@ -123,6 +123,24 @@
           "over": 2.8440282083895965,
           "under": 1.5422910536023238
         }
+      },
+      "result": {
+        "home": 2,
+        "away": 0
+      },
+      "outcomes": {
+        "pHome": true,
+        "pDraw": false,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": false,
+        "o15": true,
+        "o25": false,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": false
       }
     },
     {
@@ -246,6 +264,24 @@
           "over": 3.836853342914905,
           "under": 1.3525032418392438
         }
+      },
+      "result": {
+        "home": 1,
+        "away": 1
+      },
+      "outcomes": {
+        "pHome": false,
+        "pDraw": true,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": true,
+        "o15": true,
+        "o25": false,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": true
       }
     }
   ],
@@ -253,5 +289,7 @@
     "kombikuponger": [],
     "dagensKombi": null
   },
-  "oddsUpdatedAt": "2026-12-14T21:47:48.529Z"
+  "oddsUpdatedAt": "2026-12-14T21:47:48.529Z",
+  "resultsChecked": true,
+  "resultsCheckedAt": "2026-12-15T05:46:11.578Z"
 }
