@@ -1,0 +1,136 @@
+{
+  "generatedAt": "2026-12-11T21:32:16.795Z",
+  "date": "2026-12-11",
+  "fixtures": [
+    {
+      "id": 564783,
+      "label": "ELC–SEV",
+      "homeName": "Elche CF",
+      "awayName": "Sevilla FC",
+      "kickoff": "2026-12-11T20:00:00Z",
+      "competition": "PD",
+      "formH": [
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 2,
+          "ga": 3,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 2,
+          "venue": "A"
+        }
+      ],
+      "formA": [
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 3,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 0,
+          "ga": 0,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 4,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 6,
+          "ga": 1,
+          "venue": "H"
+        }
+      ],
+      "odds": {
+        "dcHD": null,
+        "dcAD": null,
+        "pHome": null,
+        "pDraw": null,
+        "pAway": null,
+        "o15": null,
+        "o25": null,
+        "o35": null,
+        "u35": null,
+        "u45": null,
+        "btts": null
+      },
+      "oddsHistory": [],
+      "oddsUnibet": {
+        "bookmaker": "unibet_se",
+        "dcReal": false,
+        "odds": {
+          "dcHD": 1.29,
+          "dcAD": 1.12,
+          "pHome": 5.5,
+          "pDraw": 1.68,
+          "pAway": 3.35,
+          "o15": null,
+          "o25": null,
+          "o35": null,
+          "u35": null,
+          "u45": null,
+          "btts": null
+        },
+        "totals": null
+      },
+      "oddsRef": null,
+      "result": {
+        "home": 0,
+        "away": 0
+      },
+      "outcomes": {
+        "pHome": false,
+        "pDraw": true,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": true,
+        "o15": false,
+        "o25": false,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": false
+      }
+    }
+  ],
+  "coupon": {
+    "kombikuponger": [],
+    "dagensKombi": null
+  },
+  "oddsUpdatedAt": "2026-12-11T21:32:17.050Z",
+  "resultsChecked": true,
+  "resultsCheckedAt": "2026-12-13T19:35:46.621Z"
+}

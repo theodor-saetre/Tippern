@@ -1,0 +1,295 @@
+{
+  "generatedAt": "2026-12-14T21:47:48.017Z",
+  "date": "2026-12-14",
+  "fixtures": [
+    {
+      "id": 560684,
+      "label": "HUL–TOT",
+      "homeName": "Hull City AFC",
+      "awayName": "Tottenham Hotspur FC",
+      "kickoff": "2026-12-14T20:00:00Z",
+      "competition": "PL",
+      "formH": [
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 0,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 3,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 0,
+          "venue": "A"
+        }
+      ],
+      "formA": [
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 0,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "H"
+        }
+      ],
+      "odds": {
+        "dcHD": null,
+        "dcAD": null,
+        "pHome": null,
+        "pDraw": null,
+        "pAway": null,
+        "o15": null,
+        "o25": null,
+        "o35": null,
+        "u35": null,
+        "u45": null,
+        "btts": null
+      },
+      "oddsHistory": [],
+      "oddsUnibet": {
+        "bookmaker": "unibet_se",
+        "dcReal": false,
+        "odds": {
+          "dcHD": 0.97,
+          "dcAD": 21.97,
+          "pHome": 1.01,
+          "pDraw": 25,
+          "pAway": 181,
+          "o15": null,
+          "o25": 3.15,
+          "o35": null,
+          "u35": null,
+          "u45": null,
+          "btts": null
+        },
+        "totals": {
+          "line": 2.5,
+          "over": 3.15,
+          "under": 1.33
+        }
+      },
+      "oddsRef": {
+        "bookmaker": "konsensus",
+        "n": 6,
+        "spread": 0.0732375625113969,
+        "odds": {
+          "pHome": 1.0748262167304714,
+          "pDraw": 18.145975926812646,
+          "pAway": 68.92558681618229
+        },
+        "totals": {
+          "line": 2.5,
+          "over": 2.8440282083895965,
+          "under": 1.5422910536023238
+        }
+      },
+      "result": {
+        "home": 2,
+        "away": 0
+      },
+      "outcomes": {
+        "pHome": true,
+        "pDraw": false,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": false,
+        "o15": true,
+        "o25": false,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": false
+      }
+    },
+    {
+      "id": 564778,
+      "label": "ESP–CEL",
+      "homeName": "RCD Espanyol de Barcelona",
+      "awayName": "RC Celta de Vigo",
+      "kickoff": "2026-12-14T20:00:00Z",
+      "competition": "PD",
+      "formH": [
+        {
+          "r": "W",
+          "gf": 1,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 0,
+          "ga": 0,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 1,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 0,
+          "ga": 0,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 2,
+          "ga": 2,
+          "venue": "A"
+        }
+      ],
+      "formA": [
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 3,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 0,
+          "ga": 0,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 4,
+          "venue": "A"
+        }
+      ],
+      "odds": {
+        "dcHD": null,
+        "dcAD": null,
+        "pHome": null,
+        "pDraw": null,
+        "pAway": null,
+        "o15": 1.89,
+        "o25": 4.8,
+        "o35": null,
+        "u35": null,
+        "u45": null,
+        "btts": null
+      },
+      "oddsHistory": [],
+      "oddsUnibet": {
+        "bookmaker": "unibet_se",
+        "dcReal": false,
+        "odds": {
+          "dcHD": 1.05,
+          "dcAD": 1.11,
+          "pHome": 5.75,
+          "pDraw": 1.28,
+          "pAway": 8.5,
+          "o15": null,
+          "o25": 3.4,
+          "o35": null,
+          "u35": null,
+          "u45": null,
+          "btts": null
+        },
+        "totals": {
+          "line": 2.5,
+          "over": 3.4,
+          "under": 1.29
+        }
+      },
+      "oddsRef": {
+        "bookmaker": "konsensus",
+        "n": 7,
+        "spread": 0.6259700402722848,
+        "odds": {
+          "pHome": 4.468302407476287,
+          "pDraw": 1.4992161751522253,
+          "pAway": 9.158671182713887
+        },
+        "totals": {
+          "line": 2.5,
+          "over": 3.836853342914905,
+          "under": 1.3525032418392438
+        }
+      },
+      "result": {
+        "home": 1,
+        "away": 1
+      },
+      "outcomes": {
+        "pHome": false,
+        "pDraw": true,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": true,
+        "o15": true,
+        "o25": false,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": true
+      }
+    }
+  ],
+  "coupon": {
+    "kombikuponger": [],
+    "dagensKombi": null
+  },
+  "oddsUpdatedAt": "2026-12-14T21:47:48.529Z",
+  "resultsChecked": true,
+  "resultsCheckedAt": "2026-12-15T05:46:11.578Z"
+}

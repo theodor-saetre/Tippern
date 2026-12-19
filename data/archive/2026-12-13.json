@@ -1,0 +1,1364 @@
+{
+  "generatedAt": "2026-12-13T19:38:13.196Z",
+  "date": "2026-12-13",
+  "fixtures": [
+    {
+      "id": 560682,
+      "label": "SUN–NOT",
+      "homeName": "Sunderland AFC",
+      "awayName": "Nottingham Forest FC",
+      "kickoff": "2026-12-13T14:00:00Z",
+      "competition": "PL",
+      "formH": [
+        {
+          "r": "D",
+          "gf": 0,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 1,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 2,
+          "ga": 2,
+          "venue": "H"
+        }
+      ],
+      "formA": [
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 3,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 0,
+          "ga": 0,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 2,
+          "ga": 2,
+          "venue": "A"
+        }
+      ],
+      "odds": null,
+      "result": {
+        "home": 2,
+        "away": 2
+      },
+      "outcomes": {
+        "pHome": false,
+        "pDraw": true,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": true,
+        "o15": true,
+        "o25": true,
+        "o35": true,
+        "o45": false,
+        "u35": false,
+        "u45": true,
+        "btts": true
+      }
+    },
+    {
+      "id": 560685,
+      "label": "BHA–EVE",
+      "homeName": "Brighton & Hove Albion FC",
+      "awayName": "Everton FC",
+      "kickoff": "2026-12-13T14:00:00Z",
+      "competition": "PL",
+      "formH": [
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 0,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 0,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 1,
+          "venue": "H"
+        }
+      ],
+      "formA": [
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 4,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 2,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "A"
+        }
+      ],
+      "odds": null,
+      "result": {
+        "home": 2,
+        "away": 1
+      },
+      "outcomes": {
+        "pHome": true,
+        "pDraw": false,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": false,
+        "o15": true,
+        "o25": true,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": true
+      }
+    },
+    {
+      "id": 560688,
+      "label": "ARS–BOU",
+      "homeName": "Arsenal FC",
+      "awayName": "AFC Bournemouth",
+      "kickoff": "2026-12-13T14:00:00Z",
+      "competition": "PL",
+      "formH": [
+        {
+          "r": "D",
+          "gf": 2,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 2,
+          "ga": 4,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 4,
+          "ga": 1,
+          "venue": "H"
+        }
+      ],
+      "formA": [
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 0,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 0,
+          "ga": 0,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 4,
+          "venue": "A"
+        }
+      ],
+      "odds": null,
+      "result": {
+        "home": 4,
+        "away": 1
+      },
+      "outcomes": {
+        "pHome": true,
+        "pDraw": false,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": false,
+        "o15": true,
+        "o25": true,
+        "o35": true,
+        "o45": true,
+        "u35": false,
+        "u45": false,
+        "btts": true
+      }
+    },
+    {
+      "id": 560687,
+      "label": "COV–AVL",
+      "homeName": "Coventry City FC",
+      "awayName": "Aston Villa FC",
+      "kickoff": "2026-12-13T16:30:00Z",
+      "competition": "PL",
+      "formH": [
+        {
+          "r": "W",
+          "gf": 3,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 3,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 0,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 3,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 6,
+          "venue": "H"
+        }
+      ],
+      "formA": [
+        {
+          "r": "D",
+          "gf": 2,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 3,
+          "ga": 3,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 6,
+          "ga": 0,
+          "venue": "A"
+        }
+      ],
+      "odds": null,
+      "result": {
+        "home": 0,
+        "away": 6
+      },
+      "outcomes": {
+        "pHome": false,
+        "pDraw": false,
+        "pAway": true,
+        "dcHD": false,
+        "dcAD": true,
+        "o15": true,
+        "o25": true,
+        "o35": true,
+        "o45": true,
+        "u35": false,
+        "u45": false,
+        "btts": false
+      }
+    },
+    {
+      "id": 560683,
+      "label": "CRY–MUN",
+      "homeName": "Crystal Palace FC",
+      "awayName": "Manchester United FC",
+      "kickoff": "2026-12-13T19:00:00Z",
+      "competition": "PL",
+      "formH": [
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 3,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 2,
+          "ga": 3,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 2,
+          "ga": 3,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 3,
+          "ga": 3,
+          "venue": "A"
+        }
+      ],
+      "formA": [
+        {
+          "r": "D",
+          "gf": 2,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 4,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 3,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "H"
+        }
+      ],
+      "odds": {
+        "dcHD": null,
+        "dcAD": null,
+        "pHome": null,
+        "pDraw": null,
+        "pAway": null,
+        "o15": null,
+        "o25": 1.55,
+        "o35": 2.38,
+        "u35": 1.54,
+        "u45": null,
+        "btts": null
+      },
+      "oddsHistory": [],
+      "oddsUnibet": {
+        "bookmaker": "unibet_se",
+        "dcReal": false,
+        "odds": {
+          "dcHD": 1.18,
+          "dcAD": 1.89,
+          "pHome": 1.83,
+          "pDraw": 3.3,
+          "pAway": 4.4,
+          "o15": null,
+          "o25": null,
+          "o35": 2.38,
+          "u35": 1.54,
+          "u45": null,
+          "btts": null
+        },
+        "totals": {
+          "line": 3.5,
+          "over": 2.38,
+          "under": 1.54
+        }
+      },
+      "oddsRef": {
+        "bookmaker": "konsensus",
+        "n": 7,
+        "spread": 0.22425914323020618,
+        "odds": {
+          "pHome": 2.0957790165961883,
+          "pDraw": 3.603621104838626,
+          "pAway": 4.075780087435323
+        },
+        "totals": {
+          "line": 3.5,
+          "over": 2.5454545454545454,
+          "under": 1.6470588235294117
+        }
+      },
+      "combos": [
+        {
+          "key": "12_o1.5",
+          "result": "12",
+          "line": 1.5,
+          "over": true,
+          "label": "Crystal Palace FC eller Manchester United FC (ikke uavgjort) + Over 1,5 mål",
+          "bb": "12 og Over 1,5",
+          "p": 0.6210371638876342,
+          "pMarket": 0.6371892785699653,
+          "pModel": null,
+          "edge": -0.02534900574375809,
+          "fairMarket": 1.5693923825025518,
+          "estBB": 1.5380045348525007,
+          "hit": true
+        },
+        {
+          "key": "1X_o1.5",
+          "result": "1X",
+          "line": 1.5,
+          "over": true,
+          "label": "Crystal Palace FC eller uavgjort + Over 1,5 mål",
+          "bb": "1X og Over 1,5",
+          "p": 0.6078314803379222,
+          "pMarket": 0.6184677013256299,
+          "pModel": null,
+          "edge": -0.01719769838410301,
+          "fairMarket": 1.6168993107588157,
+          "estBB": 1.5845613245436394,
+          "hit": true
+        },
+        {
+          "key": "1X_u4.5",
+          "result": "1X",
+          "line": 4.5,
+          "over": false,
+          "label": "Crystal Palace FC eller uavgjort + Under 4,5 mål",
+          "bb": "1X og Under 4,5",
+          "p": 0.606697408998737,
+          "pMarket": 0.591470017674603,
+          "pModel": null,
+          "edge": 0.025744992762272823,
+          "fairMarket": 1.690702774641993,
+          "estBB": 1.6399816914027332,
+          "hit": true
+        }
+      ],
+      "comboFit": {
+        "lambdaH": 1.8400000000000005,
+        "lambdaA": 1.31,
+        "err": 0.014511268312884115,
+        "marketTotal": 3.1500000000000004,
+        "leagueAdj": -0.11485714285714281,
+        "h2hAdj": 0,
+        "refBooks": 7,
+        "refSpread": 0.22425914323020618
+      },
+      "comboPick": {
+        "key": "12_o1.5",
+        "result": "12",
+        "line": 1.5,
+        "over": true,
+        "label": "Crystal Palace FC eller Manchester United FC (ikke uavgjort) + Over 1,5 mål",
+        "bb": "12 og Over 1,5",
+        "p": 0.6210371638876342,
+        "pMarket": 0.6371892785699653,
+        "pModel": null,
+        "edge": -0.02534900574375809,
+        "fairMarket": 1.5693923825025518,
+        "estBB": 1.5380045348525007,
+        "hit": true
+      },
+      "comboOver": {
+        "key": "12_o1.5",
+        "result": "12",
+        "line": 1.5,
+        "over": true,
+        "label": "Crystal Palace FC eller Manchester United FC (ikke uavgjort) + Over 1,5 mål",
+        "bb": "12 og Over 1,5",
+        "p": 0.6210371638876342,
+        "pMarket": 0.6371892785699653,
+        "pModel": null,
+        "edge": -0.02534900574375809,
+        "fairMarket": 1.5693923825025518,
+        "estBB": 1.5380045348525007
+      },
+      "comboUnder": {
+        "key": "1X_u4.5",
+        "result": "1X",
+        "line": 4.5,
+        "over": false,
+        "label": "Crystal Palace FC eller uavgjort + Under 4,5 mål",
+        "bb": "1X og Under 4,5",
+        "p": 0.606697408998737,
+        "pMarket": 0.591470017674603,
+        "pModel": null,
+        "edge": 0.025744992762272823,
+        "fairMarket": 1.690702774641993,
+        "estBB": 1.6399816914027332
+      },
+      "comboAlts": [
+        {
+          "key": "12_o1.5",
+          "result": "12",
+          "line": 1.5,
+          "over": true,
+          "label": "Crystal Palace FC eller Manchester United FC (ikke uavgjort) + Over 1,5 mål",
+          "bb": "12 og Over 1,5",
+          "p": 0.6210371638876342,
+          "pMarket": 0.6371892785699653,
+          "pModel": null,
+          "edge": -0.02534900574375809,
+          "fairMarket": 1.5693923825025518,
+          "estBB": 1.5380045348525007,
+          "hit": true
+        },
+        {
+          "key": "1X_o1.5",
+          "result": "1X",
+          "line": 1.5,
+          "over": true,
+          "label": "Crystal Palace FC eller uavgjort + Over 1,5 mål",
+          "bb": "1X og Over 1,5",
+          "p": 0.6078314803379222,
+          "pMarket": 0.6184677013256299,
+          "pModel": null,
+          "edge": -0.01719769838410301,
+          "fairMarket": 1.6168993107588157,
+          "estBB": 1.5845613245436394,
+          "hit": true
+        },
+        {
+          "key": "1X_u4.5",
+          "result": "1X",
+          "line": 4.5,
+          "over": false,
+          "label": "Crystal Palace FC eller uavgjort + Under 4,5 mål",
+          "bb": "1X og Under 4,5",
+          "p": 0.606697408998737,
+          "pMarket": 0.591470017674603,
+          "pModel": null,
+          "edge": 0.025744992762272823,
+          "fairMarket": 1.690702774641993,
+          "estBB": 1.6399816914027332,
+          "hit": true
+        },
+        {
+          "key": "12_o2.5",
+          "result": "12",
+          "line": 2.5,
+          "over": true,
+          "label": "Crystal Palace FC eller Manchester United FC (ikke uavgjort) + Over 2,5 mål",
+          "bb": "12 og Over 2,5",
+          "p": 0.5072020315478568,
+          "pMarket": 0.5278799216954086,
+          "pModel": null,
+          "edge": -0.039171579174938076,
+          "fairMarket": 1.8943702135672604,
+          "estBB": 1.8564828092959151,
+          "hit": true
+        },
+        {
+          "key": "1X_u3.5",
+          "result": "1X",
+          "line": 3.5,
+          "over": false,
+          "label": "Crystal Palace FC eller uavgjort + Under 3,5 mål",
+          "bb": "1X og Under 3,5",
+          "p": 0.4703797010192156,
+          "pMarket": 0.4504774788012972,
+          "pModel": null,
+          "edge": 0.04418028237699567,
+          "fairMarket": 2.2198668014679903,
+          "estBB": 2.1532707974239504,
+          "hit": true
+        },
+        {
+          "key": "1X_o2.5",
+          "result": "1X",
+          "line": 2.5,
+          "over": true,
+          "label": "Crystal Palace FC eller uavgjort + Over 2,5 mål",
+          "bb": "1X og Over 2,5",
+          "p": 0.41073687210713344,
+          "pMarket": 0.42920903902755736,
+          "pModel": null,
+          "edge": -0.04303769315361017,
+          "fairMarket": 2.329867055609225,
+          "estBB": 2.2832697144970404,
+          "hit": true
+        }
+      ],
+      "result": {
+        "home": 2,
+        "away": 1
+      },
+      "outcomes": {
+        "pHome": true,
+        "pDraw": false,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": false,
+        "o15": true,
+        "o25": true,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": true
+      }
+    },
+    {
+      "id": 564787,
+      "label": "ATL–VAL",
+      "homeName": "Club Atlético de Madrid",
+      "awayName": "Valencia CF",
+      "kickoff": "2026-12-13T13:00:00Z",
+      "competition": "PD",
+      "formH": [
+        {
+          "r": "W",
+          "gf": 3,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 5,
+          "ga": 6,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 2,
+          "ga": 2,
+          "venue": "H"
+        }
+      ],
+      "formA": [
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 3,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 1,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 3,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 2,
+          "ga": 2,
+          "venue": "A"
+        }
+      ],
+      "odds": null,
+      "result": {
+        "home": 2,
+        "away": 2
+      },
+      "outcomes": {
+        "pHome": false,
+        "pDraw": true,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": true,
+        "o15": true,
+        "o25": true,
+        "o35": true,
+        "o45": false,
+        "u35": false,
+        "u45": true,
+        "btts": true
+      }
+    },
+    {
+      "id": 564781,
+      "label": "DEP–ATH",
+      "homeName": "RC Deportivo La Coruña",
+      "awayName": "Athletic Club",
+      "kickoff": "2026-12-13T15:15:00Z",
+      "competition": "PD",
+      "formH": [
+        {
+          "r": "D",
+          "gf": 0,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 3,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 5,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "H"
+        }
+      ],
+      "formA": [
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 4,
+          "ga": 3,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 5,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "A"
+        }
+      ],
+      "odds": null,
+      "result": {
+        "home": 1,
+        "away": 1
+      },
+      "outcomes": {
+        "pHome": false,
+        "pDraw": true,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": true,
+        "o15": true,
+        "o25": false,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": true
+      }
+    },
+    {
+      "id": 564786,
+      "label": "RSO–GET",
+      "homeName": "Real Sociedad de Fútbol",
+      "awayName": "Getafe CF",
+      "kickoff": "2026-12-13T17:30:00Z",
+      "competition": "PD",
+      "formH": [
+        {
+          "r": "L",
+          "gf": 2,
+          "ga": 3,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 2,
+          "ga": 4,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 4,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 3,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 0,
+          "venue": "H"
+        }
+      ],
+      "formA": [
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 3,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 0,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 3,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 2,
+          "venue": "A"
+        }
+      ],
+      "odds": {
+        "dcHD": 0.99,
+        "dcAD": 52.38,
+        "pHome": 1,
+        "pDraw": 100,
+        "pAway": 110,
+        "o15": null,
+        "o25": null,
+        "o35": null,
+        "u35": null,
+        "u45": null,
+        "btts": null
+      },
+      "oddsHistory": [],
+      "oddsUnibet": {
+        "bookmaker": "unibet_se",
+        "dcReal": false,
+        "odds": {
+          "dcHD": null,
+          "dcAD": null,
+          "pHome": null,
+          "pDraw": null,
+          "pAway": null,
+          "o15": null,
+          "o25": 11,
+          "o35": null,
+          "u35": null,
+          "u45": null,
+          "btts": null
+        },
+        "totals": {
+          "line": 2.5,
+          "over": 11,
+          "under": 1.02
+        }
+      },
+      "oddsRef": {
+        "bookmaker": "konsensus",
+        "n": 2,
+        "spread": 0,
+        "odds": {
+          "pHome": 1.063894523326572,
+          "pDraw": 30.852941176470587,
+          "pAway": 36.172413793103445
+        },
+        "totals": {
+          "line": 2.5,
+          "over": 5.761729045999362,
+          "under": 1.2100077493573822
+        }
+      },
+      "result": {
+        "home": 2,
+        "away": 0
+      },
+      "outcomes": {
+        "pHome": true,
+        "pDraw": false,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": false,
+        "o15": true,
+        "o25": false,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": false
+      }
+    },
+    {
+      "id": 564780,
+      "label": "RMA–OSA",
+      "homeName": "Real Madrid CF",
+      "awayName": "CA Osasuna",
+      "kickoff": "2026-12-13T20:00:00Z",
+      "competition": "PD",
+      "formH": [
+        {
+          "r": "W",
+          "gf": 5,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 4,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 4,
+          "ga": 2,
+          "venue": "A"
+        }
+      ],
+      "formA": [
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 1,
+          "ga": 0,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 0,
+          "venue": "H"
+        }
+      ],
+      "odds": {
+        "dcHD": 1.06,
+        "dcAD": 8,
+        "pHome": 1.16,
+        "pDraw": 12,
+        "pAway": 24,
+        "o15": null,
+        "o25": 1.29,
+        "o35": 1.83,
+        "u35": 2.16,
+        "u45": null,
+        "btts": null
+      },
+      "oddsHistory": [],
+      "oddsUnibet": {
+        "bookmaker": "unibet_se",
+        "dcReal": false,
+        "odds": {
+          "dcHD": 1.02,
+          "dcAD": 6.89,
+          "pHome": 1.13,
+          "pDraw": 10.5,
+          "pAway": 20,
+          "o15": null,
+          "o25": null,
+          "o35": 1.7,
+          "u35": 2.15,
+          "u45": null,
+          "btts": null
+        },
+        "totals": {
+          "line": 3.5,
+          "over": 1.7,
+          "under": 2.15
+        }
+      },
+      "oddsRef": {
+        "bookmaker": "konsensus",
+        "n": 7,
+        "spread": 0.03180313179816463,
+        "odds": {
+          "pHome": 1.1684878129201228,
+          "pDraw": 10.303199526224468,
+          "pAway": 21.21529116327673
+        },
+        "totals": {
+          "line": 3.5,
+          "over": 1.8122521343782478,
+          "under": 2.2311448104294205
+        }
+      },
+      "combos": [
+        {
+          "key": "1X_o2.5",
+          "result": "1X",
+          "line": 2.5,
+          "over": true,
+          "label": "Real Madrid CF eller uavgjort + Over 2,5 mål",
+          "bb": "1X og Over 2,5",
+          "p": 0.7397922046027835,
+          "pMarket": 0.7246104002257524,
+          "pModel": null,
+          "edge": 0.020951678822579867,
+          "fairMarket": 1.3800519557660915,
+          "estBB": 1.3524509166507697,
+          "hit": true
+        },
+        {
+          "key": "12_o2.5",
+          "result": "12",
+          "line": 2.5,
+          "over": true,
+          "label": "Real Madrid CF eller CA Osasuna (ikke uavgjort) + Over 2,5 mål",
+          "bb": "12 og Over 2,5",
+          "p": 0.7362035885168112,
+          "pMarket": 0.7214861109495578,
+          "pModel": null,
+          "edge": 0.02039883698922984,
+          "fairMarket": 1.386028067378714,
+          "estBB": 1.3583075060311396,
+          "hit": true
+        }
+      ],
+      "comboFit": {
+        "lambdaH": 3.2600000000000002,
+        "lambdaA": 0.67,
+        "err": 0.005388539316290418,
+        "marketTotal": 3.93,
+        "leagueAdj": 0.10229268292682926,
+        "h2hAdj": 0,
+        "refBooks": 7,
+        "refSpread": 0.03180313179816463
+      },
+      "comboPick": {
+        "key": "1X_o2.5",
+        "result": "1X",
+        "line": 2.5,
+        "over": true,
+        "label": "Real Madrid CF eller uavgjort + Over 2,5 mål",
+        "bb": "1X og Over 2,5",
+        "p": 0.7397922046027835,
+        "pMarket": 0.7246104002257524,
+        "pModel": null,
+        "edge": 0.020951678822579867,
+        "fairMarket": 1.3800519557660915,
+        "estBB": 1.3524509166507697,
+        "hit": true
+      },
+      "comboOver": {
+        "key": "1X_o2.5",
+        "result": "1X",
+        "line": 2.5,
+        "over": true,
+        "label": "Real Madrid CF eller uavgjort + Over 2,5 mål",
+        "bb": "1X og Over 2,5",
+        "p": 0.7397922046027835,
+        "pMarket": 0.7246104002257524,
+        "pModel": null,
+        "edge": 0.020951678822579867,
+        "fairMarket": 1.3800519557660915,
+        "estBB": 1.3524509166507697
+      },
+      "comboUnder": {
+        "key": "1X_u4.5",
+        "result": "1X",
+        "line": 4.5,
+        "over": false,
+        "label": "Real Madrid CF eller uavgjort + Under 4,5 mål",
+        "bb": "1X og Under 4,5",
+        "p": 0.5931245244603941,
+        "pMarket": 0.611807127623683,
+        "pModel": null,
+        "edge": -0.030536753038255426,
+        "fairMarket": 1.6345020429626165,
+        "estBB": 1.585466981673738
+      },
+      "comboAlts": [
+        {
+          "key": "1X_o2.5",
+          "result": "1X",
+          "line": 2.5,
+          "over": true,
+          "label": "Real Madrid CF eller uavgjort + Over 2,5 mål",
+          "bb": "1X og Over 2,5",
+          "p": 0.7397922046027835,
+          "pMarket": 0.7246104002257524,
+          "pModel": null,
+          "edge": 0.020951678822579867,
+          "fairMarket": 1.3800519557660915,
+          "estBB": 1.3524509166507697,
+          "hit": true
+        },
+        {
+          "key": "12_o2.5",
+          "result": "12",
+          "line": 2.5,
+          "over": true,
+          "label": "Real Madrid CF eller CA Osasuna (ikke uavgjort) + Over 2,5 mål",
+          "bb": "12 og Over 2,5",
+          "p": 0.7362035885168112,
+          "pMarket": 0.7214861109495578,
+          "pModel": null,
+          "edge": 0.02039883698922984,
+          "fairMarket": 1.386028067378714,
+          "estBB": 1.3583075060311396,
+          "hit": true
+        },
+        {
+          "key": "1X_u4.5",
+          "result": "1X",
+          "line": 4.5,
+          "over": false,
+          "label": "Real Madrid CF eller uavgjort + Under 4,5 mål",
+          "bb": "1X og Under 4,5",
+          "p": 0.5931245244603941,
+          "pMarket": 0.611807127623683,
+          "pModel": null,
+          "edge": -0.030536753038255426,
+          "fairMarket": 1.6345020429626165,
+          "estBB": 1.585466981673738,
+          "hit": false
+        },
+        {
+          "key": "1X_u3.5",
+          "result": "1X",
+          "line": 3.5,
+          "over": false,
+          "label": "Real Madrid CF eller uavgjort + Under 3,5 mål",
+          "bb": "1X og Under 3,5",
+          "p": 0.4011503744946058,
+          "pMarket": 0.4199291466735146,
+          "pModel": null,
+          "edge": -0.04471890633852316,
+          "fairMarket": 2.3813541115722487,
+          "estBB": 2.309913488225081,
+          "hit": false
+        }
+      ],
+      "result": {
+        "home": 5,
+        "away": 0
+      },
+      "outcomes": {
+        "pHome": true,
+        "pDraw": false,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": false,
+        "o15": true,
+        "o25": true,
+        "o35": true,
+        "o45": true,
+        "u35": false,
+        "u45": false,
+        "btts": false
+      }
+    }
+  ],
+  "coupon": {
+    "kombikuponger": [
+      {
+        "slot": "20:00",
+        "skipped": 0,
+        "legs": [
+          {
+            "match": "CRY–MUN",
+            "home": "Crystal Palace FC",
+            "away": "Manchester United FC",
+            "kickoff": "2026-12-13T19:00:00Z",
+            "key": "12_o1.5",
+            "result": "12",
+            "line": 1.5,
+            "over": true,
+            "label": "Crystal Palace FC eller Manchester United FC (ikke uavgjort) + Over 1,5 mål",
+            "bb": "12 og Over 1,5",
+            "p": 0.6210371638876342,
+            "estBB": 1.5380045348525007,
+            "fair": 1.5693923825025518,
+            "hit": true
+          },
+          {
+            "match": "RMA–OSA",
+            "home": "Real Madrid CF",
+            "away": "CA Osasuna",
+            "kickoff": "2026-12-13T20:00:00Z",
+            "key": "1X_o2.5",
+            "result": "1X",
+            "line": 2.5,
+            "over": true,
+            "label": "Real Madrid CF eller uavgjort + Over 2,5 mål",
+            "bb": "1X og Over 2,5",
+            "p": 0.7397922046027835,
+            "estBB": 1.3524509166507697,
+            "fair": 1.3800519557660915,
+            "hit": true
+          }
+        ],
+        "p": 0.45943845261269306,
+        "estOdds": 2.0800756429743053,
+        "ev": -0.04433326527453263,
+        "hit": true
+      }
+    ],
+    "dagensKombi": null
+  },
+  "oddsUpdatedAt": "2026-12-13T19:38:13.667Z",
+  "resultsChecked": true,
+  "resultsCheckedAt": "2026-12-14T00:14:28.988Z"
+}
