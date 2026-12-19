@@ -69,5 +69,270 @@
       "LIV–MUN: 1X og Over 1,5",
       "OSA–MAL: 1X og Under 4,5"
     ]
+  },
+  {
+    "date": "2026-11-23",
+    "kind": "slot",
+    "slot": "21:00",
+    "legs": 2,
+    "p": 0.3811347072290807,
+    "estOdds": 2.57,
+    "hit": false,
+    "picks": [
+      "BRE–EVE: 1X og Under 4,5",
+      "LEV–ELC: 12 og Over 1,5"
+    ]
+  },
+  {
+    "date": "2026-11-24",
+    "kind": "slot",
+    "slot": "18:45",
+    "legs": 2,
+    "p": 0.5524820661294327,
+    "estOdds": 1.89,
+    "hit": false,
+    "picks": [
+      "FK–LIN: 12 og Over 1,5",
+      "GAL–AVL: 12 og Over 1,5"
+    ]
+  },
+  {
+    "date": "2026-11-24",
+    "kind": "slot",
+    "slot": "21:00",
+    "legs": 4,
+    "p": 0.40037998021958654,
+    "estOdds": 2.74,
+    "hit": false,
+    "picks": [
+      "RMA–PSV: 1X og Over 2,5",
+      "MCI–NAP: 12 og Over 1,5",
+      "SBA–BET: 12 og Over 1,5",
+      "ARS–BVB: 1X og Over 1,5"
+    ]
+  },
+  {
+    "date": "2026-11-24",
+    "kind": "dagens",
+    "slot": "dagens",
+    "legs": 3,
+    "p": 0.363270936491498,
+    "estOdds": 3.04,
+    "hit": false,
+    "picks": [
+      "GAL–AVL: 12 og Over 1,5",
+      "MCI–NAP: 12 og Over 1,5",
+      "FEY–FCP: 12 og Over 1,5"
+    ]
+  },
+  {
+    "date": "2026-11-25",
+    "kind": "slot",
+    "slot": "21:00",
+    "legs": 3,
+    "p": 0.3455044197725387,
+    "estOdds": 2.96,
+    "hit": false,
+    "picks": [
+      "PSG–ROM: 1X og Over 1,5",
+      "BRU–LIV: 12 og Over 1,5",
+      "SHD–FEN: 12 og Over 1,5"
+    ]
+  },
+  {
+    "date": "2026-11-25",
+    "kind": "dagens",
+    "slot": "dagens",
+    "legs": 3,
+    "p": 0.3721945710503417,
+    "estOdds": 2.72,
+    "hit": false,
+    "picks": [
+      "SLP–VIL: 12 og Over 1,5",
+      "PSG–ROM: 1X og Over 1,5",
+      "BRU–LIV: 12 og Over 1,5"
+    ]
+  },
+  {
+    "date": "2026-11-27",
+    "kind": "slot",
+    "slot": "21:00",
+    "legs": 2,
+    "p": 0.40153529751841976,
+    "estOdds": 2.44,
+    "hit": false,
+    "picks": [
+      "LEV–SAN: 12 og Over 1,5",
+      "NOT–CHE: 1X og Under 4,5"
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "kind": "slot",
+    "slot": "16:00",
+    "legs": 3,
+    "p": 0.32238866827227874,
+    "estOdds": 2.84,
+    "hit": false,
+    "picks": [
+      "LEE–COV: 1X og Under 4,5",
+      "MUN–BRE: 12 og Over 1,5",
+      "MAL–ATH: X2 og Under 4,5"
+    ]
+  },
+  {
+    "date": "2026-11-28",
+    "kind": "slot",
+    "slot": "18:30",
+    "legs": 2,
+    "p": 0.4343849115623571,
+    "estOdds": 2.14,
+    "hit": false,
+    "picks": [
+      "ELC–ATL: X2 og Over 1,5",
+      "IPS–AVL: 12 og Over 1,5"
+    ]
+  },
+  {
+    "date": "2026-11-29",
+    "kind": "dagens",
+    "slot": "dagens",
+    "legs": 3,
+    "p": 0.3128767263407717,
+    "estOdds": 3.02,
+    "hit": false,
+    "picks": [
+      "BHA–NEW: 1X og Over 1,5",
+      "SUN–TOT: X2 og Under 4,5",
+      "CRY–HUL: 1X og Under 4,5"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "slot",
+    "slot": "16:00",
+    "legs": 4,
+    "p": 0.2547883039773988,
+    "estOdds": 3.45,
+    "hit": false,
+    "picks": [
+      "LEE–IPS: 1X og Under 4,5",
+      "BOU–HUL: 1X og Over 1,5",
+      "MUN–COV: 1X og Over 1,5",
+      "AVL–CRY: 1X og Over 1,5"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "slot",
+    "slot": "18:30",
+    "legs": 2,
+    "p": 0.4350703893813724,
+    "estOdds": 2.23,
+    "hit": true,
+    "picks": [
+      "VIL–RSO: 12 og Over 1,5",
+      "NOT–BHA: X2 og Under 4,5"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "slot",
+    "slot": "21:00",
+    "legs": 2,
+    "p": 0.5035009058247003,
+    "estOdds": 1.86,
+    "hit": false,
+    "picks": [
+      "FCB–CEL: 12 og Over 1,5",
+      "BRE–MCI: 12 og Over 1,5"
+    ]
+  },
+  {
+    "date": "2026-12-05",
+    "kind": "dagens",
+    "slot": "dagens",
+    "legs": 4,
+    "p": 0.29036558156509734,
+    "estOdds": 3.14,
+    "hit": false,
+    "picks": [
+      "LEE–IPS: 1X og Under 4,5",
+      "BOU–HUL: 1X og Over 1,5",
+      "VIL–RSO: 12 og Over 1,5",
+      "FCB–CEL: 12 og Over 1,5"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "kind": "slot",
+    "slot": "18:45",
+    "legs": 2,
+    "p": 0.5296901460512509,
+    "estOdds": 1.88,
+    "hit": true,
+    "picks": [
+      "VIL–SAB: 12 og Over 2,5",
+      "VIK–FEY: 12 og Over 1,5"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "kind": "slot",
+    "slot": "21:00",
+    "legs": 4,
+    "p": 0.28811515438869734,
+    "estOdds": 3.4,
+    "hit": false,
+    "picks": [
+      "FCB–SLP: 12 og Over 2,5",
+      "ROM–SPO: 1X og Over 1,5",
+      "MUN–RBL: 12 og Over 1,5",
+      "NAP–BRU: 12 og Over 1,5"
+    ]
+  },
+  {
+    "date": "2026-12-08",
+    "kind": "dagens",
+    "slot": "dagens",
+    "legs": 4,
+    "p": 0.2966936103733109,
+    "estOdds": 3.32,
+    "hit": false,
+    "picks": [
+      "VIL–SAB: 12 og Over 2,5",
+      "FCB–SLP: 12 og Over 2,5",
+      "ROM–SPO: 1X og Over 1,5",
+      "MUN–RBL: 12 og Over 1,5"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "slot",
+    "slot": "21:00",
+    "legs": 4,
+    "p": 0.22881149759969371,
+    "estOdds": 4.32,
+    "hit": false,
+    "picks": [
+      "LIV–FCP: 1X og Over 1,5",
+      "PSV–ATL: 12 og Over 1,5",
+      "RCL–FK: 12 og Over 1,5",
+      "VFB–LIL: 12 og Over 1,5"
+    ]
+  },
+  {
+    "date": "2026-12-09",
+    "kind": "dagens",
+    "slot": "dagens",
+    "legs": 3,
+    "p": 0.3292435060446789,
+    "estOdds": 3.01,
+    "hit": false,
+    "picks": [
+      "BVB–INT: 12 og Over 1,5",
+      "PSV–ATL: 12 og Over 1,5",
+      "LIV–FCP: 1X og Over 1,5"
+    ]
   }
 ]
