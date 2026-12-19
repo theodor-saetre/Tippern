@@ -64,6 +64,13 @@ async function main() {
   if (!KEY) throw new Error('Mangler FOOTBALL_DATA_KEY');
 
   const today = new Date().toISOString().slice(0, 10);
+  const todayPath = path.join(__dirname, '..', 'data', 'today.json');
+  const prev = fs.existsSync(todayPath) ? JSON.parse(fs.readFileSync(todayPath, 'utf8')) : null;
+  // Bygges bare én gang pr dag (både daglig-jobben og odds-jobben kaller dette). FORCE_BUILD=true overstyrer.
+  if (prev && String(prev.generatedAt).slice(0, 10) === today && process.env.FORCE_BUILD !== 'true') {
+    console.log('Dagens kamper er allerede bygget.');
+    return;
+  }
   const fixtures = [];
   const formCache = new Map(); // teamId -> form (et lag kan opptre flere ganger i vinduet)
   async function cachedTeamForm(teamId) {
@@ -107,9 +114,16 @@ async function main() {
 
   // `date` er datoen kampene faktisk spilles (kan være frem i tid) — check-results.js bruker den.
   // coupon fylles av fetch-odds.js (kombikuponger + Dagens kupong).
-  const out = { generatedAt: new Date().toISOString(), date: matchDate, fixtures, coupon: {} };
+  // Kamper som har startet beholdes uendret (med tipset fra før avspark) - en sen kjøring skal ikke slette dem.
+  const same = prev && prev.date === matchDate ? prev : null;
+  if (same) {
+    const started = new Map(same.fixtures.filter((f) => new Date(f.kickoff).getTime() <= Date.now())
+      .map((f) => [f.id, { ...f, pickedAt: f.pickedAt || (f.comboPick ? same.generatedAt : undefined) }]));
+    fixtures.forEach((f, i) => { if (started.has(f.id)) fixtures[i] = started.get(f.id); });
+  }
+  const out = { generatedAt: new Date().toISOString(), date: matchDate, fixtures, coupon: (same && same.coupon) || {} };
 
-  fs.writeFileSync(path.join(__dirname, '..', 'data', 'today.json'), JSON.stringify(out, null, 2));
+  fs.writeFileSync(todayPath, JSON.stringify(out, null, 2));
 
   // Permanent arkiv: oppdateres fram til kampdagen, aldri overskrevet av en annen dags kjøring.
   const archiveDir = path.join(__dirname, '..', 'data', 'archive');

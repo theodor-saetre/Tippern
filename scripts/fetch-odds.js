@@ -78,7 +78,8 @@ async function main() {
   const due = db.fixtures.filter((f) => {
     // Også kamper som har odds men mangler referansepriser (oddsRef/oddsUnibet) hentes på nytt - ellers
     // får de aldri kombier hvis de ble hentet av en eldre versjon av scriptet.
-    if (MODE === 'morning') return !f.odds || (!f.oddsRef && !f.oddsUnibet);
+    // Aldri kamper som har startet: da er prisene live-odds, ikke priser før kampen.
+    if (MODE === 'morning') return new Date(f.kickoff).getTime() > now && (!f.odds || (!f.oddsRef && !f.oddsUnibet));
     const mins = (new Date(f.kickoff).getTime() - now) / 60000;
     return mins <= LEAD_MINUTES && mins >= MIN_MINUTES && !f.oddsLocked;
   });
@@ -138,8 +139,9 @@ async function main() {
   const LB = leagueBias();
   for (const f of db.fixtures) {
     if (!f.oddsUnibet && !f.oddsRef) continue;
+    if (new Date(f.kickoff).getTime() <= Date.now()) continue; // spillet fryses ved avspark
     const built = buildCombos(f, { leagueBias: LB });
-    if (built) { f.combos = built.combos; f.comboFit = { ...built.fit, refBooks: built.refBooks, refSpread: built.refSpread }; f.comboPick = built.combos[0] || null; f.comboOver = built.over; f.comboUnder = built.under; f.comboAlts = built.alts; }
+    if (built) { f.combos = built.combos; f.comboFit = { ...built.fit, refBooks: built.refBooks, refSpread: built.refSpread }; f.comboPick = built.combos[0] || null; f.comboOver = built.over; f.comboUnder = built.under; f.comboAlts = built.alts; f.pickedAt = new Date().toISOString(); }
   }
   // Kombikuponger pr avspark-tid + Dagens kupong (lib/coupons.js)
   const cps = buildCoupons(db.fixtures);

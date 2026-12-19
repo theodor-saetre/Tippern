@@ -122,8 +122,6 @@ async function processDay(file, now) {
     if (liveDb.date === day.date) fs.writeFileSync(todayPath, JSON.stringify(day, null, 2));
   }
 
-  // Dagen er ferdig sjekket → legg kombispill og kuponger inn i de varige loggene (combo-history.json, coupon-history.json).
-
   console.log(`${day.date}: ${resolvedCount}/${day.fixtures.length} kamper avklart` +
     (allResolved ? ' — dagen er ferdig sjekket' : ' — noen gjenstår, prøver igjen neste kjøring'));
   return true;
@@ -141,9 +139,10 @@ function drawsInForm(f) {
 
 function appendComboHistory(day) {
   const log = fs.existsSync(COMBO_HISTORY_PATH) ? JSON.parse(fs.readFileSync(COMBO_HISTORY_PATH, 'utf8')) : [];
+  const logged = new Set(log.map((h) => `${h.date}|${h.match}`));
   for (const f of day.fixtures) {
     const c = f.comboPick;
-    if (!c || c.hit == null) continue;
+    if (!c || c.hit == null || logged.has(`${day.date}|${f.label}`)) continue;
     log.push({
       date: day.date, match: f.label, pick: c.label, bb: c.bb,
       p: c.p, estOdds: +c.estBB.toFixed(2), fair: +c.fairMarket.toFixed(2), edge: +(c.edge ?? 0).toFixed(3), hit: c.hit,
@@ -160,10 +159,11 @@ function appendComboHistory(day) {
 
 // Logg over kombikuponger (alle ben må treffe). estOdds er estimert BB-pris, ikke ekte odds.
 const COUPON_HISTORY_PATH = path.join(__dirname, '..', 'data', 'coupon-history.json');
-function appendCouponHistory(day) {
+function appendCouponHistory(day, isValid) {
   const log = fs.existsSync(COUPON_HISTORY_PATH) ? JSON.parse(fs.readFileSync(COUPON_HISTORY_PATH, 'utf8')) : [];
+  const logged = new Set(log.map((h) => `${h.date}|${h.kind}|${h.slot}`));
   const push = (kind, slot, cp) => {
-    if (!cp || cp.single || cp.hit == null) return;
+    if (!cp || cp.single || cp.hit == null || logged.has(`${day.date}|${kind}|${slot}`) || !isValid(cp)) return;
     log.push({
       date: day.date, kind, slot, legs: cp.legs.length, p: cp.p, estOdds: +cp.estOdds.toFixed(2), hit: cp.hit,
       picks: cp.legs.map((l) => `${l.match}: ${l.bb}`),
@@ -174,6 +174,23 @@ function appendCouponHistory(day) {
     push('dagens', 'dagens', day.coupon.dagensKombi);
   }
   fs.writeFileSync(COUPON_HISTORY_PATH, JSON.stringify(log, null, 2));
+}
+
+// Statistikken bygges fra arkivet ved HVER kjøring. Rader som allerede er logget hoppes over, så en
+// dag som har falt ut (feil, avbrutt jobb) hentes inn igjen av seg selv. Bare spill som faktisk lå på
+// siden før kampen logges (tips laget etter avspark telles ikke). En dag logges når alle kamper er avklart, eller etter 3 dager (utsatt kamp).
+const HISTORY_START = '2026-11-21'; // nåværende modell
+function syncHistory(files, now) {
+  const stale = new Date(now - 3 * 24 * 3600 * 1000).toISOString().slice(0, 10);
+  for (const file of files) {
+    const day = JSON.parse(fs.readFileSync(path.join(ARCHIVE_DIR, file), 'utf8'));
+    if (!day.fixtures || day.date < HISTORY_START || !(day.resultsChecked || day.date < stale)) continue;
+    // Tips laget etter avspark (forsinket jobb) holdes utenfor. Eldre filer har ikke pickedAt: da gjelder byggetidspunktet.
+    const preMatch = (f) => new Date(f.pickedAt || day.generatedAt) < new Date(f.kickoff);
+    const valid = new Set(day.fixtures.filter(preMatch).map((f) => f.label));
+    appendComboHistory({ ...day, fixtures: day.fixtures.filter(preMatch) });
+    appendCouponHistory(day, (cp) => cp.legs.every((l) => valid.has(l.match)));
+  }
 }
 
 async function main() {
@@ -190,6 +207,7 @@ async function main() {
   for (const file of files) {
     if (await processDay(file, now)) updated++;
   }
+  syncHistory(files, now);
   console.log(`Ferdig. ${updated} dag(er) oppdatert med resultater.`);
 }
 

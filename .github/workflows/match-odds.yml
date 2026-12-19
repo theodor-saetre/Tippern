@@ -26,6 +26,19 @@ jobs:
         with:
           node-version: '20'
 
+      # GitHub starter ofte den daglige jobben mange timer for sent. Har den ikke kjørt i dag, bygges kampene her.
+      - name: Bygg dagens kamper hvis det ikke er gjort
+        continue-on-error: true   # feiler byggingen, hentes odds og resultater likevel
+        env:
+          FOOTBALL_DATA_KEY: ${{ secrets.FOOTBALL_DATA_KEY }}
+          ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
+        run: |
+          before=$(node -p "require('./data/today.json').generatedAt")
+          node scripts/build-model.js
+          if [ "$before" != "$(node -p "require('./data/today.json').generatedAt")" ]; then
+            ODDS_MODE=morning node scripts/fetch-odds.js
+          fi
+
       - name: Hent odds for kamper i vinduet
         env:
           ODDS_API_KEY: ${{ secrets.ODDS_API_KEY }}
