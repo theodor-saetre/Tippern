@@ -137,7 +137,8 @@
           "pModel": null,
           "edge": -0.016611765664062972,
           "fairMarket": 1.2896835599678924,
-          "estBB": 1.2638898887685346
+          "estBB": 1.2638898887685346,
+          "hit": true
         },
         {
           "key": "1X_u4.5",
@@ -151,7 +152,8 @@
           "pModel": null,
           "edge": 0.02409158764502317,
           "fairMarket": 1.4399516298417236,
-          "estBB": 1.3967530809464719
+          "estBB": 1.3967530809464719,
+          "hit": true
         },
         {
           "key": "12_o1.5",
@@ -165,7 +167,8 @@
           "pModel": null,
           "edge": -0.021319894826633545,
           "fairMarket": 1.3995096209838274,
-          "estBB": 1.3715194285641508
+          "estBB": 1.3715194285641508,
+          "hit": true
         }
       ],
       "comboFit": {
@@ -190,7 +193,8 @@
         "pModel": null,
         "edge": -0.016611765664062972,
         "fairMarket": 1.2896835599678924,
-        "estBB": 1.2638898887685346
+        "estBB": 1.2638898887685346,
+        "hit": true
       },
       "comboOver": {
         "key": "1X_o1.5",
@@ -233,7 +237,8 @@
           "pModel": null,
           "edge": -0.016611765664062972,
           "fairMarket": 1.2896835599678924,
-          "estBB": 1.2638898887685346
+          "estBB": 1.2638898887685346,
+          "hit": true
         },
         {
           "key": "1X_u4.5",
@@ -247,7 +252,8 @@
           "pModel": null,
           "edge": 0.02409158764502317,
           "fairMarket": 1.4399516298417236,
-          "estBB": 1.3967530809464719
+          "estBB": 1.3967530809464719,
+          "hit": true
         },
         {
           "key": "12_o1.5",
@@ -261,7 +267,8 @@
           "pModel": null,
           "edge": -0.021319894826633545,
           "fairMarket": 1.3995096209838274,
-          "estBB": 1.3715194285641508
+          "estBB": 1.3715194285641508,
+          "hit": true
         },
         {
           "key": "12_o2.5",
@@ -275,7 +282,8 @@
           "pModel": null,
           "edge": -0.035047158672292245,
           "fairMarket": 1.7062056051864425,
-          "estBB": 1.6720814930827137
+          "estBB": 1.6720814930827137,
+          "hit": true
         },
         {
           "key": "1X_o2.5",
@@ -289,7 +297,8 @@
           "pModel": null,
           "edge": -0.03695609045789783,
           "fairMarket": 1.7425903765594097,
-          "estBB": 1.7077385690282214
+          "estBB": 1.7077385690282214,
+          "hit": true
         },
         {
           "key": "1X_u3.5",
@@ -303,10 +312,29 @@
           "pModel": null,
           "edge": 0.04067800611335004,
           "fairMarket": 1.9137940261343411,
-          "estBB": 1.856380205350311
+          "estBB": 1.856380205350311,
+          "hit": false
         }
       ],
-      "pickedAt": "2026-12-20T00:14:50.142Z"
+      "pickedAt": "2026-12-20T00:14:50.142Z",
+      "result": {
+        "home": 4,
+        "away": 0
+      },
+      "outcomes": {
+        "pHome": true,
+        "pDraw": false,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": false,
+        "o15": true,
+        "o25": true,
+        "o35": true,
+        "o45": false,
+        "u35": false,
+        "u45": true,
+        "btts": false
+      }
     },
     {
       "id": 560694,
@@ -443,7 +471,8 @@
           "pModel": null,
           "edge": 0.01769482382307408,
           "fairMarket": 1.5279809358804237,
-          "estBB": 1.482141507804011
+          "estBB": 1.482141507804011,
+          "hit": true
         },
         {
           "key": "1X_u3.5",
@@ -457,7 +486,8 @@
           "pModel": null,
           "edge": 0.033604851224669385,
           "fairMarket": 1.8251086433824733,
-          "estBB": 1.770355384080999
+          "estBB": 1.770355384080999,
+          "hit": true
         }
       ],
       "comboFit": {
@@ -482,7 +512,8 @@
         "pModel": null,
         "edge": 0.01769482382307408,
         "fairMarket": 1.5279809358804237,
-        "estBB": 1.482141507804011
+        "estBB": 1.482141507804011,
+        "hit": true
       },
       "comboOver": {
         "key": "1X_o1.5",
@@ -525,7 +556,8 @@
           "pModel": null,
           "edge": 0.01769482382307408,
           "fairMarket": 1.5279809358804237,
-          "estBB": 1.482141507804011
+          "estBB": 1.482141507804011,
+          "hit": true
         },
         {
           "key": "1X_u3.5",
@@ -539,7 +571,8 @@
           "pModel": null,
           "edge": 0.033604851224669385,
           "fairMarket": 1.8251086433824733,
-          "estBB": 1.770355384080999
+          "estBB": 1.770355384080999,
+          "hit": true
         },
         {
           "key": "1X_o1.5",
@@ -553,7 +586,8 @@
           "pModel": null,
           "edge": -0.027509442441394305,
           "fairMarket": 1.8655646378666844,
-          "estBB": 1.8282533451093506
+          "estBB": 1.8282533451093506,
+          "hit": true
         },
         {
           "key": "12_o1.5",
@@ -567,10 +601,29 @@
           "pModel": null,
           "edge": -0.038235912421353824,
           "fairMarket": 1.868261588281258,
-          "estBB": 1.8308963565156329
+          "estBB": 1.8308963565156329,
+          "hit": true
         }
       ],
-      "pickedAt": "2026-12-20T00:14:50.192Z"
+      "pickedAt": "2026-12-20T00:14:50.192Z",
+      "result": {
+        "home": 2,
+        "away": 1
+      },
+      "outcomes": {
+        "pHome": true,
+        "pDraw": false,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": false,
+        "o15": true,
+        "o25": true,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": true
+      }
     },
     {
       "id": 560697,
@@ -707,7 +760,8 @@
           "pModel": null,
           "edge": 0.019057813936707024,
           "fairMarket": 1.6090410200456813,
-          "estBB": 1.5607697894443109
+          "estBB": 1.5607697894443109,
+          "hit": true
         }
       ],
       "comboFit": {
@@ -732,7 +786,8 @@
         "pModel": null,
         "edge": 0.019057813936707024,
         "fairMarket": 1.6090410200456813,
-        "estBB": 1.5607697894443109
+        "estBB": 1.5607697894443109,
+        "hit": true
       },
       "comboOver": {
         "key": "12_o1.5",
@@ -775,7 +830,8 @@
           "pModel": null,
           "edge": 0.019057813936707024,
           "fairMarket": 1.6090410200456813,
-          "estBB": 1.5607697894443109
+          "estBB": 1.5607697894443109,
+          "hit": true
         },
         {
           "key": "1X_u3.5",
@@ -789,7 +845,8 @@
           "pModel": null,
           "edge": 0.035163387030032967,
           "fairMarket": 1.9357467564944737,
-          "estBB": 1.8776743537996394
+          "estBB": 1.8776743537996394,
+          "hit": false
         },
         {
           "key": "12_o1.5",
@@ -803,7 +860,8 @@
           "pModel": null,
           "edge": -0.036485531424570006,
           "fairMarket": 1.8418594260800008,
-          "estBB": 1.8050222375584006
+          "estBB": 1.8050222375584006,
+          "hit": false
         },
         {
           "key": "1X_o1.5",
@@ -817,10 +875,29 @@
           "pModel": null,
           "edge": -0.025212309082523587,
           "fairMarket": 1.9350830566121704,
-          "estBB": 1.896381395479927
+          "estBB": 1.896381395479927,
+          "hit": true
         }
       ],
-      "pickedAt": "2026-12-20T00:14:50.241Z"
+      "pickedAt": "2026-12-20T00:14:50.241Z",
+      "result": {
+        "home": 2,
+        "away": 2
+      },
+      "outcomes": {
+        "pHome": false,
+        "pDraw": true,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": true,
+        "o15": true,
+        "o25": true,
+        "o35": true,
+        "o45": false,
+        "u35": false,
+        "u45": true,
+        "btts": true
+      }
     },
     {
       "id": 560699,
@@ -957,7 +1034,8 @@
           "pModel": null,
           "edge": -0.014850211588129936,
           "fairMarket": 1.3052286833240307,
-          "estBB": 1.27912410965755
+          "estBB": 1.27912410965755,
+          "hit": true
         },
         {
           "key": "12_o1.5",
@@ -971,7 +1049,8 @@
           "pModel": null,
           "edge": -0.019619255093219157,
           "fairMarket": 1.3984400827055532,
-          "estBB": 1.3704712810514421
+          "estBB": 1.3704712810514421,
+          "hit": true
         },
         {
           "key": "1X_u4.5",
@@ -985,7 +1064,8 @@
           "pModel": null,
           "edge": 0.025756525508847883,
           "fairMarket": 1.528738513469276,
-          "estBB": 1.4828763580651976
+          "estBB": 1.4828763580651976,
+          "hit": false
         }
       ],
       "comboFit": {
@@ -1010,7 +1090,8 @@
         "pModel": null,
         "edge": -0.014850211588129936,
         "fairMarket": 1.3052286833240307,
-        "estBB": 1.27912410965755
+        "estBB": 1.27912410965755,
+        "hit": true
       },
       "comboOver": {
         "key": "1X_o1.5",
@@ -1053,7 +1134,8 @@
           "pModel": null,
           "edge": -0.014850211588129936,
           "fairMarket": 1.3052286833240307,
-          "estBB": 1.27912410965755
+          "estBB": 1.27912410965755,
+          "hit": true
         },
         {
           "key": "12_o1.5",
@@ -1067,7 +1149,8 @@
           "pModel": null,
           "edge": -0.019619255093219157,
           "fairMarket": 1.3984400827055532,
-          "estBB": 1.3704712810514421
+          "estBB": 1.3704712810514421,
+          "hit": true
         },
         {
           "key": "1X_u4.5",
@@ -1081,7 +1164,8 @@
           "pModel": null,
           "edge": 0.025756525508847883,
           "fairMarket": 1.528738513469276,
-          "estBB": 1.4828763580651976
+          "estBB": 1.4828763580651976,
+          "hit": false
         },
         {
           "key": "12_o2.5",
@@ -1095,7 +1179,8 @@
           "pModel": null,
           "edge": -0.03189095254062024,
           "fairMarket": 1.6679809351986101,
-          "estBB": 1.634621316494638
+          "estBB": 1.634621316494638,
+          "hit": true
         },
         {
           "key": "1X_o2.5",
@@ -1109,7 +1194,8 @@
           "pModel": null,
           "edge": -0.03408917847709736,
           "fairMarket": 1.7315704100326454,
-          "estBB": 1.6969390018319925
+          "estBB": 1.6969390018319925,
+          "hit": true
         },
         {
           "key": "1X_u3.5",
@@ -1123,10 +1209,29 @@
           "pModel": null,
           "edge": 0.042587983434942744,
           "fairMarket": 2.0766831471926324,
-          "estBB": 2.0143826527768534
+          "estBB": 2.0143826527768534,
+          "hit": false
         }
       ],
-      "pickedAt": "2026-12-20T00:14:50.288Z"
+      "pickedAt": "2026-12-20T00:14:50.288Z",
+      "result": {
+        "home": 3,
+        "away": 2
+      },
+      "outcomes": {
+        "pHome": true,
+        "pDraw": false,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": false,
+        "o15": true,
+        "o25": true,
+        "o35": true,
+        "o45": true,
+        "u35": false,
+        "u45": false,
+        "btts": true
+      }
     },
     {
       "id": 564795,
@@ -1263,7 +1368,8 @@
           "pModel": null,
           "edge": 0.018462376579130524,
           "fairMarket": 1.442465422998883,
-          "estBB": 1.4136161145389052
+          "estBB": 1.4136161145389052,
+          "hit": true
         },
         {
           "key": "1X_u4.5",
@@ -1277,7 +1383,8 @@
           "pModel": null,
           "edge": -0.022562488600682995,
           "fairMarket": 1.4647609702231301,
-          "estBB": 1.4208181411164362
+          "estBB": 1.4208181411164362,
+          "hit": false
         },
         {
           "key": "12_o1.5",
@@ -1291,7 +1398,8 @@
           "pModel": null,
           "edge": 0.02479477631792526,
           "fairMarket": 1.5469307694933008,
-          "estBB": 1.5159921541034347
+          "estBB": 1.5159921541034347,
+          "hit": true
         }
       ],
       "comboFit": {
@@ -1316,7 +1424,8 @@
         "pModel": null,
         "edge": 0.018462376579130524,
         "fairMarket": 1.442465422998883,
-        "estBB": 1.4136161145389052
+        "estBB": 1.4136161145389052,
+        "hit": true
       },
       "comboOver": {
         "key": "1X_o1.5",
@@ -1359,7 +1468,8 @@
           "pModel": null,
           "edge": 0.018462376579130524,
           "fairMarket": 1.442465422998883,
-          "estBB": 1.4136161145389052
+          "estBB": 1.4136161145389052,
+          "hit": true
         },
         {
           "key": "1X_u4.5",
@@ -1373,7 +1483,8 @@
           "pModel": null,
           "edge": -0.022562488600682995,
           "fairMarket": 1.4647609702231301,
-          "estBB": 1.4208181411164362
+          "estBB": 1.4208181411164362,
+          "hit": false
         },
         {
           "key": "12_o1.5",
@@ -1387,7 +1498,8 @@
           "pModel": null,
           "edge": 0.02479477631792526,
           "fairMarket": 1.5469307694933008,
-          "estBB": 1.5159921541034347
+          "estBB": 1.5159921541034347,
+          "hit": true
         },
         {
           "key": "12_o2.5",
@@ -1401,7 +1513,8 @@
           "pModel": null,
           "edge": 0.0397548417428879,
           "fairMarket": 1.9196097653301456,
-          "estBB": 1.8812175700235427
+          "estBB": 1.8812175700235427,
+          "hit": true
         },
         {
           "key": "1X_u3.5",
@@ -1415,7 +1528,8 @@
           "pModel": null,
           "edge": -0.038582973396934506,
           "fairMarket": 1.88472036768398,
-          "estBB": 1.8281787566534606
+          "estBB": 1.8281787566534606,
+          "hit": false
         },
         {
           "key": "1X_o2.5",
@@ -1429,10 +1543,29 @@
           "pModel": null,
           "edge": 0.043060742495172555,
           "fairMarket": 2.0787543613214763,
-          "estBB": 2.0371792740950467
+          "estBB": 2.0371792740950467,
+          "hit": true
         }
       ],
-      "pickedAt": "2026-12-20T00:14:50.335Z"
+      "pickedAt": "2026-12-20T00:14:50.335Z",
+      "result": {
+        "home": 3,
+        "away": 2
+      },
+      "outcomes": {
+        "pHome": true,
+        "pDraw": false,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": false,
+        "o15": true,
+        "o25": true,
+        "o35": true,
+        "o45": true,
+        "u35": false,
+        "u45": false,
+        "btts": true
+      }
     },
     {
       "id": 564794,
@@ -1569,7 +1702,8 @@
           "pModel": null,
           "edge": -0.019138375479567427,
           "fairMarket": 1.5136472297747272,
-          "estBB": 1.4682378128814852
+          "estBB": 1.4682378128814852,
+          "hit": true
         },
         {
           "key": "X2_o1.5",
@@ -1583,7 +1717,8 @@
           "pModel": null,
           "edge": 0.02439813218198239,
           "fairMarket": 1.7798658957824702,
-          "estBB": 1.7442685778668208
+          "estBB": 1.7442685778668208,
+          "hit": true
         },
         {
           "key": "12_o1.5",
@@ -1597,7 +1732,8 @@
           "pModel": null,
           "edge": 0.0344314219582702,
           "fairMarket": 1.8096168389339429,
-          "estBB": 1.773424502155264
+          "estBB": 1.773424502155264,
+          "hit": true
         }
       ],
       "comboFit": {
@@ -1622,7 +1758,8 @@
         "pModel": null,
         "edge": -0.019138375479567427,
         "fairMarket": 1.5136472297747272,
-        "estBB": 1.4682378128814852
+        "estBB": 1.4682378128814852,
+        "hit": true
       },
       "comboOver": {
         "key": "X2_o1.5",
@@ -1665,7 +1802,8 @@
           "pModel": null,
           "edge": -0.019138375479567427,
           "fairMarket": 1.5136472297747272,
-          "estBB": 1.4682378128814852
+          "estBB": 1.4682378128814852,
+          "hit": true
         },
         {
           "key": "X2_o1.5",
@@ -1679,7 +1817,8 @@
           "pModel": null,
           "edge": 0.02439813218198239,
           "fairMarket": 1.7798658957824702,
-          "estBB": 1.7442685778668208
+          "estBB": 1.7442685778668208,
+          "hit": true
         },
         {
           "key": "12_o1.5",
@@ -1693,7 +1832,8 @@
           "pModel": null,
           "edge": 0.0344314219582702,
           "fairMarket": 1.8096168389339429,
-          "estBB": 1.773424502155264
+          "estBB": 1.773424502155264,
+          "hit": true
         },
         {
           "key": "X2_u3.5",
@@ -1707,7 +1847,8 @@
           "pModel": null,
           "edge": -0.03488941626926356,
           "fairMarket": 1.8306153034795543,
-          "estBB": 1.7756968443751675
+          "estBB": 1.7756968443751675,
+          "hit": true
         },
         {
           "key": "12_o2.5",
@@ -1721,10 +1862,29 @@
           "pModel": null,
           "edge": 0.05305603259481906,
           "fairMarket": 2.3604428576258965,
-          "estBB": 2.3132340004733787
+          "estBB": 2.3132340004733787,
+          "hit": false
         }
       ],
-      "pickedAt": "2026-12-20T00:14:50.383Z"
+      "pickedAt": "2026-12-20T00:14:50.383Z",
+      "result": {
+        "home": 0,
+        "away": 2
+      },
+      "outcomes": {
+        "pHome": false,
+        "pDraw": false,
+        "pAway": true,
+        "dcHD": false,
+        "dcAD": true,
+        "o15": true,
+        "o25": false,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": false
+      }
     },
     {
       "id": 564789,
@@ -2340,54 +2500,71 @@
         }
       ],
       "odds": {
-        "dcHD": 5.01,
-        "dcAD": 1.08,
-        "pHome": 14,
-        "pDraw": 7.8,
-        "pAway": 1.26,
+        "dcHD": 5.67,
+        "dcAD": 1.07,
+        "pHome": 17,
+        "pDraw": 8.5,
+        "pAway": 1.23,
         "o15": null,
-        "o25": 1.34,
-        "o35": 1.95,
-        "u35": 2.02,
+        "o25": 1.32,
+        "o35": 1.91,
+        "u35": 2.1,
         "u45": null,
-        "btts": null
+        "btts": 1.85
       },
-      "oddsHistory": [],
+      "oddsHistory": [
+        {
+          "at": "2026-12-20T00:14:50.539Z",
+          "odds": {
+            "dcHD": 5.01,
+            "dcAD": 1.08,
+            "pHome": 14,
+            "pDraw": 7.8,
+            "pAway": 1.26,
+            "o15": null,
+            "o25": 1.34,
+            "o35": 1.95,
+            "u35": 2.02,
+            "u45": null,
+            "btts": null
+          }
+        }
+      ],
       "oddsUnibet": {
         "bookmaker": "unibet_se",
         "dcReal": false,
         "odds": {
-          "dcHD": 4.55,
-          "dcAD": 1.05,
-          "pHome": 13,
-          "pDraw": 7,
-          "pAway": 1.24,
+          "dcHD": 5.33,
+          "dcAD": 1.03,
+          "pHome": 16,
+          "pDraw": 8,
+          "pAway": 1.18,
           "o15": null,
           "o25": null,
-          "o35": 1.93,
-          "u35": 1.87,
+          "o35": 1.83,
+          "u35": 1.96,
           "u45": null,
           "btts": null
         },
         "totals": {
           "line": 3.5,
-          "over": 1.93,
-          "under": 1.87
+          "over": 1.83,
+          "under": 1.96
         }
       },
       "oddsRef": {
         "bookmaker": "konsensus",
         "n": 7,
-        "spread": 0.014041154902314223,
+        "spread": 0.019586296003430648,
         "odds": {
-          "pHome": 13.245796669138576,
-          "pDraw": 7.432546561969027,
-          "pAway": 1.2658853361099882
+          "pHome": 14.459984546982739,
+          "pDraw": 7.94382792258546,
+          "pAway": 1.2422981584489343
         },
         "totals": {
           "line": 3.5,
-          "over": 1.987400415464894,
-          "under": 2.0127603597666845
+          "over": 1.9208474859910016,
+          "under": 2.085956160181961
         }
       },
       "combos": [
@@ -2398,12 +2575,12 @@
           "over": true,
           "label": "RC Deportivo La Coruña eller Real Madrid CF (ikke uavgjort) + Over 1,5 mål",
           "bb": "12 og Over 1,5",
-          "p": 0.7932294399506273,
-          "pMarket": 0.781824220175775,
+          "p": 0.8042617892693426,
+          "pMarket": 0.7941214258216237,
           "pModel": null,
-          "edge": 0.014587959135223594,
-          "fairMarket": 1.27905988864757,
-          "estBB": 1.2534786908746185
+          "edge": 0.012769285801887742,
+          "fairMarket": 1.2592532671755678,
+          "estBB": 1.2340682018320566
         },
         {
           "key": "12_o2.5",
@@ -2412,12 +2589,12 @@
           "over": true,
           "label": "RC Deportivo La Coruña eller Real Madrid CF (ikke uavgjort) + Over 2,5 mål",
           "bb": "12 og Over 2,5",
-          "p": 0.6873904038198384,
-          "pMarket": 0.6704657611369673,
+          "p": 0.6998300909777101,
+          "pMarket": 0.6845706063798801,
           "pModel": null,
-          "edge": 0.02524311257023837,
-          "fairMarket": 1.4915004731997241,
-          "estBB": 1.4616704637357296
+          "edge": 0.022290592753499316,
+          "fairMarket": 1.4607697010074117,
+          "estBB": 1.4315543069872634
         },
         {
           "key": "X2_o2.5",
@@ -2426,12 +2603,12 @@
           "over": true,
           "label": "Real Madrid CF eller uavgjort + Over 2,5 mål",
           "bb": "X2 og Over 2,5",
-          "p": 0.6844676776131188,
-          "pMarket": 0.6668386872099523,
+          "p": 0.6987999567848423,
+          "pMarket": 0.6829200288689236,
           "pModel": null,
-          "edge": 0.026436664130760068,
-          "fairMarket": 1.4996130536216965,
-          "estBB": 1.4696207925492626
+          "edge": 0.023252983138039918,
+          "fairMarket": 1.46430029538925,
+          "estBB": 1.435014289481465
         },
         {
           "key": "X2_u4.5",
@@ -2440,23 +2617,23 @@
           "over": false,
           "label": "Real Madrid CF eller uavgjort + Under 4,5 mål",
           "bb": "X2 og Under 4,5",
-          "p": 0.6151981974857171,
-          "pMarket": 0.6342120574787244,
+          "p": 0.6082182188372798,
+          "pMarket": 0.6259798261305268,
           "pModel": null,
-          "edge": -0.029980287774086012,
-          "fairMarket": 1.5767596787349734,
-          "estBB": 1.529456888372924
+          "edge": -0.02837408899107796,
+          "fairMarket": 1.5974955713532595,
+          "estBB": 1.5495707042126616
         }
       ],
       "comboFit": {
-        "lambdaH": 0.81,
-        "lambdaA": 2.8899999999999992,
-        "err": 0.00524251150291365,
-        "marketTotal": 3.6999999999999993,
-        "leagueAdj": 0.10880314960629922,
+        "lambdaH": 0.79,
+        "lambdaA": 2.9799999999999995,
+        "err": 0.005211338671692693,
+        "marketTotal": 3.7699999999999996,
+        "leagueAdj": 0.10045312500000003,
         "h2hAdj": 0,
         "refBooks": 7,
-        "refSpread": 0.014041154902314223
+        "refSpread": 0.019586296003430648
       },
       "comboPick": {
         "key": "12_o1.5",
@@ -2465,12 +2642,12 @@
         "over": true,
         "label": "RC Deportivo La Coruña eller Real Madrid CF (ikke uavgjort) + Over 1,5 mål",
         "bb": "12 og Over 1,5",
-        "p": 0.7932294399506273,
-        "pMarket": 0.781824220175775,
+        "p": 0.8042617892693426,
+        "pMarket": 0.7941214258216237,
         "pModel": null,
-        "edge": 0.014587959135223594,
-        "fairMarket": 1.27905988864757,
-        "estBB": 1.2534786908746185
+        "edge": 0.012769285801887742,
+        "fairMarket": 1.2592532671755678,
+        "estBB": 1.2340682018320566
       },
       "comboOver": {
         "key": "12_o1.5",
@@ -2479,12 +2656,12 @@
         "over": true,
         "label": "RC Deportivo La Coruña eller Real Madrid CF (ikke uavgjort) + Over 1,5 mål",
         "bb": "12 og Over 1,5",
-        "p": 0.7932294399506273,
-        "pMarket": 0.781824220175775,
+        "p": 0.8042617892693426,
+        "pMarket": 0.7941214258216237,
         "pModel": null,
-        "edge": 0.014587959135223594,
-        "fairMarket": 1.27905988864757,
-        "estBB": 1.2534786908746185
+        "edge": 0.012769285801887742,
+        "fairMarket": 1.2592532671755678,
+        "estBB": 1.2340682018320566
       },
       "comboUnder": {
         "key": "X2_u4.5",
@@ -2493,12 +2670,12 @@
         "over": false,
         "label": "Real Madrid CF eller uavgjort + Under 4,5 mål",
         "bb": "X2 og Under 4,5",
-        "p": 0.6151981974857171,
-        "pMarket": 0.6342120574787244,
+        "p": 0.6082182188372798,
+        "pMarket": 0.6259798261305268,
         "pModel": null,
-        "edge": -0.029980287774086012,
-        "fairMarket": 1.5767596787349734,
-        "estBB": 1.529456888372924
+        "edge": -0.02837408899107796,
+        "fairMarket": 1.5974955713532595,
+        "estBB": 1.5495707042126616
       },
       "comboAlts": [
         {
@@ -2508,12 +2685,12 @@
           "over": true,
           "label": "RC Deportivo La Coruña eller Real Madrid CF (ikke uavgjort) + Over 1,5 mål",
           "bb": "12 og Over 1,5",
-          "p": 0.7932294399506273,
-          "pMarket": 0.781824220175775,
+          "p": 0.8042617892693426,
+          "pMarket": 0.7941214258216237,
           "pModel": null,
-          "edge": 0.014587959135223594,
-          "fairMarket": 1.27905988864757,
-          "estBB": 1.2534786908746185
+          "edge": 0.012769285801887742,
+          "fairMarket": 1.2592532671755678,
+          "estBB": 1.2340682018320566
         },
         {
           "key": "12_o2.5",
@@ -2522,12 +2699,12 @@
           "over": true,
           "label": "RC Deportivo La Coruña eller Real Madrid CF (ikke uavgjort) + Over 2,5 mål",
           "bb": "12 og Over 2,5",
-          "p": 0.6873904038198384,
-          "pMarket": 0.6704657611369673,
+          "p": 0.6998300909777101,
+          "pMarket": 0.6845706063798801,
           "pModel": null,
-          "edge": 0.02524311257023837,
-          "fairMarket": 1.4915004731997241,
-          "estBB": 1.4616704637357296
+          "edge": 0.022290592753499316,
+          "fairMarket": 1.4607697010074117,
+          "estBB": 1.4315543069872634
         },
         {
           "key": "X2_o2.5",
@@ -2536,12 +2713,12 @@
           "over": true,
           "label": "Real Madrid CF eller uavgjort + Over 2,5 mål",
           "bb": "X2 og Over 2,5",
-          "p": 0.6844676776131188,
-          "pMarket": 0.6668386872099523,
+          "p": 0.6987999567848423,
+          "pMarket": 0.6829200288689236,
           "pModel": null,
-          "edge": 0.026436664130760068,
-          "fairMarket": 1.4996130536216965,
-          "estBB": 1.4696207925492626
+          "edge": 0.023252983138039918,
+          "fairMarket": 1.46430029538925,
+          "estBB": 1.435014289481465
         },
         {
           "key": "X2_u4.5",
@@ -2550,12 +2727,12 @@
           "over": false,
           "label": "Real Madrid CF eller uavgjort + Under 4,5 mål",
           "bb": "X2 og Under 4,5",
-          "p": 0.6151981974857171,
-          "pMarket": 0.6342120574787244,
+          "p": 0.6082182188372798,
+          "pMarket": 0.6259798261305268,
           "pModel": null,
-          "edge": -0.029980287774086012,
-          "fairMarket": 1.5767596787349734,
-          "estBB": 1.529456888372924
+          "edge": -0.02837408899107796,
+          "fairMarket": 1.5974955713532595,
+          "estBB": 1.5495707042126616
         },
         {
           "key": "X2_u3.5",
@@ -2564,15 +2741,16 @@
           "over": false,
           "label": "Real Madrid CF eller uavgjort + Under 3,5 mål",
           "bb": "X2 og Under 3,5",
-          "p": 0.4275692084406205,
-          "pMarket": 0.4479159983483819,
+          "p": 0.41931370782388083,
+          "pMarket": 0.4379682046494434,
           "pModel": null,
-          "edge": -0.0454254591994635,
-          "fairMarket": 2.232561470649271,
-          "estBB": 2.165584626529793
+          "edge": -0.04259326733659563,
+          "fairMarket": 2.283270770307209,
+          "estBB": 2.2147726471979925
         }
       ],
-      "pickedAt": "2026-12-20T00:14:50.526Z"
+      "pickedAt": "2026-12-20T18:56:51.693Z",
+      "oddsLocked": true
     }
   ],
   "coupon": {
@@ -2594,7 +2772,8 @@
             "bb": "1X og Over 1,5",
             "p": 0.7060567001056768,
             "estBB": 1.4136161145389052,
-            "fair": 1.442465422998883
+            "fair": 1.442465422998883,
+            "hit": true
           },
           {
             "match": "BHA–IPS",
@@ -2609,7 +2788,8 @@
             "bb": "1X og Over 1,5",
             "p": 0.7625035046274601,
             "estBB": 1.2638898887685346,
-            "fair": 1.2896835599678924
+            "fair": 1.2896835599678924,
+            "hit": true
           },
           {
             "match": "ARS–MUN",
@@ -2624,7 +2804,8 @@
             "bb": "1X og Over 1,5",
             "p": 0.7547717890346889,
             "estBB": 1.27912410965755,
-            "fair": 1.3052286833240307
+            "fair": 1.3052286833240307,
+            "hit": true
           },
           {
             "match": "ALA–ELC",
@@ -2644,7 +2825,8 @@
         ],
         "p": 0.2723898579006117,
         "estOdds": 3.2423393224620805,
-        "ev": -0.1168196526889883
+        "ev": -0.1168196526889883,
+        "hit": null
       },
       {
         "slot": "21:00",
@@ -2661,15 +2843,32 @@
             "over": true,
             "label": "RC Deportivo La Coruña eller Real Madrid CF (ikke uavgjort) + Over 1,5 mål",
             "bb": "12 og Over 1,5",
-            "p": 0.7932294399506273,
-            "estBB": 1.2534786908746185,
-            "fair": 1.27905988864757
+            "p": 0.8042617892693426,
+            "estBB": 1.2340682018320566,
+            "fair": 1.2592532671755678
           }
-        ]
+        ],
+        "hit": null
       }
     ],
     "dagensKombi": {
       "legs": [
+        {
+          "match": "RAY–MAL",
+          "home": "Rayo Vallecano de Madrid",
+          "away": "Málaga CF",
+          "kickoff": "2026-12-20T13:00:00Z",
+          "key": "1X_o1.5",
+          "result": "1X",
+          "line": 1.5,
+          "over": true,
+          "label": "Rayo Vallecano de Madrid eller uavgjort + Over 1,5 mål",
+          "bb": "1X og Over 1,5",
+          "p": 0.7060567001056768,
+          "estBB": 1.4136161145389052,
+          "fair": 1.442465422998883,
+          "hit": true
+        },
         {
           "match": "BHA–IPS",
           "home": "Brighton & Hove Albion FC",
@@ -2683,37 +2882,23 @@
           "bb": "1X og Over 1,5",
           "p": 0.7625035046274601,
           "estBB": 1.2638898887685346,
-          "fair": 1.2896835599678924
+          "fair": 1.2896835599678924,
+          "hit": true
         },
         {
-          "match": "NOT–EVE",
-          "home": "Nottingham Forest FC",
-          "away": "Everton FC",
-          "kickoff": "2026-12-20T14:00:00Z",
+          "match": "ALA–ELC",
+          "home": "Deportivo Alavés",
+          "away": "Elche CF",
+          "kickoff": "2026-12-20T17:30:00Z",
           "key": "1X_u4.5",
           "result": "1X",
           "line": 4.5,
           "over": false,
-          "label": "Nottingham Forest FC eller uavgjort + Under 4,5 mål",
+          "label": "Deportivo Alavés eller uavgjort + Under 4,5 mål",
           "bb": "1X og Under 4,5",
-          "p": 0.6660389537102945,
-          "estBB": 1.482141507804011,
-          "fair": 1.5279809358804237
-        },
-        {
-          "match": "ARS–MUN",
-          "home": "Arsenal FC",
-          "away": "Manchester United FC",
-          "kickoff": "2026-12-20T16:30:00Z",
-          "key": "1X_o1.5",
-          "result": "1X",
-          "line": 1.5,
-          "over": true,
-          "label": "Arsenal FC eller uavgjort + Over 1,5 mål",
-          "bb": "1X og Over 1,5",
-          "p": 0.7547717890346889,
-          "estBB": 1.27912410965755,
-          "fair": 1.3052286833240307
+          "p": 0.6703380182642721,
+          "estBB": 1.4187473122509737,
+          "fair": 1.4626260951040966
         },
         {
           "match": "DEP–RMA",
@@ -2726,15 +2911,18 @@
           "over": true,
           "label": "RC Deportivo La Coruña eller Real Madrid CF (ikke uavgjort) + Over 1,5 mål",
           "bb": "12 og Over 1,5",
-          "p": 0.7932294399506273,
-          "estBB": 1.2534786908746185,
-          "fair": 1.27905988864757
+          "p": 0.8042617892693426,
+          "estBB": 1.2340682018320566,
+          "fair": 1.2592532671755678
         }
       ],
-      "p": 0.30405766605762724,
-      "estOdds": 3.0035063166944136,
-      "ev": -0.08676087935655596
+      "p": 0.2902503215894566,
+      "estOdds": 3.128131060301393,
+      "ev": -0.09205895377355289,
+      "hit": null
     }
   },
-  "oddsUpdatedAt": "2026-12-20T00:14:50.539Z"
+  "oddsUpdatedAt": "2026-12-20T18:56:51.708Z",
+  "resultsChecked": false,
+  "resultsCheckedAt": "2026-12-20T18:57:27.803Z"
 }
