@@ -334,5 +334,61 @@
       "PSV–ATL: 12 og Over 1,5",
       "LIV–FCP: 1X og Over 1,5"
     ]
+  },
+  {
+    "date": "2026-12-19",
+    "kind": "slot",
+    "slot": "13:30",
+    "legs": 2,
+    "p": 0.47062563417841163,
+    "estOdds": 2.01,
+    "hit": true,
+    "picks": [
+      "BRE–NEW: 12 og Over 1,5",
+      "SEV–SAN: 1X og Over 1,5"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "kind": "slot",
+    "slot": "16:00",
+    "legs": 4,
+    "p": 0.25150797961945937,
+    "estOdds": 3.46,
+    "hit": false,
+    "picks": [
+      "MCI–HUL: 12 og Over 1,5",
+      "BOU–COV: 1X og Over 1,5",
+      "LEE–FUL: 1X og Under 4,5",
+      "VAL–ESP: 1X og Under 4,5"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "kind": "slot",
+    "slot": "18:30",
+    "legs": 2,
+    "p": 0.39486220522331966,
+    "estOdds": 2.43,
+    "hit": true,
+    "picks": [
+      "LIV–TOT: 12 og Over 1,5",
+      "OSA–VIL: 12 og Over 1,5"
+    ]
+  },
+  {
+    "date": "2026-12-19",
+    "kind": "dagens",
+    "slot": "dagens",
+    "legs": 4,
+    "p": 0.3006097363926918,
+    "estOdds": 3.01,
+    "hit": true,
+    "picks": [
+      "SEV–SAN: 1X og Over 1,5",
+      "LEE–FUL: 1X og Under 4,5",
+      "MCI–HUL: 12 og Over 1,5",
+      "BOU–COV: 1X og Over 1,5"
+    ]
   }
 ]

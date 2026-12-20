@@ -2724,7 +2724,8 @@
           "pModel": null,
           "edge": 0.014200455953083946,
           "fairMarket": 1.260126542218447,
-          "estBB": 1.234924011374078
+          "estBB": 1.234924011374078,
+          "hit": true
         },
         {
           "key": "12_o2.5",
@@ -2738,7 +2739,8 @@
           "pModel": null,
           "edge": 0.0136688362728703,
           "fairMarket": 1.2643931145530278,
-          "estBB": 1.2391052522619672
+          "estBB": 1.2391052522619672,
+          "hit": true
         }
       ],
       "comboFit": {
@@ -2763,7 +2765,8 @@
         "pModel": null,
         "edge": 0.014200455953083946,
         "fairMarket": 1.260126542218447,
-        "estBB": 1.234924011374078
+        "estBB": 1.234924011374078,
+        "hit": true
       },
       "comboOver": {
         "key": "1X_o2.5",
@@ -2793,7 +2796,8 @@
           "pModel": null,
           "edge": 0.014200455953083946,
           "fairMarket": 1.260126542218447,
-          "estBB": 1.234924011374078
+          "estBB": 1.234924011374078,
+          "hit": true
         },
         {
           "key": "12_o2.5",
@@ -2807,7 +2811,8 @@
           "pModel": null,
           "edge": 0.0136688362728703,
           "fairMarket": 1.2643931145530278,
-          "estBB": 1.2391052522619672
+          "estBB": 1.2391052522619672,
+          "hit": true
         },
         {
           "key": "1X_u4.5",
@@ -2821,11 +2826,30 @@
           "pModel": null,
           "edge": -0.038157250207101034,
           "fairMarket": 2.0885897691702207,
-          "estBB": 2.025932076095114
+          "estBB": 2.025932076095114,
+          "hit": true
         }
       ],
       "pickedAt": "2026-12-19T18:56:13.237Z",
-      "oddsLocked": true
+      "oddsLocked": true,
+      "result": {
+        "home": 3,
+        "away": 0
+      },
+      "outcomes": {
+        "pHome": true,
+        "pDraw": false,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": false,
+        "o15": true,
+        "o25": true,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": false
+      }
     }
   ],
   "coupon": {
@@ -3005,10 +3029,11 @@
             "bb": "1X og Over 2,5",
             "p": 0.80484016642296,
             "estBB": 1.234924011374078,
-            "fair": 1.260126542218447
+            "fair": 1.260126542218447,
+            "hit": true
           }
         ],
-        "hit": null
+        "hit": true
       }
     ],
     "dagensKombi": {
@@ -3085,6 +3110,6 @@
     }
   },
   "oddsUpdatedAt": "2026-12-19T18:56:13.247Z",
-  "resultsChecked": false,
-  "resultsCheckedAt": "2026-12-19T21:47:38.515Z"
+  "resultsChecked": true,
+  "resultsCheckedAt": "2026-12-20T00:15:25.667Z"
 }
