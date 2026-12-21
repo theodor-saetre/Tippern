@@ -3772,5 +3772,410 @@
         "hit": true
       }
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "match": "BHA–IPS",
+    "pick": "Brighton & Hove Albion FC eller uavgjort + Over 1,5 mål",
+    "bb": "1X og Over 1,5",
+    "p": 0.7625035046274601,
+    "estOdds": 1.26,
+    "fair": 1.29,
+    "edge": -0.017,
+    "hit": true,
+    "score": "4-0",
+    "draws10": 3,
+    "alts": [
+      {
+        "key": "1X_o1.5",
+        "p": 0.763,
+        "fair": 1.29,
+        "hit": true
+      },
+      {
+        "key": "1X_u4.5",
+        "p": 0.711,
+        "fair": 1.44,
+        "hit": true
+      },
+      {
+        "key": "12_o1.5",
+        "p": 0.699,
+        "fair": 1.4,
+        "hit": true
+      },
+      {
+        "key": "12_o2.5",
+        "p": 0.566,
+        "fair": 1.71,
+        "hit": true
+      },
+      {
+        "key": "1X_o2.5",
+        "p": 0.553,
+        "fair": 1.74,
+        "hit": true
+      },
+      {
+        "key": "1X_u3.5",
+        "p": 0.544,
+        "fair": 1.91,
+        "hit": false
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "match": "NOT–EVE",
+    "pick": "Nottingham Forest FC eller uavgjort + Under 4,5 mål",
+    "bb": "1X og Under 4,5",
+    "p": 0.6660389537102945,
+    "estOdds": 1.48,
+    "fair": 1.53,
+    "edge": 0.018,
+    "hit": true,
+    "score": "2-1",
+    "draws10": 5,
+    "alts": [
+      {
+        "key": "1X_u4.5",
+        "p": 0.666,
+        "fair": 1.53,
+        "hit": true
+      },
+      {
+        "key": "1X_u3.5",
+        "p": 0.566,
+        "fair": 1.83,
+        "hit": true
+      },
+      {
+        "key": "1X_o1.5",
+        "p": 0.521,
+        "fair": 1.87,
+        "hit": true
+      },
+      {
+        "key": "12_o1.5",
+        "p": 0.515,
+        "fair": 1.87,
+        "hit": true
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "match": "SUN–CRY",
+    "pick": "Sunderland AFC eller uavgjort + Under 4,5 mål",
+    "bb": "1X og Under 4,5",
+    "p": 0.6333324018723746,
+    "estOdds": 1.56,
+    "fair": 1.61,
+    "edge": 0.019,
+    "hit": true,
+    "score": "2-2",
+    "draws10": 3,
+    "alts": [
+      {
+        "key": "1X_u4.5",
+        "p": 0.633,
+        "fair": 1.61,
+        "hit": true
+      },
+      {
+        "key": "1X_u3.5",
+        "p": 0.535,
+        "fair": 1.94,
+        "hit": false
+      },
+      {
+        "key": "12_o1.5",
+        "p": 0.523,
+        "fair": 1.84,
+        "hit": false
+      },
+      {
+        "key": "1X_o1.5",
+        "p": 0.504,
+        "fair": 1.94,
+        "hit": true
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "match": "ARS–MUN",
+    "pick": "Arsenal FC eller uavgjort + Over 1,5 mål",
+    "bb": "1X og Over 1,5",
+    "p": 0.7547717890346889,
+    "estOdds": 1.28,
+    "fair": 1.31,
+    "edge": -0.015,
+    "hit": true,
+    "score": "3-2",
+    "draws10": 4,
+    "alts": [
+      {
+        "key": "1X_o1.5",
+        "p": 0.755,
+        "fair": 1.31,
+        "hit": true
+      },
+      {
+        "key": "12_o1.5",
+        "p": 0.701,
+        "fair": 1.4,
+        "hit": true
+      },
+      {
+        "key": "1X_u4.5",
+        "p": 0.671,
+        "fair": 1.53,
+        "hit": false
+      },
+      {
+        "key": "12_o2.5",
+        "p": 0.58,
+        "fair": 1.67,
+        "hit": true
+      },
+      {
+        "key": "1X_o2.5",
+        "p": 0.558,
+        "fair": 1.73,
+        "hit": true
+      },
+      {
+        "key": "1X_u3.5",
+        "p": 0.502,
+        "fair": 2.08,
+        "hit": false
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "match": "RAY–MAL",
+    "pick": "Rayo Vallecano de Madrid eller uavgjort + Over 1,5 mål",
+    "bb": "1X og Over 1,5",
+    "p": 0.7060567001056768,
+    "estOdds": 1.41,
+    "fair": 1.44,
+    "edge": 0.018,
+    "hit": true,
+    "score": "3-2",
+    "draws10": 0,
+    "alts": [
+      {
+        "key": "1X_o1.5",
+        "p": 0.706,
+        "fair": 1.44,
+        "hit": true
+      },
+      {
+        "key": "1X_u4.5",
+        "p": 0.667,
+        "fair": 1.46,
+        "hit": false
+      },
+      {
+        "key": "12_o1.5",
+        "p": 0.662,
+        "fair": 1.55,
+        "hit": true
+      },
+      {
+        "key": "12_o2.5",
+        "p": 0.542,
+        "fair": 1.92,
+        "hit": true
+      },
+      {
+        "key": "1X_u3.5",
+        "p": 0.51,
+        "fair": 1.88,
+        "hit": false
+      },
+      {
+        "key": "1X_o2.5",
+        "p": 0.502,
+        "fair": 2.08,
+        "hit": true
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "match": "CEL–ATL",
+    "pick": "Club Atlético de Madrid eller uavgjort + Under 4,5 mål",
+    "bb": "X2 og Under 4,5",
+    "p": 0.6480120369040097,
+    "estOdds": 1.47,
+    "fair": 1.51,
+    "edge": -0.019,
+    "hit": true,
+    "score": "0-2",
+    "draws10": 4,
+    "alts": [
+      {
+        "key": "X2_u4.5",
+        "p": 0.648,
+        "fair": 1.51,
+        "hit": true
+      },
+      {
+        "key": "X2_o1.5",
+        "p": 0.576,
+        "fair": 1.78,
+        "hit": true
+      },
+      {
+        "key": "12_o1.5",
+        "p": 0.572,
+        "fair": 1.81,
+        "hit": true
+      },
+      {
+        "key": "X2_u3.5",
+        "p": 0.527,
+        "fair": 1.83,
+        "hit": true
+      },
+      {
+        "key": "12_o2.5",
+        "p": 0.446,
+        "fair": 2.36,
+        "hit": false
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "match": "GET–LEV",
+    "pick": "Getafe CF eller uavgjort + Under 4,5 mål",
+    "bb": "1X og Under 4,5",
+    "p": 0.6379355740385639,
+    "estOdds": 1.49,
+    "fair": 1.54,
+    "edge": -0.018,
+    "hit": true,
+    "score": "1-0",
+    "draws10": 4,
+    "alts": [
+      {
+        "key": "1X_u4.5",
+        "p": 0.638,
+        "fair": 1.54,
+        "hit": true
+      },
+      {
+        "key": "1X_u3.5",
+        "p": 0.538,
+        "fair": 1.8,
+        "hit": true
+      },
+      {
+        "key": "12_o1.5",
+        "p": 0.525,
+        "fair": 1.98,
+        "hit": false
+      },
+      {
+        "key": "1X_o1.5",
+        "p": 0.51,
+        "fair": 2.02,
+        "hit": false
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "match": "ALA–ELC",
+    "pick": "Deportivo Alavés eller uavgjort + Under 4,5 mål",
+    "bb": "1X og Under 4,5",
+    "p": 0.6703380182642721,
+    "estOdds": 1.42,
+    "fair": 1.46,
+    "edge": -0.02,
+    "hit": true,
+    "score": "2-0",
+    "draws10": 5,
+    "alts": [
+      {
+        "key": "1X_u4.5",
+        "p": 0.67,
+        "fair": 1.46,
+        "hit": true
+      },
+      {
+        "key": "1X_o1.5",
+        "p": 0.625,
+        "fair": 1.64,
+        "hit": true
+      },
+      {
+        "key": "12_o1.5",
+        "p": 0.598,
+        "fair": 1.73,
+        "hit": true
+      },
+      {
+        "key": "1X_u3.5",
+        "p": 0.537,
+        "fair": 1.8,
+        "hit": true
+      },
+      {
+        "key": "12_o2.5",
+        "p": 0.472,
+        "fair": 2.23,
+        "hit": false
+      }
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "match": "DEP–RMA",
+    "pick": "RC Deportivo La Coruña eller Real Madrid CF (ikke uavgjort) + Over 1,5 mål",
+    "bb": "12 og Over 1,5",
+    "p": 0.8042617892693426,
+    "estOdds": 1.23,
+    "fair": 1.26,
+    "edge": 0.013,
+    "hit": true,
+    "score": "0-3",
+    "draws10": 3,
+    "alts": [
+      {
+        "key": "12_o1.5",
+        "p": 0.804,
+        "fair": 1.26,
+        "hit": true
+      },
+      {
+        "key": "12_o2.5",
+        "p": 0.7,
+        "fair": 1.46,
+        "hit": true
+      },
+      {
+        "key": "X2_o2.5",
+        "p": 0.699,
+        "fair": 1.46,
+        "hit": true
+      },
+      {
+        "key": "X2_u4.5",
+        "p": 0.608,
+        "fair": 1.6,
+        "hit": true
+      },
+      {
+        "key": "X2_u3.5",
+        "p": 0.419,
+        "fair": 2.28,
+        "hit": true
+      }
+    ]
   }
 ]

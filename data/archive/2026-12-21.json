@@ -1,0 +1,663 @@
+{
+  "generatedAt": "2026-12-21T01:23:49.217Z",
+  "date": "2026-12-21",
+  "fixtures": [
+    {
+      "id": 560701,
+      "label": "CHE–AVL",
+      "homeName": "Chelsea FC",
+      "awayName": "Aston Villa FC",
+      "kickoff": "2026-12-21T20:00:00Z",
+      "competition": "PL",
+      "formH": [
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 4,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 2,
+          "ga": 3,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 3,
+          "ga": 0,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 3,
+          "ga": 3,
+          "venue": "A"
+        }
+      ],
+      "formA": [
+        {
+          "r": "D",
+          "gf": 2,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 3,
+          "ga": 3,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 6,
+          "ga": 0,
+          "venue": "A"
+        }
+      ],
+      "odds": {
+        "dcHD": 1.39,
+        "dcAD": 1.86,
+        "pHome": 2.14,
+        "pDraw": 3.96,
+        "pAway": 3.5,
+        "o15": null,
+        "o25": 1.51,
+        "o35": 2.36,
+        "u35": 1.69,
+        "u45": null,
+        "btts": null
+      },
+      "oddsHistory": [],
+      "oddsUnibet": {
+        "bookmaker": "unibet_se",
+        "dcReal": false,
+        "odds": {
+          "dcHD": 1.36,
+          "dcAD": 1.83,
+          "pHome": 2.1,
+          "pDraw": 3.9,
+          "pAway": 3.45,
+          "o15": null,
+          "o25": null,
+          "o35": 2.33,
+          "u35": 1.62,
+          "u45": null,
+          "btts": null
+        },
+        "totals": {
+          "line": 3.5,
+          "over": 2.33,
+          "under": 1.62
+        }
+      },
+      "oddsRef": {
+        "bookmaker": "konsensus",
+        "n": 7,
+        "spread": 0.019650362101168772,
+        "odds": {
+          "pHome": 2.1597948537559573,
+          "pDraw": 3.977958207579491,
+          "pAway": 3.50130472117762
+        },
+        "totals": {
+          "line": 3.5,
+          "over": 2.427984666577433,
+          "under": 1.7002876315169273
+        }
+      },
+      "combos": [
+        {
+          "key": "12_o1.5",
+          "result": "12",
+          "line": 1.5,
+          "over": true,
+          "label": "Chelsea FC eller Aston Villa FC (ikke uavgjort) + Over 1,5 mål",
+          "bb": "12 og Over 1,5",
+          "p": 0.6481717111223502,
+          "pMarket": 0.6481717111223502,
+          "pModel": null,
+          "edge": 0,
+          "fairMarket": 1.542801055400022,
+          "estBB": 1.5119450342920215
+        },
+        {
+          "key": "1X_o1.5",
+          "result": "1X",
+          "line": 1.5,
+          "over": true,
+          "label": "Chelsea FC eller uavgjort + Over 1,5 mål",
+          "bb": "1X og Over 1,5",
+          "p": 0.6057515398773974,
+          "pMarket": 0.6057515398773974,
+          "pModel": null,
+          "edge": 0,
+          "fairMarket": 1.650841861999059,
+          "estBB": 1.6178250247590777
+        },
+        {
+          "key": "1X_u4.5",
+          "result": "1X",
+          "line": 4.5,
+          "over": false,
+          "label": "Chelsea FC eller uavgjort + Under 4,5 mål",
+          "bb": "1X og Under 4,5",
+          "p": 0.5599287252340177,
+          "pMarket": 0.5599287252340177,
+          "pModel": null,
+          "edge": 0,
+          "fairMarket": 1.7859415938735024,
+          "estBB": 1.7323633460572974
+        }
+      ],
+      "comboFit": {
+        "lambdaH": 1.8400000000000005,
+        "lambdaA": 1.4200000000000002,
+        "err": 0.0010180329854462494,
+        "marketTotal": 3.2600000000000007,
+        "leagueAdj": 0,
+        "h2hAdj": 0,
+        "refBooks": 7,
+        "refSpread": 0.019650362101168772
+      },
+      "comboPick": {
+        "key": "12_o1.5",
+        "result": "12",
+        "line": 1.5,
+        "over": true,
+        "label": "Chelsea FC eller Aston Villa FC (ikke uavgjort) + Over 1,5 mål",
+        "bb": "12 og Over 1,5",
+        "p": 0.6481717111223502,
+        "pMarket": 0.6481717111223502,
+        "pModel": null,
+        "edge": 0,
+        "fairMarket": 1.542801055400022,
+        "estBB": 1.5119450342920215
+      },
+      "comboOver": {
+        "key": "12_o1.5",
+        "result": "12",
+        "line": 1.5,
+        "over": true,
+        "label": "Chelsea FC eller Aston Villa FC (ikke uavgjort) + Over 1,5 mål",
+        "bb": "12 og Over 1,5",
+        "p": 0.6481717111223502,
+        "pMarket": 0.6481717111223502,
+        "pModel": null,
+        "edge": 0,
+        "fairMarket": 1.542801055400022,
+        "estBB": 1.5119450342920215
+      },
+      "comboUnder": {
+        "key": "1X_u4.5",
+        "result": "1X",
+        "line": 4.5,
+        "over": false,
+        "label": "Chelsea FC eller uavgjort + Under 4,5 mål",
+        "bb": "1X og Under 4,5",
+        "p": 0.5599287252340177,
+        "pMarket": 0.5599287252340177,
+        "pModel": null,
+        "edge": 0,
+        "fairMarket": 1.7859415938735024,
+        "estBB": 1.7323633460572974
+      },
+      "comboAlts": [
+        {
+          "key": "12_o1.5",
+          "result": "12",
+          "line": 1.5,
+          "over": true,
+          "label": "Chelsea FC eller Aston Villa FC (ikke uavgjort) + Over 1,5 mål",
+          "bb": "12 og Over 1,5",
+          "p": 0.6481717111223502,
+          "pMarket": 0.6481717111223502,
+          "pModel": null,
+          "edge": 0,
+          "fairMarket": 1.542801055400022,
+          "estBB": 1.5119450342920215
+        },
+        {
+          "key": "1X_o1.5",
+          "result": "1X",
+          "line": 1.5,
+          "over": true,
+          "label": "Chelsea FC eller uavgjort + Over 1,5 mål",
+          "bb": "1X og Over 1,5",
+          "p": 0.6057515398773974,
+          "pMarket": 0.6057515398773974,
+          "pModel": null,
+          "edge": 0,
+          "fairMarket": 1.650841861999059,
+          "estBB": 1.6178250247590777
+        },
+        {
+          "key": "1X_u4.5",
+          "result": "1X",
+          "line": 4.5,
+          "over": false,
+          "label": "Chelsea FC eller uavgjort + Under 4,5 mål",
+          "bb": "1X og Under 4,5",
+          "p": 0.5599287252340177,
+          "pMarket": 0.5599287252340177,
+          "pModel": null,
+          "edge": 0,
+          "fairMarket": 1.7859415938735024,
+          "estBB": 1.7323633460572974
+        },
+        {
+          "key": "12_o2.5",
+          "result": "12",
+          "line": 2.5,
+          "over": true,
+          "label": "Chelsea FC eller Aston Villa FC (ikke uavgjort) + Over 2,5 mål",
+          "bb": "12 og Over 2,5",
+          "p": 0.5444846392255356,
+          "pMarket": 0.5444846392255356,
+          "pModel": null,
+          "edge": 0,
+          "fairMarket": 1.8365991030020252,
+          "estBB": 1.7998671209419848
+        },
+        {
+          "key": "1X_o2.5",
+          "result": "1X",
+          "line": 2.5,
+          "over": true,
+          "label": "Chelsea FC eller uavgjort + Over 2,5 mål",
+          "bb": "1X og Over 2,5",
+          "p": 0.42742728132586616,
+          "pMarket": 0.42742728132586616,
+          "pModel": null,
+          "edge": 0,
+          "fairMarket": 2.339579254038327,
+          "estBB": 2.29278766895756
+        },
+        {
+          "key": "1X_u3.5",
+          "result": "1X",
+          "line": 3.5,
+          "over": false,
+          "label": "Chelsea FC eller uavgjort + Under 3,5 mål",
+          "bb": "1X og Under 3,5",
+          "p": 0.4194812191751429,
+          "pMarket": 0.4194812191751429,
+          "pModel": null,
+          "edge": 0,
+          "fairMarket": 2.3838969524461056,
+          "estBB": 2.3123800438727224
+        }
+      ],
+      "pickedAt": "2026-12-21T01:23:49.624Z"
+    },
+    {
+      "id": 564788,
+      "label": "ATH–BET",
+      "homeName": "Athletic Club",
+      "awayName": "Real Betis Balompié",
+      "kickoff": "2026-12-21T20:00:00Z",
+      "competition": "PD",
+      "formH": [
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 4,
+          "ga": 3,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 5,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "A"
+        }
+      ],
+      "formA": [
+        {
+          "r": "W",
+          "gf": 2,
+          "ga": 0,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 1,
+          "venue": "H"
+        },
+        {
+          "r": "W",
+          "gf": 6,
+          "ga": 5,
+          "venue": "A"
+        },
+        {
+          "r": "D",
+          "gf": 0,
+          "ga": 0,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 1,
+          "ga": 1,
+          "venue": "H"
+        }
+      ],
+      "odds": {
+        "dcHD": 1.34,
+        "dcAD": 1.99,
+        "pHome": 2.01,
+        "pDraw": 4,
+        "pAway": 3.95,
+        "o15": null,
+        "o25": 1.77,
+        "o35": null,
+        "u35": null,
+        "u45": null,
+        "btts": null
+      },
+      "oddsHistory": [],
+      "oddsUnibet": {
+        "bookmaker": "unibet_se",
+        "dcReal": false,
+        "odds": {
+          "dcHD": 1.29,
+          "dcAD": 1.95,
+          "pHome": 1.92,
+          "pDraw": 3.9,
+          "pAway": 3.9,
+          "o15": null,
+          "o25": 1.63,
+          "o35": null,
+          "u35": null,
+          "u45": null,
+          "btts": null
+        },
+        "totals": {
+          "line": 2.5,
+          "over": 1.63,
+          "under": 2.23
+        }
+      },
+      "oddsRef": {
+        "bookmaker": "konsensus",
+        "n": 7,
+        "spread": 0.015740390032974727,
+        "odds": {
+          "pHome": 1.9927798749000938,
+          "pDraw": 4.018174012512685,
+          "pAway": 4.010923073406565
+        },
+        "totals": {
+          "line": 2.5,
+          "over": 1.7533675901148433,
+          "under": 2.32737326787254
+        }
+      },
+      "combos": [
+        {
+          "key": "12_o1.5",
+          "result": "12",
+          "line": 1.5,
+          "over": true,
+          "label": "Athletic Club eller Real Betis Balompié (ikke uavgjort) + Over 1,5 mål",
+          "bb": "12 og Over 1,5",
+          "p": 0.6327214860825718,
+          "pMarket": 0.61745819913591,
+          "pModel": null,
+          "edge": 0.0247195469556023,
+          "fairMarket": 1.6195428312385043,
+          "estBB": 1.5871519746137341
+        },
+        {
+          "key": "1X_o1.5",
+          "result": "1X",
+          "line": 1.5,
+          "over": true,
+          "label": "Athletic Club eller uavgjort + Over 1,5 mål",
+          "bb": "1X og Over 1,5",
+          "p": 0.628568509345533,
+          "pMarket": 0.6180232470628455,
+          "pModel": null,
+          "edge": 0.01706288935376432,
+          "fairMarket": 1.6180621113404687,
+          "estBB": 1.5857008691136594
+        },
+        {
+          "key": "1X_u4.5",
+          "result": "1X",
+          "line": 4.5,
+          "over": false,
+          "label": "Athletic Club eller uavgjort + Under 4,5 mål",
+          "bb": "1X og Under 4,5",
+          "p": 0.6109409688652203,
+          "pMarket": 0.624868926923432,
+          "pModel": null,
+          "edge": -0.022289407359054603,
+          "fairMarket": 1.600335617460675,
+          "estBB": 1.5523255489368548
+        }
+      ],
+      "comboFit": {
+        "lambdaH": 1.7900000000000005,
+        "lambdaA": 1.2,
+        "err": 0.007422420338439148,
+        "marketTotal": 2.99,
+        "leagueAdj": 0.10523076923076927,
+        "h2hAdj": 0,
+        "refBooks": 7,
+        "refSpread": 0.015740390032974727
+      },
+      "comboPick": {
+        "key": "12_o1.5",
+        "result": "12",
+        "line": 1.5,
+        "over": true,
+        "label": "Athletic Club eller Real Betis Balompié (ikke uavgjort) + Over 1,5 mål",
+        "bb": "12 og Over 1,5",
+        "p": 0.6327214860825718,
+        "pMarket": 0.61745819913591,
+        "pModel": null,
+        "edge": 0.0247195469556023,
+        "fairMarket": 1.6195428312385043,
+        "estBB": 1.5871519746137341
+      },
+      "comboOver": {
+        "key": "12_o1.5",
+        "result": "12",
+        "line": 1.5,
+        "over": true,
+        "label": "Athletic Club eller Real Betis Balompié (ikke uavgjort) + Over 1,5 mål",
+        "bb": "12 og Over 1,5",
+        "p": 0.6327214860825718,
+        "pMarket": 0.61745819913591,
+        "pModel": null,
+        "edge": 0.0247195469556023,
+        "fairMarket": 1.6195428312385043,
+        "estBB": 1.5871519746137341
+      },
+      "comboUnder": {
+        "key": "1X_u4.5",
+        "result": "1X",
+        "line": 4.5,
+        "over": false,
+        "label": "Athletic Club eller uavgjort + Under 4,5 mål",
+        "bb": "1X og Under 4,5",
+        "p": 0.6109409688652203,
+        "pMarket": 0.624868926923432,
+        "pModel": null,
+        "edge": -0.022289407359054603,
+        "fairMarket": 1.600335617460675,
+        "estBB": 1.5523255489368548
+      },
+      "comboAlts": [
+        {
+          "key": "12_o1.5",
+          "result": "12",
+          "line": 1.5,
+          "over": true,
+          "label": "Athletic Club eller Real Betis Balompié (ikke uavgjort) + Over 1,5 mål",
+          "bb": "12 og Over 1,5",
+          "p": 0.6327214860825718,
+          "pMarket": 0.61745819913591,
+          "pModel": null,
+          "edge": 0.0247195469556023,
+          "fairMarket": 1.6195428312385043,
+          "estBB": 1.5871519746137341
+        },
+        {
+          "key": "1X_o1.5",
+          "result": "1X",
+          "line": 1.5,
+          "over": true,
+          "label": "Athletic Club eller uavgjort + Over 1,5 mål",
+          "bb": "1X og Over 1,5",
+          "p": 0.628568509345533,
+          "pMarket": 0.6180232470628455,
+          "pModel": null,
+          "edge": 0.01706288935376432,
+          "fairMarket": 1.6180621113404687,
+          "estBB": 1.5857008691136594
+        },
+        {
+          "key": "1X_u4.5",
+          "result": "1X",
+          "line": 4.5,
+          "over": false,
+          "label": "Athletic Club eller uavgjort + Under 4,5 mål",
+          "bb": "1X og Under 4,5",
+          "p": 0.6109409688652203,
+          "pMarket": 0.624868926923432,
+          "pModel": null,
+          "edge": -0.022289407359054603,
+          "fairMarket": 1.600335617460675,
+          "estBB": 1.5523255489368548
+        },
+        {
+          "key": "12_o2.5",
+          "result": "12",
+          "line": 2.5,
+          "over": true,
+          "label": "Athletic Club eller Real Betis Balompié (ikke uavgjort) + Over 2,5 mål",
+          "bb": "12 og Over 2,5",
+          "p": 0.520086410800702,
+          "pMarket": 0.5006882496825251,
+          "pModel": null,
+          "edge": 0.03874299253173352,
+          "fairMarket": 1.997250785561828,
+          "estBB": 1.9573057698505913
+        },
+        {
+          "key": "1X_u3.5",
+          "result": "1X",
+          "line": 3.5,
+          "over": false,
+          "label": "Athletic Club eller uavgjort + Under 3,5 mål",
+          "bb": "1X og Under 3,5",
+          "p": 0.46912059779917575,
+          "pMarket": 0.4876694787603453,
+          "pModel": null,
+          "edge": -0.03803576350178961,
+          "fairMarket": 2.0505691734943055,
+          "estBB": 1.9890520982894762
+        },
+        {
+          "key": "1X_o2.5",
+          "result": "1X",
+          "line": 2.5,
+          "over": true,
+          "label": "Athletic Club eller uavgjort + Over 2,5 mål",
+          "bb": "1X og Over 2,5",
+          "p": 0.43312078751246125,
+          "pMarket": 0.4154005689839807,
+          "pModel": null,
+          "edge": 0.04265814698285575,
+          "fairMarket": 2.4073149501115956,
+          "estBB": 2.3591686511093637
+        }
+      ],
+      "pickedAt": "2026-12-21T01:23:49.682Z"
+    }
+  ],
+  "coupon": {
+    "kombikuponger": [
+      {
+        "slot": "21:00",
+        "skipped": 0,
+        "legs": [
+          {
+            "match": "CHE–AVL",
+            "home": "Chelsea FC",
+            "away": "Aston Villa FC",
+            "kickoff": "2026-12-21T20:00:00Z",
+            "key": "12_o1.5",
+            "result": "12",
+            "line": 1.5,
+            "over": true,
+            "label": "Chelsea FC eller Aston Villa FC (ikke uavgjort) + Over 1,5 mål",
+            "bb": "12 og Over 1,5",
+            "p": 0.6481717111223502,
+            "estBB": 1.5119450342920215,
+            "fair": 1.542801055400022
+          },
+          {
+            "match": "ATH–BET",
+            "home": "Athletic Club",
+            "away": "Real Betis Balompié",
+            "kickoff": "2026-12-21T20:00:00Z",
+            "key": "12_o1.5",
+            "result": "12",
+            "line": 1.5,
+            "over": true,
+            "label": "Athletic Club eller Real Betis Balompié (ikke uavgjort) + Over 1,5 mål",
+            "bb": "12 og Over 1,5",
+            "p": 0.6327214860825718,
+            "estBB": 1.5871519746137341,
+            "fair": 1.6195428312385043
+          }
+        ],
+        "p": 0.41011216829801683,
+        "estOdds": 2.399686546684012,
+        "ev": -0.015859347103839738
+      }
+    ],
+    "dagensKombi": null
+  },
+  "oddsUpdatedAt": "2026-12-21T01:23:49.697Z"
+}

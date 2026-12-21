@@ -390,5 +390,35 @@
       "MCI–HUL: 12 og Over 1,5",
       "BOU–COV: 1X og Over 1,5"
     ]
+  },
+  {
+    "date": "2026-12-20",
+    "kind": "slot",
+    "slot": "14:00",
+    "legs": 4,
+    "p": 0.2723898579006117,
+    "estOdds": 3.24,
+    "hit": true,
+    "picks": [
+      "RAY–MAL: 1X og Over 1,5",
+      "BHA–IPS: 1X og Over 1,5",
+      "ARS–MUN: 1X og Over 1,5",
+      "ALA–ELC: 1X og Under 4,5"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "kind": "dagens",
+    "slot": "dagens",
+    "legs": 4,
+    "p": 0.2902503215894566,
+    "estOdds": 3.13,
+    "hit": true,
+    "picks": [
+      "RAY–MAL: 1X og Over 1,5",
+      "BHA–IPS: 1X og Over 1,5",
+      "ALA–ELC: 1X og Under 4,5",
+      "DEP–RMA: 12 og Over 1,5"
+    ]
   }
 ]
