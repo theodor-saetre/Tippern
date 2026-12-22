@@ -4177,5 +4177,107 @@
         "hit": true
       }
     ]
+  },
+  {
+    "date": "2026-12-21",
+    "match": "CHE–AVL",
+    "pick": "Chelsea FC eller Aston Villa FC (ikke uavgjort) + Over 1,5 mål",
+    "bb": "12 og Over 1,5",
+    "p": 0.6481717111223502,
+    "estOdds": 1.51,
+    "fair": 1.54,
+    "edge": 0,
+    "hit": true,
+    "score": "0-2",
+    "draws10": 4,
+    "alts": [
+      {
+        "key": "12_o1.5",
+        "p": 0.648,
+        "fair": 1.54,
+        "hit": true
+      },
+      {
+        "key": "1X_o1.5",
+        "p": 0.606,
+        "fair": 1.65,
+        "hit": false
+      },
+      {
+        "key": "1X_u4.5",
+        "p": 0.56,
+        "fair": 1.79,
+        "hit": false
+      },
+      {
+        "key": "12_o2.5",
+        "p": 0.544,
+        "fair": 1.84,
+        "hit": false
+      },
+      {
+        "key": "1X_o2.5",
+        "p": 0.427,
+        "fair": 2.34,
+        "hit": false
+      },
+      {
+        "key": "1X_u3.5",
+        "p": 0.419,
+        "fair": 2.38,
+        "hit": false
+      }
+    ]
+  },
+  {
+    "date": "2026-12-21",
+    "match": "ATH–BET",
+    "pick": "Athletic Club eller Real Betis Balompié (ikke uavgjort) + Over 1,5 mål",
+    "bb": "12 og Over 1,5",
+    "p": 0.6327214860825718,
+    "estOdds": 1.59,
+    "fair": 1.62,
+    "edge": 0.025,
+    "hit": true,
+    "score": "2-1",
+    "draws10": 4,
+    "alts": [
+      {
+        "key": "12_o1.5",
+        "p": 0.633,
+        "fair": 1.62,
+        "hit": true
+      },
+      {
+        "key": "1X_o1.5",
+        "p": 0.629,
+        "fair": 1.62,
+        "hit": true
+      },
+      {
+        "key": "1X_u4.5",
+        "p": 0.611,
+        "fair": 1.6,
+        "hit": true
+      },
+      {
+        "key": "12_o2.5",
+        "p": 0.52,
+        "fair": 2,
+        "hit": true
+      },
+      {
+        "key": "1X_u3.5",
+        "p": 0.469,
+        "fair": 2.05,
+        "hit": true
+      },
+      {
+        "key": "1X_o2.5",
+        "p": 0.433,
+        "fair": 2.41,
+        "hit": true
+      }
+    ]
   }
 ]
