@@ -456,7 +456,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.3998351977832806,
-          "estBB": 1.357840141849782
+          "estBB": 1.357840141849782,
+          "hit": false
         },
         {
           "key": "1X_u3.5",
@@ -470,7 +471,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.6581640439393224,
-          "estBB": 1.6084191226211426
+          "estBB": 1.6084191226211426,
+          "hit": false
         },
         {
           "key": "1X_o1.5",
@@ -484,7 +486,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.7345430144371763,
-          "estBB": 1.6998521541484328
+          "estBB": 1.6998521541484328,
+          "hit": false
         }
       ],
       "comboFit": {
@@ -509,7 +512,8 @@
         "pModel": null,
         "edge": 0,
         "fairMarket": 1.3998351977832806,
-        "estBB": 1.357840141849782
+        "estBB": 1.357840141849782,
+        "hit": false
       },
       "comboOver": {
         "key": "1X_o1.5",
@@ -552,7 +556,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.3998351977832806,
-          "estBB": 1.357840141849782
+          "estBB": 1.357840141849782,
+          "hit": false
         },
         {
           "key": "1X_u3.5",
@@ -566,7 +571,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.6581640439393224,
-          "estBB": 1.6084191226211426
+          "estBB": 1.6084191226211426,
+          "hit": false
         },
         {
           "key": "1X_o1.5",
@@ -580,7 +586,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.7345430144371763,
-          "estBB": 1.6998521541484328
+          "estBB": 1.6998521541484328,
+          "hit": false
         },
         {
           "key": "12_o1.5",
@@ -594,10 +601,29 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.8722579967500235,
-          "estBB": 1.834812836815023
+          "estBB": 1.834812836815023,
+          "hit": true
         }
       ],
-      "pickedAt": "2026-12-26T01:27:31.393Z"
+      "pickedAt": "2026-12-26T01:27:31.393Z",
+      "result": {
+        "home": 0,
+        "away": 2
+      },
+      "outcomes": {
+        "pHome": false,
+        "pDraw": false,
+        "pAway": true,
+        "dcHD": false,
+        "dcAD": true,
+        "o15": true,
+        "o25": false,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": false
+      }
     },
     {
       "id": 560708,
@@ -734,7 +760,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.5040617344386484,
-          "estBB": 1.4589398824054889
+          "estBB": 1.4589398824054889,
+          "hit": true
         },
         {
           "key": "X2_o1.5",
@@ -748,7 +775,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.621058175952992,
-          "estBB": 1.5886370124339322
+          "estBB": 1.5886370124339322,
+          "hit": true
         },
         {
           "key": "12_o1.5",
@@ -762,7 +790,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.682906470538855,
-          "estBB": 1.6492483411280778
+          "estBB": 1.6492483411280778,
+          "hit": true
         }
       ],
       "comboFit": {
@@ -787,7 +816,8 @@
         "pModel": null,
         "edge": 0,
         "fairMarket": 1.5040617344386484,
-        "estBB": 1.4589398824054889
+        "estBB": 1.4589398824054889,
+        "hit": true
       },
       "comboOver": {
         "key": "X2_o1.5",
@@ -830,7 +860,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.5040617344386484,
-          "estBB": 1.4589398824054889
+          "estBB": 1.4589398824054889,
+          "hit": true
         },
         {
           "key": "X2_o1.5",
@@ -844,7 +875,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.621058175952992,
-          "estBB": 1.5886370124339322
+          "estBB": 1.5886370124339322,
+          "hit": true
         },
         {
           "key": "12_o1.5",
@@ -858,7 +890,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.682906470538855,
-          "estBB": 1.6492483411280778
+          "estBB": 1.6492483411280778,
+          "hit": true
         },
         {
           "key": "X2_u3.5",
@@ -872,7 +905,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.8756815048602993,
-          "estBB": 1.8194110597144904
+          "estBB": 1.8194110597144904,
+          "hit": false
         },
         {
           "key": "12_o2.5",
@@ -886,10 +920,29 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 2.1339824462651618,
-          "estBB": 2.0913027973398584
+          "estBB": 2.0913027973398584,
+          "hit": true
         }
       ],
-      "pickedAt": "2026-12-26T01:27:31.453Z"
+      "pickedAt": "2026-12-26T01:27:31.453Z",
+      "result": {
+        "home": 0,
+        "away": 4
+      },
+      "outcomes": {
+        "pHome": false,
+        "pDraw": false,
+        "pAway": true,
+        "dcHD": false,
+        "dcAD": true,
+        "o15": true,
+        "o25": true,
+        "o35": true,
+        "o45": false,
+        "u35": false,
+        "u45": true,
+        "btts": false
+      }
     },
     {
       "id": 560709,
@@ -1026,7 +1079,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.697223652870928,
-          "estBB": 1.6632791798135094
+          "estBB": 1.6632791798135094,
+          "hit": false
         },
         {
           "key": "1X_u4.5",
@@ -1040,7 +1094,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.6731170620926297,
-          "estBB": 1.6229235502298507
+          "estBB": 1.6229235502298507,
+          "hit": true
         },
         {
           "key": "1X_o1.5",
@@ -1054,7 +1109,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.8047003627153495,
-          "estBB": 1.7686063554610425
+          "estBB": 1.7686063554610425,
+          "hit": false
         }
       ],
       "comboFit": {
@@ -1079,7 +1135,8 @@
         "pModel": null,
         "edge": 0,
         "fairMarket": 1.697223652870928,
-        "estBB": 1.6632791798135094
+        "estBB": 1.6632791798135094,
+        "hit": false
       },
       "comboOver": {
         "key": "12_o1.5",
@@ -1122,7 +1179,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.6731170620926297,
-          "estBB": 1.6229235502298507
+          "estBB": 1.6229235502298507,
+          "hit": true
         },
         {
           "key": "12_o1.5",
@@ -1136,7 +1194,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.697223652870928,
-          "estBB": 1.6632791798135094
+          "estBB": 1.6632791798135094,
+          "hit": false
         },
         {
           "key": "1X_o1.5",
@@ -1150,7 +1209,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.8047003627153495,
-          "estBB": 1.7686063554610425
+          "estBB": 1.7686063554610425,
+          "hit": false
         },
         {
           "key": "1X_u3.5",
@@ -1164,7 +1224,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 2.0972585704739677,
-          "estBB": 2.0343408133597487
+          "estBB": 2.0343408133597487,
+          "hit": true
         },
         {
           "key": "12_o2.5",
@@ -1178,10 +1239,29 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 2.123294703719783,
-          "estBB": 2.080828809645387
+          "estBB": 2.080828809645387,
+          "hit": false
         }
       ],
-      "pickedAt": "2026-12-26T01:27:31.512Z"
+      "pickedAt": "2026-12-26T01:27:31.512Z",
+      "result": {
+        "home": 1,
+        "away": 0
+      },
+      "outcomes": {
+        "pHome": true,
+        "pDraw": false,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": false,
+        "o15": false,
+        "o25": false,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": false
+      }
     },
     {
       "id": 560711,
@@ -1318,7 +1398,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.4793514784996105,
-          "estBB": 1.4497644489296182
+          "estBB": 1.4497644489296182,
+          "hit": false
         },
         {
           "key": "12_o1.5",
@@ -1332,7 +1413,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.5428440603379434,
-          "estBB": 1.5119871791311845
+          "estBB": 1.5119871791311845,
+          "hit": false
         },
         {
           "key": "X2_u4.5",
@@ -1346,7 +1428,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.546814536550087,
-          "estBB": 1.5004101004535844
+          "estBB": 1.5004101004535844,
+          "hit": true
         }
       ],
       "comboFit": {
@@ -1371,7 +1454,8 @@
         "pModel": null,
         "edge": 0,
         "fairMarket": 1.4793514784996105,
-        "estBB": 1.4497644489296182
+        "estBB": 1.4497644489296182,
+        "hit": false
       },
       "comboOver": {
         "key": "X2_o1.5",
@@ -1414,7 +1498,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.4793514784996105,
-          "estBB": 1.4497644489296182
+          "estBB": 1.4497644489296182,
+          "hit": false
         },
         {
           "key": "12_o1.5",
@@ -1428,7 +1513,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.5428440603379434,
-          "estBB": 1.5119871791311845
+          "estBB": 1.5119871791311845,
+          "hit": false
         },
         {
           "key": "X2_u4.5",
@@ -1442,7 +1528,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.546814536550087,
-          "estBB": 1.5004101004535844
+          "estBB": 1.5004101004535844,
+          "hit": true
         },
         {
           "key": "12_o2.5",
@@ -1456,7 +1543,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 1.8829771836309726,
-          "estBB": 1.845317639958353
+          "estBB": 1.845317639958353,
+          "hit": false
         },
         {
           "key": "X2_u3.5",
@@ -1470,7 +1558,8 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 2.019191560320814,
-          "estBB": 1.9586158135111895
+          "estBB": 1.9586158135111895,
+          "hit": true
         },
         {
           "key": "X2_o2.5",
@@ -1484,10 +1573,29 @@
           "pModel": null,
           "edge": 0,
           "fairMarket": 2.107733372477052,
-          "estBB": 2.065578705027511
+          "estBB": 2.065578705027511,
+          "hit": false
         }
       ],
-      "pickedAt": "2026-12-26T01:27:31.570Z"
+      "pickedAt": "2026-12-26T01:27:31.570Z",
+      "result": {
+        "home": 0,
+        "away": 0
+      },
+      "outcomes": {
+        "pHome": false,
+        "pDraw": true,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": true,
+        "o15": false,
+        "o25": false,
+        "o35": false,
+        "o45": false,
+        "u35": true,
+        "u45": true,
+        "btts": false
+      }
     },
     {
       "id": 560710,
@@ -1881,54 +1989,71 @@
         }
       ],
       "odds": {
-        "dcHD": 2.05,
-        "dcAD": 1.35,
-        "pHome": 4,
-        "pDraw": 4.2,
-        "pAway": 1.98,
+        "dcHD": 1.92,
+        "dcAD": 1.3,
+        "pHome": 4.1,
+        "pDraw": 3.95,
+        "pAway": 2.02,
         "o15": null,
-        "o25": 1.55,
-        "o35": 2.45,
-        "u35": 1.65,
+        "o25": 1.66,
+        "o35": 2.55,
+        "u35": 1.57,
         "u45": null,
-        "btts": null
+        "btts": 1.56
       },
-      "oddsHistory": [],
+      "oddsHistory": [
+        {
+          "at": "2026-12-26T01:27:31.703Z",
+          "odds": {
+            "dcHD": 2.05,
+            "dcAD": 1.35,
+            "pHome": 4,
+            "pDraw": 4.2,
+            "pAway": 1.98,
+            "o15": null,
+            "o25": 1.55,
+            "o35": 2.45,
+            "u35": 1.65,
+            "u45": null,
+            "btts": null
+          }
+        }
+      ],
       "oddsUnibet": {
         "bookmaker": "unibet_se",
         "dcReal": false,
         "odds": {
-          "dcHD": 2.05,
-          "dcAD": 1.3,
-          "pHome": 4,
-          "pDraw": 4.2,
-          "pAway": 1.88,
+          "dcHD": 2,
+          "dcAD": 1.27,
+          "pHome": 4.1,
+          "pDraw": 3.9,
+          "pAway": 1.89,
           "o15": null,
           "o25": null,
-          "o35": 2.4,
-          "u35": 1.57,
+          "o35": 2.55,
+          "u35": 1.53,
           "u45": null,
           "btts": null
         },
         "totals": {
           "line": 3.5,
-          "over": 2.4,
-          "under": 1.57
+          "over": 2.55,
+          "under": 1.53
         }
       },
       "oddsRef": {
         "bookmaker": "konsensus",
         "n": 7,
-        "spread": 0.020375247349449538,
+        "spread": 0.02541890748604858,
         "odds": {
-          "pHome": 3.9232986693587186,
-          "pDraw": 4.184307331287182,
-          "pAway": 1.9757993628070607
+          "pHome": 3.970802359753209,
+          "pDraw": 3.958372023742797,
+          "pAway": 2.018030621098059
         },
         "totals": {
           "line": 3.5,
-          "over": 2.513794170021522,
-          "under": 1.6605917896921103
+          "over": 2.6267267214256713,
+          "under": 1.6147314031477855
         }
       },
       "combos": [
@@ -1939,12 +2064,12 @@
           "over": true,
           "label": "Newcastle United FC eller Manchester City FC (ikke uavgjort) + Over 1,5 mål",
           "bb": "12 og Over 1,5",
-          "p": 0.6484872507737619,
-          "pMarket": 0.6484872507737619,
+          "p": 0.622896021052291,
+          "pMarket": 0.6358824516198816,
           "pModel": null,
-          "edge": 0,
-          "fairMarket": 1.5420503622959745,
-          "estBB": 1.511209355050055
+          "edge": -0.020422690600296,
+          "fairMarket": 1.5726177023010237,
+          "estBB": 1.5411653482550032
         },
         {
           "key": "X2_o1.5",
@@ -1953,12 +2078,12 @@
           "over": true,
           "label": "Manchester City FC eller uavgjort + Over 1,5 mål",
           "bb": "X2 og Over 1,5",
-          "p": 0.6342721080469096,
-          "pMarket": 0.6342721080469096,
+          "p": 0.6152552396922212,
+          "pMarket": 0.6239858813691406,
           "pModel": null,
-          "edge": 0,
-          "fairMarket": 1.5766103968835437,
-          "estBB": 1.5450781889458727
+          "edge": -0.013991729520807072,
+          "fairMarket": 1.6026003630175332,
+          "estBB": 1.5705483557571824
         },
         {
           "key": "X2_u4.5",
@@ -1967,23 +2092,23 @@
           "over": false,
           "label": "Manchester City FC eller uavgjort + Under 4,5 mål",
           "bb": "X2 og Under 4,5",
-          "p": 0.5894654924459486,
-          "pMarket": 0.5894654924459486,
+          "p": 0.6121618865256931,
+          "pMarket": 0.5999580194199605,
           "pModel": null,
-          "edge": 0,
-          "fairMarket": 1.6964521465888789,
-          "estBB": 1.6455585821912124
+          "edge": 0.020341201735300185,
+          "fairMarket": 1.6667832875486857,
+          "estBB": 1.616779788922225
         }
       ],
       "comboFit": {
-        "lambdaH": 1.31,
-        "lambdaA": 1.9100000000000006,
-        "err": 0.006391450441923022,
-        "marketTotal": 3.2200000000000006,
-        "leagueAdj": 0,
+        "lambdaH": 1.28,
+        "lambdaA": 1.8500000000000005,
+        "err": 0.0011522112366912996,
+        "marketTotal": 3.130000000000001,
+        "leagueAdj": -0.09174193548387094,
         "h2hAdj": 0,
         "refBooks": 7,
-        "refSpread": 0.020375247349449538
+        "refSpread": 0.02541890748604858
       },
       "comboPick": {
         "key": "12_o1.5",
@@ -1992,12 +2117,12 @@
         "over": true,
         "label": "Newcastle United FC eller Manchester City FC (ikke uavgjort) + Over 1,5 mål",
         "bb": "12 og Over 1,5",
-        "p": 0.6484872507737619,
-        "pMarket": 0.6484872507737619,
+        "p": 0.622896021052291,
+        "pMarket": 0.6358824516198816,
         "pModel": null,
-        "edge": 0,
-        "fairMarket": 1.5420503622959745,
-        "estBB": 1.511209355050055
+        "edge": -0.020422690600296,
+        "fairMarket": 1.5726177023010237,
+        "estBB": 1.5411653482550032
       },
       "comboOver": {
         "key": "12_o1.5",
@@ -2006,12 +2131,12 @@
         "over": true,
         "label": "Newcastle United FC eller Manchester City FC (ikke uavgjort) + Over 1,5 mål",
         "bb": "12 og Over 1,5",
-        "p": 0.6484872507737619,
-        "pMarket": 0.6484872507737619,
+        "p": 0.622896021052291,
+        "pMarket": 0.6358824516198816,
         "pModel": null,
-        "edge": 0,
-        "fairMarket": 1.5420503622959745,
-        "estBB": 1.511209355050055
+        "edge": -0.020422690600296,
+        "fairMarket": 1.5726177023010237,
+        "estBB": 1.5411653482550032
       },
       "comboUnder": {
         "key": "X2_u4.5",
@@ -2020,12 +2145,12 @@
         "over": false,
         "label": "Manchester City FC eller uavgjort + Under 4,5 mål",
         "bb": "X2 og Under 4,5",
-        "p": 0.5894654924459486,
-        "pMarket": 0.5894654924459486,
+        "p": 0.6121618865256931,
+        "pMarket": 0.5999580194199605,
         "pModel": null,
-        "edge": 0,
-        "fairMarket": 1.6964521465888789,
-        "estBB": 1.6455585821912124
+        "edge": 0.020341201735300185,
+        "fairMarket": 1.6667832875486857,
+        "estBB": 1.616779788922225
       },
       "comboAlts": [
         {
@@ -2035,12 +2160,12 @@
           "over": true,
           "label": "Newcastle United FC eller Manchester City FC (ikke uavgjort) + Over 1,5 mål",
           "bb": "12 og Over 1,5",
-          "p": 0.6484872507737619,
-          "pMarket": 0.6484872507737619,
+          "p": 0.622896021052291,
+          "pMarket": 0.6358824516198816,
           "pModel": null,
-          "edge": 0,
-          "fairMarket": 1.5420503622959745,
-          "estBB": 1.511209355050055
+          "edge": -0.020422690600296,
+          "fairMarket": 1.5726177023010237,
+          "estBB": 1.5411653482550032
         },
         {
           "key": "X2_o1.5",
@@ -2049,12 +2174,12 @@
           "over": true,
           "label": "Manchester City FC eller uavgjort + Over 1,5 mål",
           "bb": "X2 og Over 1,5",
-          "p": 0.6342721080469096,
-          "pMarket": 0.6342721080469096,
+          "p": 0.6152552396922212,
+          "pMarket": 0.6239858813691406,
           "pModel": null,
-          "edge": 0,
-          "fairMarket": 1.5766103968835437,
-          "estBB": 1.5450781889458727
+          "edge": -0.013991729520807072,
+          "fairMarket": 1.6026003630175332,
+          "estBB": 1.5705483557571824
         },
         {
           "key": "X2_u4.5",
@@ -2063,12 +2188,12 @@
           "over": false,
           "label": "Manchester City FC eller uavgjort + Under 4,5 mål",
           "bb": "X2 og Under 4,5",
-          "p": 0.5894654924459486,
-          "pMarket": 0.5894654924459486,
+          "p": 0.6121618865256931,
+          "pMarket": 0.5999580194199605,
           "pModel": null,
-          "edge": 0,
-          "fairMarket": 1.6964521465888789,
-          "estBB": 1.6455585821912124
+          "edge": 0.020341201735300185,
+          "fairMarket": 1.6667832875486857,
+          "estBB": 1.616779788922225
         },
         {
           "key": "12_o2.5",
@@ -2077,26 +2202,12 @@
           "over": true,
           "label": "Newcastle United FC eller Manchester City FC (ikke uavgjort) + Over 2,5 mål",
           "bb": "12 og Over 2,5",
-          "p": 0.5413237755766029,
-          "pMarket": 0.5413237755766029,
+          "p": 0.508645097583681,
+          "pMarket": 0.5252567418712765,
           "pModel": null,
-          "edge": 0,
-          "fairMarket": 1.8473232566495494,
-          "estBB": 1.8103767915165585
-        },
-        {
-          "key": "X2_o2.5",
-          "result": "X2",
-          "line": 2.5,
-          "over": true,
-          "label": "Manchester City FC eller uavgjort + Over 2,5 mål",
-          "bb": "X2 og Over 2,5",
-          "p": 0.44842420778517583,
-          "pMarket": 0.44842420778517583,
-          "pModel": null,
-          "edge": 0,
-          "fairMarket": 2.230031257543225,
-          "estBB": 2.1854306323923605
+          "edge": -0.0316257612009222,
+          "fairMarket": 1.9038308702852744,
+          "estBB": 1.865754252879569
         },
         {
           "key": "X2_u3.5",
@@ -2105,15 +2216,30 @@
           "over": false,
           "label": "Manchester City FC eller uavgjort + Under 3,5 mål",
           "bb": "X2 og Under 3,5",
-          "p": 0.4439902655926465,
-          "pMarket": 0.4439902655926465,
+          "p": 0.47429600623621293,
+          "pMarket": 0.4582832529045738,
           "pModel": null,
-          "edge": 0,
-          "fairMarket": 2.2523016324810214,
-          "estBB": 2.184732583506591
+          "edge": 0.034940734207831614,
+          "fairMarket": 2.182056607266479,
+          "estBB": 2.1165949090484846
+        },
+        {
+          "key": "X2_o2.5",
+          "result": "X2",
+          "line": 2.5,
+          "over": true,
+          "label": "Manchester City FC eller uavgjort + Over 2,5 mål",
+          "bb": "X2 og Over 2,5",
+          "p": 0.4171762087530981,
+          "pMarket": 0.4321919534191684,
+          "pModel": null,
+          "edge": -0.034743230518933466,
+          "fairMarket": 2.3137867146502233,
+          "estBB": 2.2675109803572187
         }
       ],
-      "pickedAt": "2026-12-26T01:27:31.689Z"
+      "pickedAt": "2026-12-26T19:30:11.715Z",
+      "oddsLocked": true
     }
   ],
   "coupon": {
@@ -2158,7 +2284,8 @@
             "bb": "1X og Under 4,5",
             "p": 0.7143698069483875,
             "estBB": 1.357840141849782,
-            "fair": 1.3998351977832806
+            "fair": 1.3998351977832806,
+            "hit": false
           },
           {
             "match": "IPS–BRE",
@@ -2173,7 +2300,8 @@
             "bb": "X2 og Over 1,5",
             "p": 0.6759718799309419,
             "estBB": 1.4497644489296182,
-            "fair": 1.4793514784996105
+            "fair": 1.4793514784996105,
+            "hit": false
           },
           {
             "match": "FUL–BHA",
@@ -2188,7 +2316,8 @@
             "bb": "X2 og Under 4,5",
             "p": 0.664866326363408,
             "estBB": 1.4589398824054889,
-            "fair": 1.5040617344386484
+            "fair": 1.5040617344386484,
+            "hit": true
           },
           {
             "match": "TOT–BOU",
@@ -2203,13 +2332,14 @@
             "bb": "12 og Over 1,5",
             "p": 0.5891975393510787,
             "estBB": 1.6632791798135094,
-            "fair": 1.697223652870928
+            "fair": 1.697223652870928,
+            "hit": false
           }
         ],
         "p": 0.18916769966249572,
         "estOdds": 4.776927359227993,
         "ev": -0.0963596400000003,
-        "hit": null
+        "hit": false
       },
       {
         "slot": "18:30",
@@ -2248,9 +2378,9 @@
             "over": true,
             "label": "Newcastle United FC eller Manchester City FC (ikke uavgjort) + Over 1,5 mål",
             "bb": "12 og Over 1,5",
-            "p": 0.6484872507737619,
-            "estBB": 1.511209355050055,
-            "fair": 1.5420503622959745
+            "p": 0.622896021052291,
+            "estBB": 1.5411653482550032,
+            "fair": 1.5726177023010237
           }
         ],
         "hit": null
@@ -2271,7 +2401,8 @@
           "bb": "1X og Under 4,5",
           "p": 0.7143698069483875,
           "estBB": 1.357840141849782,
-          "fair": 1.3998351977832806
+          "fair": 1.3998351977832806,
+          "hit": false
         },
         {
           "match": "FUL–BHA",
@@ -2286,7 +2417,8 @@
           "bb": "X2 og Under 4,5",
           "p": 0.664866326363408,
           "estBB": 1.4589398824054889,
-          "fair": 1.5040617344386484
+          "fair": 1.5040617344386484,
+          "hit": true
         },
         {
           "match": "IPS–BRE",
@@ -2301,7 +2433,8 @@
           "bb": "X2 og Over 1,5",
           "p": 0.6759718799309419,
           "estBB": 1.4497644489296182,
-          "fair": 1.4793514784996105
+          "fair": 1.4793514784996105,
+          "hit": false
         },
         {
           "match": "HUL–LIV",
@@ -2322,10 +2455,10 @@
       "p": 0.23449216352367389,
       "estOdds": 3.8536057939896557,
       "ev": -0.09635964000000052,
-      "hit": null
+      "hit": false
     }
   },
-  "oddsUpdatedAt": "2026-12-26T01:27:31.703Z",
+  "oddsUpdatedAt": "2026-12-26T19:30:11.724Z",
   "resultsChecked": false,
-  "resultsCheckedAt": "2026-12-26T15:23:15.665Z"
+  "resultsCheckedAt": "2026-12-26T19:30:42.264Z"
 }
