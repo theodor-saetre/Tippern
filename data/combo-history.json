@@ -4279,5 +4279,332 @@
         "hit": true
       }
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "match": "AVL–LEE",
+    "pick": "Aston Villa FC eller uavgjort + Under 4,5 mål",
+    "bb": "1X og Under 4,5",
+    "p": 0.6245126865631029,
+    "estOdds": 1.55,
+    "fair": 1.6,
+    "edge": 0,
+    "hit": true,
+    "score": "2-0",
+    "draws10": 3,
+    "alts": [
+      {
+        "key": "1X_u4.5",
+        "p": 0.625,
+        "fair": 1.6,
+        "hit": true
+      },
+      {
+        "key": "12_o1.5",
+        "p": 0.575,
+        "fair": 1.74,
+        "hit": true
+      },
+      {
+        "key": "1X_o1.5",
+        "p": 0.56,
+        "fair": 1.79,
+        "hit": true
+      },
+      {
+        "key": "1X_u3.5",
+        "p": 0.505,
+        "fair": 1.98,
+        "hit": true
+      },
+      {
+        "key": "12_o2.5",
+        "p": 0.453,
+        "fair": 2.21,
+        "hit": false
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "match": "EVE–SUN",
+    "pick": "Everton FC eller uavgjort + Under 4,5 mål",
+    "bb": "1X og Under 4,5",
+    "p": 0.7143698069483875,
+    "estOdds": 1.36,
+    "fair": 1.4,
+    "edge": 0,
+    "hit": false,
+    "score": "0-2",
+    "draws10": 4,
+    "alts": [
+      {
+        "key": "1X_u4.5",
+        "p": 0.714,
+        "fair": 1.4,
+        "hit": false
+      },
+      {
+        "key": "1X_u3.5",
+        "p": 0.603,
+        "fair": 1.66,
+        "hit": false
+      },
+      {
+        "key": "1X_o1.5",
+        "p": 0.577,
+        "fair": 1.73,
+        "hit": false
+      },
+      {
+        "key": "12_o1.5",
+        "p": 0.534,
+        "fair": 1.87,
+        "hit": true
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "match": "FUL–BHA",
+    "pick": "Brighton & Hove Albion FC eller uavgjort + Under 4,5 mål",
+    "bb": "X2 og Under 4,5",
+    "p": 0.664866326363408,
+    "estOdds": 1.46,
+    "fair": 1.5,
+    "edge": 0,
+    "hit": true,
+    "score": "0-4",
+    "draws10": 4,
+    "alts": [
+      {
+        "key": "X2_u4.5",
+        "p": 0.665,
+        "fair": 1.5,
+        "hit": true
+      },
+      {
+        "key": "X2_o1.5",
+        "p": 0.617,
+        "fair": 1.62,
+        "hit": true
+      },
+      {
+        "key": "12_o1.5",
+        "p": 0.594,
+        "fair": 1.68,
+        "hit": true
+      },
+      {
+        "key": "X2_u3.5",
+        "p": 0.533,
+        "fair": 1.88,
+        "hit": false
+      },
+      {
+        "key": "12_o2.5",
+        "p": 0.469,
+        "fair": 2.13,
+        "hit": true
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "match": "TOT–BOU",
+    "pick": "Tottenham Hotspur FC eller AFC Bournemouth (ikke uavgjort) + Over 1,5 mål",
+    "bb": "12 og Over 1,5",
+    "p": 0.5891975393510787,
+    "estOdds": 1.66,
+    "fair": 1.7,
+    "edge": 0,
+    "hit": false,
+    "score": "1-0",
+    "draws10": 4,
+    "alts": [
+      {
+        "key": "1X_u4.5",
+        "p": 0.598,
+        "fair": 1.67,
+        "hit": true
+      },
+      {
+        "key": "12_o1.5",
+        "p": 0.589,
+        "fair": 1.7,
+        "hit": false
+      },
+      {
+        "key": "1X_o1.5",
+        "p": 0.554,
+        "fair": 1.8,
+        "hit": false
+      },
+      {
+        "key": "1X_u3.5",
+        "p": 0.477,
+        "fair": 2.1,
+        "hit": true
+      },
+      {
+        "key": "12_o2.5",
+        "p": 0.471,
+        "fair": 2.12,
+        "hit": false
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "match": "IPS–BRE",
+    "pick": "Brentford FC eller uavgjort + Over 1,5 mål",
+    "bb": "X2 og Over 1,5",
+    "p": 0.6759718799309419,
+    "estOdds": 1.45,
+    "fair": 1.48,
+    "edge": 0,
+    "hit": false,
+    "score": "0-0",
+    "draws10": 3,
+    "alts": [
+      {
+        "key": "X2_o1.5",
+        "p": 0.676,
+        "fair": 1.48,
+        "hit": false
+      },
+      {
+        "key": "12_o1.5",
+        "p": 0.648,
+        "fair": 1.54,
+        "hit": false
+      },
+      {
+        "key": "X2_u4.5",
+        "p": 0.646,
+        "fair": 1.55,
+        "hit": true
+      },
+      {
+        "key": "12_o2.5",
+        "p": 0.531,
+        "fair": 1.88,
+        "hit": false
+      },
+      {
+        "key": "X2_u3.5",
+        "p": 0.495,
+        "fair": 2.02,
+        "hit": true
+      },
+      {
+        "key": "X2_o2.5",
+        "p": 0.474,
+        "fair": 2.11,
+        "hit": false
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "match": "HUL–LIV",
+    "pick": "Liverpool FC eller uavgjort + Over 1,5 mål",
+    "bb": "X2 og Over 1,5",
+    "p": 0.7303689054302719,
+    "estOdds": 1.34,
+    "fair": 1.37,
+    "edge": 0,
+    "hit": true,
+    "score": "1-1",
+    "draws10": 2,
+    "alts": [
+      {
+        "key": "X2_o1.5",
+        "p": 0.73,
+        "fair": 1.37,
+        "hit": true
+      },
+      {
+        "key": "12_o1.5",
+        "p": 0.685,
+        "fair": 1.46,
+        "hit": false
+      },
+      {
+        "key": "X2_u4.5",
+        "p": 0.659,
+        "fair": 1.52,
+        "hit": true
+      },
+      {
+        "key": "12_o2.5",
+        "p": 0.567,
+        "fair": 1.76,
+        "hit": false
+      },
+      {
+        "key": "X2_o2.5",
+        "p": 0.534,
+        "fair": 1.87,
+        "hit": false
+      },
+      {
+        "key": "X2_u3.5",
+        "p": 0.495,
+        "fair": 2.02,
+        "hit": true
+      }
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "match": "NEW–MCI",
+    "pick": "Newcastle United FC eller Manchester City FC (ikke uavgjort) + Over 1,5 mål",
+    "bb": "12 og Over 1,5",
+    "p": 0.622896021052291,
+    "estOdds": 1.54,
+    "fair": 1.57,
+    "edge": -0.02,
+    "hit": true,
+    "score": "1-2",
+    "draws10": 2,
+    "alts": [
+      {
+        "key": "12_o1.5",
+        "p": 0.623,
+        "fair": 1.57,
+        "hit": true
+      },
+      {
+        "key": "X2_o1.5",
+        "p": 0.615,
+        "fair": 1.6,
+        "hit": true
+      },
+      {
+        "key": "X2_u4.5",
+        "p": 0.612,
+        "fair": 1.67,
+        "hit": true
+      },
+      {
+        "key": "12_o2.5",
+        "p": 0.509,
+        "fair": 1.9,
+        "hit": true
+      },
+      {
+        "key": "X2_u3.5",
+        "p": 0.474,
+        "fair": 2.18,
+        "hit": true
+      },
+      {
+        "key": "X2_o2.5",
+        "p": 0.417,
+        "fair": 2.31,
+        "hit": true
+      }
+    ]
   }
 ]

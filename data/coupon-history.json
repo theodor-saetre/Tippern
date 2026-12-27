@@ -433,5 +433,35 @@
       "CHE–AVL: 12 og Over 1,5",
       "ATH–BET: 12 og Over 1,5"
     ]
+  },
+  {
+    "date": "2026-12-26",
+    "kind": "slot",
+    "slot": "16:00",
+    "legs": 4,
+    "p": 0.18916769966249572,
+    "estOdds": 4.78,
+    "hit": false,
+    "picks": [
+      "EVE–SUN: 1X og Under 4,5",
+      "IPS–BRE: X2 og Over 1,5",
+      "FUL–BHA: X2 og Under 4,5",
+      "TOT–BOU: 12 og Over 1,5"
+    ]
+  },
+  {
+    "date": "2026-12-26",
+    "kind": "dagens",
+    "slot": "dagens",
+    "legs": 4,
+    "p": 0.23449216352367389,
+    "estOdds": 3.85,
+    "hit": false,
+    "picks": [
+      "EVE–SUN: 1X og Under 4,5",
+      "FUL–BHA: X2 og Under 4,5",
+      "IPS–BRE: X2 og Over 1,5",
+      "HUL–LIV: X2 og Over 1,5"
+    ]
   }
 ]
