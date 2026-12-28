@@ -4606,5 +4606,152 @@
         "hit": true
       }
     ]
+  },
+  {
+    "date": "2026-12-27",
+    "match": "COV–CHE",
+    "pick": "Chelsea FC eller uavgjort + Over 1,5 mål",
+    "bb": "X2 og Over 1,5",
+    "p": 0.6730761935837227,
+    "estOdds": 1.43,
+    "fair": 1.46,
+    "edge": -0.017,
+    "hit": true,
+    "score": "1-3",
+    "draws10": 2,
+    "alts": [
+      {
+        "key": "X2_o1.5",
+        "p": 0.673,
+        "fair": 1.46,
+        "hit": true
+      },
+      {
+        "key": "X2_u4.5",
+        "p": 0.653,
+        "fair": 1.57,
+        "hit": true
+      },
+      {
+        "key": "12_o1.5",
+        "p": 0.643,
+        "fair": 1.52,
+        "hit": true
+      },
+      {
+        "key": "12_o2.5",
+        "p": 0.524,
+        "fair": 1.84,
+        "hit": true
+      },
+      {
+        "key": "X2_u3.5",
+        "p": 0.503,
+        "fair": 2.07,
+        "hit": false
+      },
+      {
+        "key": "X2_o2.5",
+        "p": 0.469,
+        "fair": 2.05,
+        "hit": true
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "match": "MUN–NOT",
+    "pick": "Manchester United FC eller Nottingham Forest FC (ikke uavgjort) + Over 1,5 mål",
+    "bb": "12 og Over 1,5",
+    "p": 0.6085993576488781,
+    "estOdds": 1.57,
+    "fair": 1.6,
+    "edge": -0.027,
+    "hit": true,
+    "score": "2-0",
+    "draws10": 4,
+    "alts": [
+      {
+        "key": "1X_u4.5",
+        "p": 0.613,
+        "fair": 1.67,
+        "hit": true
+      },
+      {
+        "key": "12_o1.5",
+        "p": 0.609,
+        "fair": 1.6,
+        "hit": true
+      },
+      {
+        "key": "1X_o1.5",
+        "p": 0.596,
+        "fair": 1.65,
+        "hit": true
+      },
+      {
+        "key": "12_o2.5",
+        "p": 0.492,
+        "fair": 1.95,
+        "hit": false
+      },
+      {
+        "key": "1X_u3.5",
+        "p": 0.481,
+        "fair": 2.17,
+        "hit": true
+      }
+    ]
+  },
+  {
+    "date": "2026-12-27",
+    "match": "CRY–ARS",
+    "pick": "Arsenal FC eller uavgjort + Over 1,5 mål",
+    "bb": "X2 og Over 1,5",
+    "p": 0.7396628282133911,
+    "estOdds": 1.3,
+    "fair": 1.33,
+    "edge": -0.018,
+    "hit": true,
+    "score": "1-1",
+    "draws10": 4,
+    "alts": [
+      {
+        "key": "X2_o1.5",
+        "p": 0.74,
+        "fair": 1.33,
+        "hit": true
+      },
+      {
+        "key": "X2_u4.5",
+        "p": 0.708,
+        "fair": 1.45,
+        "hit": true
+      },
+      {
+        "key": "12_o1.5",
+        "p": 0.679,
+        "fair": 1.44,
+        "hit": false
+      },
+      {
+        "key": "12_o2.5",
+        "p": 0.547,
+        "fair": 1.76,
+        "hit": false
+      },
+      {
+        "key": "X2_u3.5",
+        "p": 0.546,
+        "fair": 1.91,
+        "hit": true
+      },
+      {
+        "key": "X2_o2.5",
+        "p": 0.527,
+        "fair": 1.82,
+        "hit": false
+      }
+    ]
   }
 ]
