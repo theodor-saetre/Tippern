@@ -49,8 +49,10 @@ function leagueBias() {
       }
     }
   }
-  // Avvik under 0,15 mål er støy (La Liga ble litt dårligere med justering i walk-forward-testen)
-  return Object.fromEntries(Object.entries(sums).map(([k, v]) => [k, Math.abs(v.total / v.n) < 0.15 ? 0 : v.total / v.n]));
+  // Avvik under 0,15 mål er støy (La Liga ble litt dårligere med justering i walk-forward-testen).
+  // Champions League justeres ikke lenger (19. des 2026): påslaget holdt ikke - fra 21. nov kom det
+  // 3,00 mål pr kamp mot markedets 3,45, altså motsatt vei.
+  return Object.fromEntries(Object.entries(sums).map(([k, v]) => [k, k === 'CL' || Math.abs(v.total / v.n) < 0.15 ? 0 : v.total / v.n]));
 }
 
 const LEAD_MINUTES = 90;   // hent når kamp er ≤ 90 min unna

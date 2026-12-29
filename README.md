@@ -2,7 +2,7 @@
 
 Pre-match-analyse for Premier League, La Liga og Champions League. Siden (GitHub Pages) viser ett hovedspill pr kamp (resultat/dobbel sjanse + antall mål i samme kamp), kuponger, og statistikk. Alt drives av GitHub Actions.
 
-**Hvordan det fungerer:** ingen egen formmodell. Sannsynligheter regnes fra markedspriser (flere skarpe bookmakere via The Odds API): forventede mål tilpasses 1X2 + over/under, og felles sannsynlighet for resultat OG mål regnes ut av resultatmatrisen. Det eneste som justeres er et lite ligaavvik (Premier League −, Champions League +). BB Golds priser kan ikke hentes automatisk, så «BB ca.» er et **estimat**, og «BB må ha ≥» viser prisen som trengs for å ha verdi.
+**Hvordan det fungerer:** ingen egen formmodell. Sannsynligheter regnes fra markedspriser (flere skarpe bookmakere via The Odds API): forventede mål tilpasses 1X2 + over/under, og felles sannsynlighet for resultat OG mål regnes ut av resultatmatrisen. Det eneste som justeres er et lite ligaavvik (i praksis bare Premier League). BB Golds priser kan ikke hentes automatisk, så «BB ca.» er et **estimat**, og «BB må ha ≥» viser prisen som trengs for å ha verdi.
 
 ## Kjør testen først (ingen nøkkel nødvendig)
 
@@ -17,7 +17,7 @@ Sjekker markedstilpasning, felles sannsynlighet, kombier, treffsjekk og kuponger
 ```
 lib/poisson.js      Poisson/Dixon-Coles: markedstilpasning (fitLambdasToMarket) og jointProb
 lib/combos.js       Hovedspill pr kamp: resultat/dobbel sjanse + over/under, regler, reservespill og "andre alternativ"
-lib/coupons.js      Kuponger pr avspark-tid + Dagens kupong (3-4 ben, estimert pris ca. 3-4)
+lib/coupons.js      Kuponger pr avspark-tid + Dagens kupong (2 ben, estimert pris ca. 1,8-2,5)
 scripts/build-model.js   Henter dagens kamper + lagform (football-data.org) -> data/today.json
 scripts/fetch-odds.js    Henter markedspriser (The Odds API), bygger kombier og kuponger
 scripts/check-results.js Henter resultater, markerer treff/bom, logger til data/combo-history.json
