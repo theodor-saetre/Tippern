@@ -4753,5 +4753,140 @@
         "hit": false
       }
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "match": "HUL–LEE",
+    "pick": "Leeds United FC eller uavgjort + Under 4,5 mål",
+    "bb": "X2 og Under 4,5",
+    "p": 0.7211244831337742,
+    "estOdds": 1.37,
+    "fair": 1.41,
+    "edge": 0.018,
+    "hit": false,
+    "score": "0-5",
+    "draws10": 3,
+    "alts": [
+      {
+        "key": "X2_u4.5",
+        "p": 0.721,
+        "fair": 1.41,
+        "hit": false
+      },
+      {
+        "key": "X2_u3.5",
+        "p": 0.614,
+        "fair": 1.69,
+        "hit": false
+      },
+      {
+        "key": "X2_o1.5",
+        "p": 0.568,
+        "fair": 1.7,
+        "hit": true
+      },
+      {
+        "key": "12_o1.5",
+        "p": 0.523,
+        "fair": 1.83,
+        "hit": true
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "match": "TOT–BHA",
+    "pick": "Brighton & Hove Albion FC eller uavgjort + Under 4,5 mål",
+    "bb": "X2 og Under 4,5",
+    "p": 0.5982620308184146,
+    "estOdds": 1.66,
+    "fair": 1.71,
+    "edge": 0.023,
+    "hit": true,
+    "score": "1-1",
+    "draws10": 4,
+    "alts": [
+      {
+        "key": "X2_u4.5",
+        "p": 0.598,
+        "fair": 1.71,
+        "hit": true
+      },
+      {
+        "key": "12_o1.5",
+        "p": 0.553,
+        "fair": 1.75,
+        "hit": false
+      },
+      {
+        "key": "X2_o1.5",
+        "p": 0.507,
+        "fair": 1.93,
+        "hit": true
+      },
+      {
+        "key": "X2_u3.5",
+        "p": 0.493,
+        "fair": 2.11,
+        "hit": true
+      },
+      {
+        "key": "12_o2.5",
+        "p": 0.429,
+        "fair": 2.21,
+        "hit": false
+      }
+    ]
+  },
+  {
+    "date": "2026-12-29",
+    "match": "EVE–MCI",
+    "pick": "Manchester City FC eller uavgjort + Over 1,5 mål",
+    "bb": "X2 og Over 1,5",
+    "p": 0.6744341771179578,
+    "estOdds": 1.42,
+    "fair": 1.45,
+    "edge": -0.02,
+    "hit": false,
+    "score": "0-0",
+    "draws10": 3,
+    "alts": [
+      {
+        "key": "X2_u4.5",
+        "p": 0.675,
+        "fair": 1.52,
+        "hit": true
+      },
+      {
+        "key": "X2_o1.5",
+        "p": 0.674,
+        "fair": 1.45,
+        "hit": false
+      },
+      {
+        "key": "12_o1.5",
+        "p": 0.634,
+        "fair": 1.53,
+        "hit": false
+      },
+      {
+        "key": "X2_u3.5",
+        "p": 0.528,
+        "fair": 1.98,
+        "hit": true
+      },
+      {
+        "key": "12_o2.5",
+        "p": 0.51,
+        "fair": 1.88,
+        "hit": false
+      },
+      {
+        "key": "X2_o2.5",
+        "p": 0.462,
+        "fair": 2.07,
+        "hit": false
+      }
+    ]
   }
 ]

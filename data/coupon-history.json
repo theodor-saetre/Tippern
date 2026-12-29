@@ -463,5 +463,19 @@
       "IPS–BRE: X2 og Over 1,5",
       "HUL–LIV: X2 og Over 1,5"
     ]
+  },
+  {
+    "date": "2026-12-29",
+    "kind": "slot",
+    "slot": "20:30",
+    "legs": 3,
+    "p": 0.29096533538428065,
+    "estOdds": 3.23,
+    "hit": false,
+    "picks": [
+      "HUL–LEE: X2 og Under 4,5",
+      "TOT–BHA: X2 og Under 4,5",
+      "EVE–MCI: X2 og Over 1,5"
+    ]
   }
 ]
