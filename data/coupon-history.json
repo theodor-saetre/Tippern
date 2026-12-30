@@ -477,5 +477,33 @@
       "TOT–BHA: X2 og Under 4,5",
       "EVE–MCI: X2 og Over 1,5"
     ]
+  },
+  {
+    "date": "2026-12-30",
+    "kind": "slot",
+    "slot": "20:30",
+    "legs": 4,
+    "p": 0.22528396606980639,
+    "estOdds": 3.88,
+    "hit": true,
+    "picks": [
+      "FUL–ARS: X2 og Under 4,5",
+      "MUN–SUN: 1X og Over 1,5",
+      "IPS–CHE: X2 og Over 1,5",
+      "AVL–LIV: 12 og Over 1,5"
+    ]
+  },
+  {
+    "date": "2026-12-30",
+    "kind": "dagens",
+    "slot": "dagens",
+    "legs": 2,
+    "p": 0.509137606990219,
+    "estOdds": 1.86,
+    "hit": true,
+    "picks": [
+      "FUL–ARS: X2 og Under 4,5",
+      "MUN–SUN: 1X og Over 1,5"
+    ]
   }
 ]
