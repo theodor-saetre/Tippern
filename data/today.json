@@ -1,53 +1,15 @@
 {
-  "generatedAt": "2026-12-29T02:39:53.177Z",
-  "date": "2026-12-29",
+  "generatedAt": "2026-12-31T03:12:31.865Z",
+  "date": "2027-01-01",
   "fixtures": [
     {
-      "id": 560716,
-      "label": "HUL–LEE",
-      "homeName": "Hull City AFC",
-      "awayName": "Leeds United FC",
-      "kickoff": "2026-12-29T19:30:00Z",
+      "id": 560724,
+      "label": "LEE–EVE",
+      "homeName": "Leeds United FC",
+      "awayName": "Everton FC",
+      "kickoff": "2027-01-01T20:00:00Z",
       "competition": "PL",
       "formH": [
-        {
-          "r": "D",
-          "gf": 1,
-          "ga": 1,
-          "venue": "H"
-        },
-        {
-          "r": "W",
-          "gf": 2,
-          "ga": 0,
-          "venue": "A"
-        },
-        {
-          "r": "W",
-          "gf": 2,
-          "ga": 0,
-          "venue": "H"
-        },
-        {
-          "r": "L",
-          "gf": 1,
-          "ga": 2,
-          "venue": "A"
-        },
-        {
-          "r": "D",
-          "gf": 1,
-          "ga": 1,
-          "venue": "H"
-        }
-      ],
-      "formA": [
-        {
-          "r": "L",
-          "gf": 0,
-          "ga": 2,
-          "venue": "A"
-        },
         {
           "r": "W",
           "gf": 2,
@@ -71,16 +33,54 @@
           "gf": 0,
           "ga": 2,
           "venue": "A"
+        },
+        {
+          "r": "W",
+          "gf": 5,
+          "ga": 0,
+          "venue": "A"
+        }
+      ],
+      "formA": [
+        {
+          "r": "D",
+          "gf": 2,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 1,
+          "ga": 2,
+          "venue": "A"
+        },
+        {
+          "r": "L",
+          "gf": 0,
+          "ga": 2,
+          "venue": "H"
+        },
+        {
+          "r": "D",
+          "gf": 0,
+          "ga": 0,
+          "venue": "H"
         }
       ],
       "odds": {
-        "dcHD": 2.07,
-        "dcAD": 1.26,
-        "pHome": 4.7,
-        "pDraw": 3.7,
-        "pAway": 1.92,
+        "dcHD": 1.24,
+        "dcAD": 2.17,
+        "pHome": 1.85,
+        "pDraw": 3.78,
+        "pAway": 5.1,
         "o15": null,
-        "o25": 2.13,
+        "o25": 2.12,
         "o35": null,
         "u35": null,
         "u45": null,
@@ -91,13 +91,13 @@
         "bookmaker": "unibet_se",
         "dcReal": false,
         "odds": {
-          "dcHD": 2.07,
-          "dcAD": 1.23,
-          "pHome": 4.7,
+          "dcHD": 1.22,
+          "dcAD": 2.05,
+          "pHome": 1.83,
           "pDraw": 3.7,
-          "pAway": 1.85,
+          "pAway": 4.6,
           "o15": null,
-          "o25": 2.12,
+          "o25": 1.97,
           "o35": null,
           "u35": null,
           "u45": null,
@@ -105,796 +105,207 @@
         },
         "totals": {
           "line": 2.5,
-          "over": 2.12,
-          "under": 1.73
+          "over": 1.97,
+          "under": 1.79
         }
       },
       "oddsRef": {
         "bookmaker": "konsensus",
         "n": 7,
-        "spread": 0.013363881740003719,
+        "spread": 0.009555045856430189,
         "odds": {
-          "pHome": 4.6563352953010595,
-          "pDraw": 3.7169188769807406,
-          "pAway": 1.9372381551520839
+          "pHome": 1.8891180944315642,
+          "pDraw": 3.779122730651524,
+          "pAway": 4.853407853968018
         },
         "totals": {
           "line": 2.5,
-          "over": 2.1945508540413257,
-          "under": 1.837134724417019
+          "over": 2.14378021232259,
+          "under": 1.8742938452916347
         }
       },
       "combos": [
         {
-          "key": "X2_u4.5",
-          "result": "X2",
+          "key": "1X_u4.5",
+          "result": "1X",
           "line": 4.5,
           "over": false,
           "label": "Leeds United FC eller uavgjort + Under 4,5 mål",
-          "bb": "X2 og Under 4,5",
-          "p": 0.7211244831337742,
-          "pMarket": 0.7085664435634298,
+          "bb": "1X og Under 4,5",
+          "p": 0.7223319667337291,
+          "pMarket": 0.7118971877874002,
           "pModel": null,
-          "edge": 0.017723164403876,
-          "fairMarket": 1.4113002514921968,
-          "estBB": 1.3689612439474308
+          "edge": 0.014657704968270124,
+          "fairMarket": 1.4046972191420404,
+          "estBB": 1.3625563025677792
         },
         {
-          "key": "X2_u3.5",
-          "result": "X2",
+          "key": "1X_u3.5",
+          "result": "1X",
           "line": 3.5,
           "over": false,
           "label": "Leeds United FC eller uavgjort + Under 3,5 mål",
-          "bb": "X2 og Under 3,5",
-          "p": 0.613767153320496,
-          "pMarket": 0.5930270578904561,
+          "bb": "1X og Under 3,5",
+          "p": 0.6102099114959366,
+          "pMarket": 0.5931835527146537,
           "pModel": null,
-          "edge": 0.03497327002888806,
-          "fairMarket": 1.6862636985861106,
-          "estBB": 1.6356757876285273
-        }
-      ],
-      "comboFit": {
-        "lambdaH": 0.93,
-        "lambdaA": 1.5900000000000003,
-        "err": 0.008862551634380858,
-        "marketTotal": 2.5200000000000005,
-        "leagueAdj": -0.11742857142857137,
-        "h2hAdj": 0,
-        "refBooks": 7,
-        "refSpread": 0.013363881740003719
-      },
-      "comboPick": {
-        "key": "X2_u4.5",
-        "result": "X2",
-        "line": 4.5,
-        "over": false,
-        "label": "Leeds United FC eller uavgjort + Under 4,5 mål",
-        "bb": "X2 og Under 4,5",
-        "p": 0.7211244831337742,
-        "pMarket": 0.7085664435634298,
-        "pModel": null,
-        "edge": 0.017723164403876,
-        "fairMarket": 1.4113002514921968,
-        "estBB": 1.3689612439474308
-      },
-      "comboOver": {
-        "key": "X2_o1.5",
-        "result": "X2",
-        "line": 1.5,
-        "over": true,
-        "label": "Leeds United FC eller uavgjort + Over 1,5 mål",
-        "bb": "X2 og Over 1,5",
-        "p": 0.567861014649468,
-        "pMarket": 0.5865738631349936,
-        "pModel": null,
-        "edge": -0.031901947327678704,
-        "fairMarket": 1.7048151355660743,
-        "estBB": 1.6707188328547529
-      },
-      "comboUnder": {
-        "key": "X2_u4.5",
-        "result": "X2",
-        "line": 4.5,
-        "over": false,
-        "label": "Leeds United FC eller uavgjort + Under 4,5 mål",
-        "bb": "X2 og Under 4,5",
-        "p": 0.7211244831337742,
-        "pMarket": 0.7085664435634298,
-        "pModel": null,
-        "edge": 0.017723164403876,
-        "fairMarket": 1.4113002514921968,
-        "estBB": 1.3689612439474308
-      },
-      "comboAlts": [
-        {
-          "key": "X2_u4.5",
-          "result": "X2",
-          "line": 4.5,
-          "over": false,
-          "label": "Leeds United FC eller uavgjort + Under 4,5 mål",
-          "bb": "X2 og Under 4,5",
-          "p": 0.7211244831337742,
-          "pMarket": 0.7085664435634298,
-          "pModel": null,
-          "edge": 0.017723164403876,
-          "fairMarket": 1.4113002514921968,
-          "estBB": 1.3689612439474308
+          "edge": 0.0287033561590897,
+          "fairMarket": 1.6858188252583635,
+          "estBB": 1.6352442605006126
         },
         {
-          "key": "X2_u3.5",
-          "result": "X2",
-          "line": 3.5,
-          "over": false,
-          "label": "Leeds United FC eller uavgjort + Under 3,5 mål",
-          "bb": "X2 og Under 3,5",
-          "p": 0.613767153320496,
-          "pMarket": 0.5930270578904561,
-          "pModel": null,
-          "edge": 0.03497327002888806,
-          "fairMarket": 1.6862636985861106,
-          "estBB": 1.6356757876285273
-        },
-        {
-          "key": "X2_o1.5",
-          "result": "X2",
+          "key": "1X_o1.5",
+          "result": "1X",
           "line": 1.5,
           "over": true,
           "label": "Leeds United FC eller uavgjort + Over 1,5 mål",
-          "bb": "X2 og Over 1,5",
-          "p": 0.567861014649468,
-          "pMarket": 0.5865738631349936,
+          "bb": "1X og Over 1,5",
+          "p": 0.5825312154118679,
+          "pMarket": 0.5975880102977874,
           "pModel": null,
-          "edge": -0.031901947327678704,
-          "fairMarket": 1.7048151355660743,
-          "estBB": 1.6707188328547529
-        },
-        {
-          "key": "12_o1.5",
-          "result": "12",
-          "line": 1.5,
-          "over": true,
-          "label": "Hull City AFC eller Leeds United FC (ikke uavgjort) + Over 1,5 mål",
-          "bb": "12 og Over 1,5",
-          "p": 0.5229851717143933,
-          "pMarket": 0.545888930917202,
-          "pModel": null,
-          "edge": -0.04195681191836198,
-          "fairMarket": 1.8318744773223392,
-          "estBB": 1.7952369877758925
-        }
-      ],
-      "pickedAt": "2026-12-29T02:39:53.484Z"
-    },
-    {
-      "id": 560719,
-      "label": "TOT–BHA",
-      "homeName": "Tottenham Hotspur FC",
-      "awayName": "Brighton & Hove Albion FC",
-      "kickoff": "2026-12-29T19:30:00Z",
-      "competition": "PL",
-      "formH": [
-        {
-          "r": "D",
-          "gf": 1,
-          "ga": 1,
-          "venue": "H"
-        },
-        {
-          "r": "D",
-          "gf": 1,
-          "ga": 1,
-          "venue": "H"
-        },
-        {
-          "r": "L",
-          "gf": 0,
-          "ga": 2,
-          "venue": "A"
-        },
-        {
-          "r": "L",
-          "gf": 1,
-          "ga": 2,
-          "venue": "A"
-        },
-        {
-          "r": "W",
-          "gf": 1,
-          "ga": 0,
-          "venue": "H"
-        }
-      ],
-      "formA": [
-        {
-          "r": "D",
-          "gf": 0,
-          "ga": 0,
-          "venue": "A"
-        },
-        {
-          "r": "D",
-          "gf": 0,
-          "ga": 0,
-          "venue": "A"
-        },
-        {
-          "r": "W",
-          "gf": 2,
-          "ga": 1,
-          "venue": "H"
-        },
-        {
-          "r": "W",
-          "gf": 4,
-          "ga": 0,
-          "venue": "H"
-        },
-        {
-          "r": "W",
-          "gf": 4,
-          "ga": 0,
-          "venue": "A"
-        }
-      ],
-      "odds": {
-        "dcHD": 1.63,
-        "dcAD": 1.49,
-        "pHome": 3.05,
-        "pDraw": 3.5,
-        "pAway": 2.59,
-        "o15": null,
-        "o25": 1.93,
-        "o35": null,
-        "u35": null,
-        "u45": null,
-        "btts": null
-      },
-      "oddsHistory": [],
-      "oddsUnibet": {
-        "bookmaker": "unibet_se",
-        "dcReal": false,
-        "odds": {
-          "dcHD": 1.59,
-          "dcAD": 1.47,
-          "pHome": 2.95,
-          "pDraw": 3.45,
-          "pAway": 2.55,
-          "o15": null,
-          "o25": 1.82,
-          "o35": null,
-          "u35": null,
-          "u45": null,
-          "btts": null
-        },
-        "totals": {
-          "line": 2.5,
-          "over": 1.82,
-          "under": 2.02
-        }
-      },
-      "oddsRef": {
-        "bookmaker": "konsensus",
-        "n": 7,
-        "spread": 0.007410855206790301,
-        "odds": {
-          "pHome": 3.0346365748690145,
-          "pDraw": 3.5188947595926576,
-          "pAway": 2.5887212324892133
-        },
-        "totals": {
-          "line": 2.5,
-          "over": 1.9158828266387555,
-          "under": 2.0918427236701778
-        }
-      },
-      "combos": [
-        {
-          "key": "X2_u4.5",
-          "result": "X2",
-          "line": 4.5,
-          "over": false,
-          "label": "Brighton & Hove Albion FC eller uavgjort + Under 4,5 mål",
-          "bb": "X2 og Under 4,5",
-          "p": 0.5982620308184146,
-          "pMarket": 0.5846715005016779,
-          "pModel": null,
-          "edge": 0.02324472854427695,
-          "fairMarket": 1.710362142060882,
-          "estBB": 1.6590512777990556
+          "edge": -0.0251959454113152,
+          "fairMarket": 1.673393680542025,
+          "estBB": 1.6399258069311846
         }
       ],
       "comboFit": {
-        "lambdaH": 1.32,
-        "lambdaA": 1.4500000000000002,
-        "err": 0.0012103493761538306,
-        "marketTotal": 2.7700000000000005,
-        "leagueAdj": -0.11742857142857137,
+        "lambdaH": 1.6300000000000003,
+        "lambdaA": 0.92,
+        "err": 0.008217986529625307,
+        "marketTotal": 2.5500000000000003,
+        "leagueAdj": -0.09541258741258736,
         "h2hAdj": 0,
         "refBooks": 7,
-        "refSpread": 0.007410855206790301
+        "refSpread": 0.009555045856430189
       },
       "comboPick": {
-        "key": "X2_u4.5",
-        "result": "X2",
+        "key": "1X_u4.5",
+        "result": "1X",
         "line": 4.5,
         "over": false,
-        "label": "Brighton & Hove Albion FC eller uavgjort + Under 4,5 mål",
-        "bb": "X2 og Under 4,5",
-        "p": 0.5982620308184146,
-        "pMarket": 0.5846715005016779,
+        "label": "Leeds United FC eller uavgjort + Under 4,5 mål",
+        "bb": "1X og Under 4,5",
+        "p": 0.7223319667337291,
+        "pMarket": 0.7118971877874002,
         "pModel": null,
-        "edge": 0.02324472854427695,
-        "fairMarket": 1.710362142060882,
-        "estBB": 1.6590512777990556
+        "edge": 0.014657704968270124,
+        "fairMarket": 1.4046972191420404,
+        "estBB": 1.3625563025677792
       },
       "comboOver": {
-        "key": "12_o1.5",
-        "result": "12",
+        "key": "1X_o1.5",
+        "result": "1X",
         "line": 1.5,
         "over": true,
-        "label": "Tottenham Hotspur FC eller Brighton & Hove Albion FC (ikke uavgjort) + Over 1,5 mål",
-        "bb": "12 og Over 1,5",
-        "p": 0.552815737631767,
-        "pMarket": 0.5726575666690321,
+        "label": "Leeds United FC eller uavgjort + Over 1,5 mål",
+        "bb": "1X og Over 1,5",
+        "p": 0.5825312154118679,
+        "pMarket": 0.5975880102977874,
         "pModel": null,
-        "edge": -0.034648680454322456,
-        "fairMarket": 1.7462442796603275,
-        "estBB": 1.711319394067121
+        "edge": -0.0251959454113152,
+        "fairMarket": 1.673393680542025,
+        "estBB": 1.6399258069311846
       },
       "comboUnder": {
-        "key": "X2_u4.5",
-        "result": "X2",
+        "key": "1X_u4.5",
+        "result": "1X",
         "line": 4.5,
         "over": false,
-        "label": "Brighton & Hove Albion FC eller uavgjort + Under 4,5 mål",
-        "bb": "X2 og Under 4,5",
-        "p": 0.5982620308184146,
-        "pMarket": 0.5846715005016779,
+        "label": "Leeds United FC eller uavgjort + Under 4,5 mål",
+        "bb": "1X og Under 4,5",
+        "p": 0.7223319667337291,
+        "pMarket": 0.7118971877874002,
         "pModel": null,
-        "edge": 0.02324472854427695,
-        "fairMarket": 1.710362142060882,
-        "estBB": 1.6590512777990556
+        "edge": 0.014657704968270124,
+        "fairMarket": 1.4046972191420404,
+        "estBB": 1.3625563025677792
       },
       "comboAlts": [
         {
-          "key": "X2_u4.5",
-          "result": "X2",
+          "key": "1X_u4.5",
+          "result": "1X",
           "line": 4.5,
           "over": false,
-          "label": "Brighton & Hove Albion FC eller uavgjort + Under 4,5 mål",
-          "bb": "X2 og Under 4,5",
-          "p": 0.5982620308184146,
-          "pMarket": 0.5846715005016779,
+          "label": "Leeds United FC eller uavgjort + Under 4,5 mål",
+          "bb": "1X og Under 4,5",
+          "p": 0.7223319667337291,
+          "pMarket": 0.7118971877874002,
           "pModel": null,
-          "edge": 0.02324472854427695,
-          "fairMarket": 1.710362142060882,
-          "estBB": 1.6590512777990556
+          "edge": 0.014657704968270124,
+          "fairMarket": 1.4046972191420404,
+          "estBB": 1.3625563025677792
         },
         {
-          "key": "12_o1.5",
-          "result": "12",
-          "line": 1.5,
-          "over": true,
-          "label": "Tottenham Hotspur FC eller Brighton & Hove Albion FC (ikke uavgjort) + Over 1,5 mål",
-          "bb": "12 og Over 1,5",
-          "p": 0.552815737631767,
-          "pMarket": 0.5726575666690321,
-          "pModel": null,
-          "edge": -0.034648680454322456,
-          "fairMarket": 1.7462442796603275,
-          "estBB": 1.711319394067121
-        },
-        {
-          "key": "X2_o1.5",
-          "result": "X2",
-          "line": 1.5,
-          "over": true,
-          "label": "Brighton & Hove Albion FC eller uavgjort + Over 1,5 mål",
-          "bb": "X2 og Over 1,5",
-          "p": 0.50678148924112,
-          "pMarket": 0.5185545337392942,
-          "pModel": null,
-          "edge": -0.02270358030288311,
-          "fairMarket": 1.9284374833038387,
-          "estBB": 1.889868733637762
-        },
-        {
-          "key": "X2_u3.5",
-          "result": "X2",
+          "key": "1X_u3.5",
+          "result": "1X",
           "line": 3.5,
           "over": false,
-          "label": "Brighton & Hove Albion FC eller uavgjort + Under 3,5 mål",
-          "bb": "X2 og Under 3,5",
-          "p": 0.49333061537798245,
-          "pMarket": 0.4737137411008648,
+          "label": "Leeds United FC eller uavgjort + Under 3,5 mål",
+          "bb": "1X og Under 3,5",
+          "p": 0.6102099114959366,
+          "pMarket": 0.5931835527146537,
           "pModel": null,
-          "edge": 0.04141081960495785,
-          "fairMarket": 2.110979507742581,
-          "estBB": 2.047650122510303
+          "edge": 0.0287033561590897,
+          "fairMarket": 1.6858188252583635,
+          "estBB": 1.6352442605006126
         },
         {
-          "key": "12_o2.5",
-          "result": "12",
-          "line": 2.5,
-          "over": true,
-          "label": "Tottenham Hotspur FC eller Brighton & Hove Albion FC (ikke uavgjort) + Over 2,5 mål",
-          "bb": "12 og Over 2,5",
-          "p": 0.4285840006240006,
-          "pMarket": 0.45219299480837366,
-          "pModel": null,
-          "edge": -0.05220999541219762,
-          "fairMarket": 2.2114451384276115,
-          "estBB": 2.167216235659059
-        }
-      ],
-      "pickedAt": "2026-12-29T02:39:53.520Z"
-    },
-    {
-      "id": 560720,
-      "label": "EVE–MCI",
-      "homeName": "Everton FC",
-      "awayName": "Manchester City FC",
-      "kickoff": "2026-12-29T20:15:00Z",
-      "competition": "PL",
-      "formH": [
-        {
-          "r": "L",
-          "gf": 1,
-          "ga": 2,
-          "venue": "A"
-        },
-        {
-          "r": "D",
-          "gf": 2,
-          "ga": 2,
-          "venue": "H"
-        },
-        {
-          "r": "L",
-          "gf": 1,
-          "ga": 2,
-          "venue": "A"
-        },
-        {
-          "r": "L",
-          "gf": 1,
-          "ga": 2,
-          "venue": "A"
-        },
-        {
-          "r": "L",
-          "gf": 0,
-          "ga": 2,
-          "venue": "H"
-        }
-      ],
-      "formA": [
-        {
-          "r": "D",
-          "gf": 1,
-          "ga": 1,
-          "venue": "A"
-        },
-        {
-          "r": "L",
-          "gf": 1,
-          "ga": 2,
-          "venue": "A"
-        },
-        {
-          "r": "D",
-          "gf": 3,
-          "ga": 3,
-          "venue": "H"
-        },
-        {
-          "r": "W",
-          "gf": 2,
-          "ga": 1,
-          "venue": "H"
-        },
-        {
-          "r": "W",
-          "gf": 2,
-          "ga": 1,
-          "venue": "A"
-        }
-      ],
-      "odds": {
-        "dcHD": 2.51,
-        "dcAD": 1.22,
-        "pHome": 5.7,
-        "pDraw": 4.5,
-        "pAway": 1.67,
-        "o15": null,
-        "o25": 1.65,
-        "o35": 2.3,
-        "u35": 1.55,
-        "u45": null,
-        "btts": null
-      },
-      "oddsHistory": [],
-      "oddsUnibet": {
-        "bookmaker": "unibet_se",
-        "dcReal": false,
-        "odds": {
-          "dcHD": 2.45,
-          "dcAD": 1.2,
-          "pHome": 5.4,
-          "pDraw": 4.5,
-          "pAway": 1.63,
-          "o15": null,
-          "o25": 1.62,
-          "o35": null,
-          "u35": null,
-          "u45": null,
-          "btts": null
-        },
-        "totals": {
-          "line": 2.5,
-          "over": 1.62,
-          "under": 2.33
-        }
-      },
-      "oddsRef": {
-        "bookmaker": "konsensus",
-        "n": 7,
-        "spread": 0.014203689942688058,
-        "odds": {
-          "pHome": 5.454974403998443,
-          "pDraw": 4.517692817655813,
-          "pAway": 1.6797430226815384
-        },
-        "totals": {
-          "line": 2.5,
-          "over": 1.6766067300169607,
-          "under": 2.4779634248907527
-        }
-      },
-      "combos": [
-        {
-          "key": "X2_o1.5",
-          "result": "X2",
+          "key": "1X_o1.5",
+          "result": "1X",
           "line": 1.5,
           "over": true,
-          "label": "Manchester City FC eller uavgjort + Over 1,5 mål",
-          "bb": "X2 og Over 1,5",
-          "p": 0.6744341771179578,
-          "pMarket": 0.6881007270389462,
+          "label": "Leeds United FC eller uavgjort + Over 1,5 mål",
+          "bb": "1X og Over 1,5",
+          "p": 0.5825312154118679,
+          "pMarket": 0.5975880102977874,
           "pModel": null,
-          "edge": -0.019861263596971712,
-          "fairMarket": 1.4532756044354542,
-          "estBB": 1.4242100923467451
-        },
-        {
-          "key": "X2_u4.5",
-          "result": "X2",
-          "line": 4.5,
-          "over": false,
-          "label": "Manchester City FC eller uavgjort + Under 4,5 mål",
-          "bb": "X2 og Under 4,5",
-          "p": 0.6752108815610327,
-          "pMarket": 0.6589608957206032,
-          "pModel": null,
-          "edge": 0.024660015406011926,
-          "fairMarket": 1.5175407319222718,
-          "estBB": 1.4720145099646036
+          "edge": -0.0251959454113152,
+          "fairMarket": 1.673393680542025,
+          "estBB": 1.6399258069311846
         },
         {
           "key": "12_o1.5",
           "result": "12",
           "line": 1.5,
           "over": true,
-          "label": "Everton FC eller Manchester City FC (ikke uavgjort) + Over 1,5 mål",
+          "label": "Leeds United FC eller Everton FC (ikke uavgjort) + Over 1,5 mål",
           "bb": "12 og Over 1,5",
-          "p": 0.6343683582871912,
-          "pMarket": 0.6518361150340072,
+          "p": 0.5354523278696717,
+          "pMarket": 0.5537785723576758,
           "pModel": null,
-          "edge": -0.026797773771563227,
-          "fairMarket": 1.5341279455616366,
-          "estBB": 1.5034453866504038
+          "edge": -0.033093090637258404,
+          "fairMarket": 1.8057759001807634,
+          "estBB": 1.7696603821771482
         }
       ],
-      "comboFit": {
-        "lambdaH": 1.0499999999999998,
-        "lambdaA": 2.0499999999999994,
-        "err": 0.007893282381295268,
-        "marketTotal": 3.099999999999999,
-        "leagueAdj": -0.11742857142857137,
-        "h2hAdj": 0,
-        "refBooks": 7,
-        "refSpread": 0.014203689942688058
-      },
-      "comboPick": {
-        "key": "X2_o1.5",
-        "result": "X2",
-        "line": 1.5,
-        "over": true,
-        "label": "Manchester City FC eller uavgjort + Over 1,5 mål",
-        "bb": "X2 og Over 1,5",
-        "p": 0.6744341771179578,
-        "pMarket": 0.6881007270389462,
-        "pModel": null,
-        "edge": -0.019861263596971712,
-        "fairMarket": 1.4532756044354542,
-        "estBB": 1.4242100923467451
-      },
-      "comboOver": {
-        "key": "X2_o1.5",
-        "result": "X2",
-        "line": 1.5,
-        "over": true,
-        "label": "Manchester City FC eller uavgjort + Over 1,5 mål",
-        "bb": "X2 og Over 1,5",
-        "p": 0.6744341771179578,
-        "pMarket": 0.6881007270389462,
-        "pModel": null,
-        "edge": -0.019861263596971712,
-        "fairMarket": 1.4532756044354542,
-        "estBB": 1.4242100923467451
-      },
-      "comboUnder": {
-        "key": "X2_u4.5",
-        "result": "X2",
-        "line": 4.5,
-        "over": false,
-        "label": "Manchester City FC eller uavgjort + Under 4,5 mål",
-        "bb": "X2 og Under 4,5",
-        "p": 0.6752108815610327,
-        "pMarket": 0.6589608957206032,
-        "pModel": null,
-        "edge": 0.024660015406011926,
-        "fairMarket": 1.5175407319222718,
-        "estBB": 1.4720145099646036
-      },
-      "comboAlts": [
-        {
-          "key": "X2_u4.5",
-          "result": "X2",
-          "line": 4.5,
-          "over": false,
-          "label": "Manchester City FC eller uavgjort + Under 4,5 mål",
-          "bb": "X2 og Under 4,5",
-          "p": 0.6752108815610327,
-          "pMarket": 0.6589608957206032,
-          "pModel": null,
-          "edge": 0.024660015406011926,
-          "fairMarket": 1.5175407319222718,
-          "estBB": 1.4720145099646036
-        },
-        {
-          "key": "X2_o1.5",
-          "result": "X2",
-          "line": 1.5,
-          "over": true,
-          "label": "Manchester City FC eller uavgjort + Over 1,5 mål",
-          "bb": "X2 og Over 1,5",
-          "p": 0.6744341771179578,
-          "pMarket": 0.6881007270389462,
-          "pModel": null,
-          "edge": -0.019861263596971712,
-          "fairMarket": 1.4532756044354542,
-          "estBB": 1.4242100923467451
-        },
-        {
-          "key": "12_o1.5",
-          "result": "12",
-          "line": 1.5,
-          "over": true,
-          "label": "Everton FC eller Manchester City FC (ikke uavgjort) + Over 1,5 mål",
-          "bb": "12 og Over 1,5",
-          "p": 0.6343683582871912,
-          "pMarket": 0.6518361150340072,
-          "pModel": null,
-          "edge": -0.026797773771563227,
-          "fairMarket": 1.5341279455616366,
-          "estBB": 1.5034453866504038
-        },
-        {
-          "key": "X2_u3.5",
-          "result": "X2",
-          "line": 3.5,
-          "over": false,
-          "label": "Manchester City FC eller uavgjort + Under 3,5 mål",
-          "bb": "X2 og Under 3,5",
-          "p": 0.5275328824624109,
-          "pMarket": 0.5057108464761865,
-          "pModel": null,
-          "edge": 0.04315121207757611,
-          "fairMarket": 1.9774145778522256,
-          "estBB": 1.9180921405166589
-        },
-        {
-          "key": "12_o2.5",
-          "result": "12",
-          "line": 2.5,
-          "over": true,
-          "label": "Everton FC eller Manchester City FC (ikke uavgjort) + Over 2,5 mål",
-          "bb": "12 og Over 2,5",
-          "p": 0.5099743462575506,
-          "pMarket": 0.5323430730498697,
-          "pModel": null,
-          "edge": -0.04201938171969721,
-          "fairMarket": 1.878487859851086,
-          "estBB": 1.8409181026540642
-        },
-        {
-          "key": "X2_o2.5",
-          "result": "X2",
-          "line": 2.5,
-          "over": true,
-          "label": "Manchester City FC eller uavgjort + Over 2,5 mål",
-          "bb": "X2 og Over 2,5",
-          "p": 0.4618235897146489,
-          "pMarket": 0.48386673351840515,
-          "pModel": null,
-          "edge": -0.04555622917796187,
-          "fairMarket": 2.066684751664091,
-          "estBB": 2.025351056630809
-        }
-      ],
-      "pickedAt": "2026-12-29T02:39:53.556Z"
+      "pickedAt": "2026-12-31T03:12:32.241Z"
     }
   ],
   "coupon": {
     "kombikuponger": [
       {
-        "slot": "20:30",
-        "skipped": 0,
+        "slot": "21:00",
+        "single": true,
         "legs": [
           {
-            "match": "HUL–LEE",
-            "home": "Hull City AFC",
-            "away": "Leeds United FC",
-            "kickoff": "2026-12-29T19:30:00Z",
-            "key": "X2_u4.5",
-            "result": "X2",
+            "match": "LEE–EVE",
+            "home": "Leeds United FC",
+            "away": "Everton FC",
+            "kickoff": "2027-01-01T20:00:00Z",
+            "key": "1X_u4.5",
+            "result": "1X",
             "line": 4.5,
             "over": false,
             "label": "Leeds United FC eller uavgjort + Under 4,5 mål",
-            "bb": "X2 og Under 4,5",
-            "p": 0.7211244831337742,
-            "estBB": 1.3689612439474308,
-            "fair": 1.4113002514921968
-          },
-          {
-            "match": "TOT–BHA",
-            "home": "Tottenham Hotspur FC",
-            "away": "Brighton & Hove Albion FC",
-            "kickoff": "2026-12-29T19:30:00Z",
-            "key": "X2_u4.5",
-            "result": "X2",
-            "line": 4.5,
-            "over": false,
-            "label": "Brighton & Hove Albion FC eller uavgjort + Under 4,5 mål",
-            "bb": "X2 og Under 4,5",
-            "p": 0.5982620308184146,
-            "estBB": 1.6590512777990556,
-            "fair": 1.710362142060882
-          },
-          {
-            "match": "EVE–MCI",
-            "home": "Everton FC",
-            "away": "Manchester City FC",
-            "kickoff": "2026-12-29T20:15:00Z",
-            "key": "X2_o1.5",
-            "result": "X2",
-            "line": 1.5,
-            "over": true,
-            "label": "Manchester City FC eller uavgjort + Over 1,5 mål",
-            "bb": "X2 og Over 1,5",
-            "p": 0.6744341771179578,
-            "estBB": 1.4242100923467451,
-            "fair": 1.4532756044354542
+            "bb": "1X og Under 4,5",
+            "p": 0.7223319667337291,
+            "estBB": 1.3625563025677792,
+            "fair": 1.4046972191420404
           }
-        ],
-        "p": 0.29096533538428065,
-        "estOdds": 3.234633063949409,
-        "ev": -0.05883390570287683
+        ]
       }
     ],
     "dagensKombi": null
   },
-  "oddsUpdatedAt": "2026-12-29T02:39:53.566Z"
+  "oddsUpdatedAt": "2026-12-31T03:12:32.255Z"
 }
