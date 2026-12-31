@@ -61,12 +61,12 @@ const cp = buildCoupons(fixtures);
 if (!cp.kombikuponger.length) fail('ingen kuponger pr avspark-tid');
 const dk = cp.dagensKombi;
 if (dk) {
-  if (dk.legs.length !== 2) fail('Dagens kupong skal ha 2 ben');
+  if (dk.legs.length < 3 || dk.legs.length > 4) fail('Dagens kupong skal ha 3-4 ben');
   if (new Set(dk.legs.map((l) => l.match)).size !== dk.legs.length) fail('Dagens kupong har to ben fra samme kamp');
   console.log(`  Dagens kupong: ${dk.legs.length} ben, ${(dk.p * 100).toFixed(0)}%, est. ${dk.estOdds.toFixed(2)}`);
-  ok('Dagens kupong har 2 ben, ett pr kamp');
+  ok('Dagens kupong har 3-4 ben, ett pr kamp');
 } else {
-  console.log('  (ingen Dagens kupong i denne lille testen - trenger minst 2 kamper med 65 %+)');
+  console.log('  (ingen Dagens kupong i denne lille testen - trenger minst 3 kamper med 65 %+)');
 }
 ok(`${cp.kombikuponger.length} kuponger pr avspark-tid`);
 

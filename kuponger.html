@@ -66,7 +66,7 @@
   <div id="split"></div>
   <div id="list"></div>
   <div class="disclaimer">
-    <b>Til underholdning — ikke investeringsråd.</b> Her telles kun <b>kuponger</b> (Dagens kupong og kuponger pr avspark-tid): alle ben må treffe, og vi regner med <b>250 kr</b> på hver kupong. Prisen er et <b>estimat</b> av BB Golds pris (markedets marginfrie pris minus 2–3 % pr ben), ikke ekte odds. En kupong gir høyere gevinst, men prisen er produktet av alle bena og dermed også av marginene: forventet avkastning er ikke bedre enn for enkeltspill. Med to kamper er treffsjansen rundt 50 %, så om lag annenhver kupong bommer. Få kuponger = ikke statistisk pålitelig ennå.
+    <b>Til underholdning — ikke investeringsråd.</b> Her telles kun <b>kuponger</b> (Dagens kupong og kuponger pr avspark-tid): alle ben må treffe, og vi regner med <b>250 kr</b> på hver kupong. Prisen er et <b>estimat</b> av BB Golds pris (markedets marginfrie pris minus 2–3 % pr ben), ikke ekte odds. En kupong gir høyere gevinst, men prisen er produktet av alle bena og dermed også av marginene: forventet avkastning er ikke bedre enn for enkeltspill. Treffsjansen er lav (ca. 25–35 %), så de fleste kuponger bommer. Få kuponger = ikke statistisk pålitelig ennå.
   </div>
 </div>
 <script>
@@ -99,23 +99,24 @@ async function load() {
     + '<div class="stat-grid">' + box(t.staked + ' kr', 'Satset totalt') + box((t.roi >= 0 ? '+' : '') + t.roi.toFixed(1) + '%', 'ROI') + box(t.hits + '/' + t.n, 'Traff (' + pct(t.hits / t.n * 100) + ')') + '</div>'
     + '<div class="disclaimer" style="margin-top:0;margin-bottom:14px;">Modellen sa i snitt <b>' + pct(t.avgP) + '</b> treffsjanse pr kupong.</div>';
 
-  const row = (name, items) => {
-    if (!items.length) return '';
+  // Hovedkupongen (Dagens kupong) og kupongene etter klokkeslett vises hver for seg, med egen saldo.
+  const section = (title, items) => {
+    const head = '<h2 style="font-size:16px;margin:22px 0 8px;">' + title + '</h2>';
+    if (!items.length) return head + '<div class="empty">Ingen avklarte kuponger ennå.</div>';
     const s = summary(items);
-    return '<div class="row"><span class="lbl">' + name + '<small>' + s.n + ' kuponger · ' + s.hits + ' traff (' + pct(s.hits / s.n * 100) + ') · modellen sa ' + pct(s.avgP) + ' · satset ' + s.staked + ' kr</small></span>'
-      + '<span class="pl ' + (s.pl >= 0 ? 'pos' : 'neg') + '">' + nok(s.pl) + '</span></div>';
+    let balance = 0;
+    const rows = items.map(h => { const pl = plOf(h); balance += pl; return { ...h, pl, balance }; });
+    return head
+      + '<div class="stat-grid">' + box(nok(s.pl), 'Gevinst/tap') + box((s.roi >= 0 ? '+' : '') + s.roi.toFixed(1) + '%', 'ROI') + box(s.hits + '/' + s.n, 'Traff (' + pct(s.hits / s.n * 100) + ')') + '</div>'
+      + '<div class="disclaimer" style="margin-top:0;margin-bottom:10px;">Satset ' + s.staked + ' kr. Modellen sa i snitt <b>' + pct(s.avgP) + '</b> treffsjanse.</div>'
+      + '<div class="card">' + rows.reverse().slice(0, 50).map(h =>
+        '<div class="row"><span class="lbl">' + (h.kind === 'dagens' ? 'Dagens kupong' : 'Kl. ' + h.slot) + ' · ' + h.legs + ' ben · est. odds ' + h.estOdds.toFixed(2)
+        + '<small>' + h.date + ' · sa ' + pct(h.p * 100) + ' · ' + (h.hit ? 'TRAFF' : 'BOM') + ' · saldo ' + nok(h.balance) + '</small>'
+        + '<small>' + (h.picks || []).join(' · ') + '</small></span>'
+        + '<span class="pl ' + (h.pl >= 0 ? 'pos' : 'neg') + '">' + nok(h.pl) + '</span></div>').join('') + '</div>';
   };
-  document.getElementById('split').innerHTML = '<div class="card">'
-    + row('Dagens kupong', all.filter(h => h.kind === 'dagens'))
-    + row('Kuponger pr avspark-tid', all.filter(h => h.kind === 'slot')) + '</div>';
-
-  let balance = 0;
-  const rows = all.map(h => { const pl = plOf(h); balance += pl; return { ...h, pl, balance }; });
-  document.getElementById('list').innerHTML = '<div class="card">' + [...rows].reverse().slice(0, 50).map(h =>
-    '<div class="row"><span class="lbl">' + (h.kind === 'dagens' ? 'Dagens kupong' : 'Kl. ' + h.slot) + ' · ' + h.legs + ' ben · est. odds ' + h.estOdds.toFixed(2)
-    + '<small>' + h.date + ' · sa ' + pct(h.p * 100) + ' · ' + (h.hit ? 'TRAFF' : 'BOM') + ' · saldo ' + nok(h.balance) + '</small>'
-    + '<small>' + (h.picks || []).join(' · ') + '</small></span>'
-    + '<span class="pl ' + (h.pl >= 0 ? 'pos' : 'neg') + '">' + nok(h.pl) + '</span></div>').join('') + '</div>';
+  document.getElementById('split').innerHTML = section('Hovedkupongen (Dagens kupong)', all.filter(h => h.kind === 'dagens'))
+    + section('Kuponger etter klokkeslett', all.filter(h => h.kind === 'slot'));
 }
 load();
 </script>

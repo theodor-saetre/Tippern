@@ -82,7 +82,7 @@
   <div class="status-tag" id="statusTag">● Laster …</div>
   <div id="list"></div>
   <details class="more"><summary>Kuponger <span>— flere kamper i ett spill</span></summary>
-    <div class="disclaimer" style="margin:0 0 12px;">Dagens kupong er to kamper med samlet estimert pris rundt 1,8–2,5 og høyest mulig treffsjanse. En kupong gir høyere gevinst, ikke bedre forventet avkastning: prisen er produktet av alle bena, og dermed også av marginene.</div>
+    <div class="disclaimer" style="margin:0 0 12px;">Dagens kupong er 3–4 ben med samlet estimert pris rundt 3–4 og høyest mulig treffsjanse. En kupong gir høyere gevinst, ikke bedre forventet avkastning: prisen er produktet av alle bena, og dermed også av marginene.</div>
     <div id="dagensKombi"></div>
     <div id="slotKupong"></div>
   </details>
@@ -230,7 +230,7 @@ async function load() {
   const cps = (data.coupon && data.coupon.kombikuponger) || [];
   document.getElementById('dagensKombi').innerHTML = dk
     ? couponCard(dk, 'Dagens kupong · ' + dk.legs.length + ' ben')
-    : '<div class="empty">Ingen dagens kupong i dag (trenger minst 2 kamper med 65 %+).</div>';
+    : '<div class="empty">Ingen dagens kupong i dag (trenger minst 3 kamper med 65 %+).</div>';
   document.getElementById('slotKupong').innerHTML = cps.filter(cp => !cp.single)
     .map(cp => couponCard(cp, 'Kl. ' + cp.slot + ' · ' + cp.legs.length + ' ben')).join('');
 }
