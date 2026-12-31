@@ -59,18 +59,19 @@
     <a href="statistikk.html">Statistikk</a>
     <a href="avkastning.html">Avkastning</a>
     <a href="kuponger.html" class="active">Kuponger</a>
+    <a href="minespill.html">Mine spill</a>
   </nav>
   <div class="status-tag" id="statusTag">● Laster …</div>
   <div id="stats"></div>
   <div id="split"></div>
   <div id="list"></div>
   <div class="disclaimer">
-    <b>Til underholdning — ikke investeringsråd.</b> Her telles kun <b>kuponger</b> (Dagens kupong og kuponger pr avspark-tid): alle ben må treffe, og vi regner med <b>250 kr</b> på hver kupong. Prisen er et <b>estimat</b> av BB Golds pris (markedets marginfrie pris minus 2–3 % pr ben), ikke ekte odds. En kupong gir høyere gevinst, men prisen er produktet av alle bena og dermed også av marginene: forventet avkastning er ikke bedre enn for enkeltspill. Treffsjansen er lav (ca. 25–35 %), så de fleste kuponger bommer. Få kuponger = ikke statistisk pålitelig ennå.
+    <b>Til underholdning — ikke investeringsråd.</b> Her telles kun <b>kuponger</b> (Dagens kupong og kuponger pr avspark-tid): alle ben må treffe, og vi regner med <b>250 kr</b> på hver kupong. Prisen er et <b>estimat</b> av BB Golds pris (markedets marginfrie pris minus 2–3 % pr ben), ikke ekte odds. En kupong gir høyere gevinst, men prisen er produktet av alle bena og dermed også av marginene: forventet avkastning er ikke bedre enn for enkeltspill. Med to kamper er treffsjansen rundt 50 %, så om lag annenhver kupong bommer. Få kuponger = ikke statistisk pålitelig ennå.
   </div>
 </div>
 <script>
-// Kuponger fra den nye modellen logges fra 21. nov 2026. Prisene er ESTIMAT av BB Golds pris (ikke ekte odds).
-const TRACKING_START = '2026-11-21';
+// Kupongstatistikken teller fra 19. des 2026 (brukerens valg). Prisene er ESTIMAT av BB Golds pris (ikke ekte odds).
+const TRACKING_START = '2026-12-19';
 const STAKE = 250;
 const nok = n => (n >= 0 ? '+' : '−') + Math.abs(n).toFixed(0) + ' kr';
 const pct = n => n.toFixed(0) + '%';

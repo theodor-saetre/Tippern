@@ -17,7 +17,7 @@ Sjekker markedstilpasning, felles sannsynlighet, kombier, treffsjekk og kuponger
 ```
 lib/poisson.js      Poisson/Dixon-Coles: markedstilpasning (fitLambdasToMarket) og jointProb
 lib/combos.js       Hovedspill pr kamp: resultat/dobbel sjanse + over/under, regler, reservespill og "andre alternativ"
-lib/coupons.js      Kuponger pr avspark-tid + Dagens kupong (2 ben, estimert pris ca. 1,8-2,5)
+lib/coupons.js      Kuponger pr avspark-tid (maks 2 ben) + Dagens kupong (2 ben, estimert pris ca. 1,8-2,5)
 scripts/build-model.js   Henter dagens kamper + lagform (football-data.org) -> data/today.json
 scripts/fetch-odds.js    Henter markedspriser (The Odds API), bygger kombier og kuponger
 scripts/check-results.js Henter resultater, markerer treff/bom, logger til data/combo-history.json
@@ -26,6 +26,7 @@ scripts/test-model.js    Røyktest uten nøkkel
 index.html          Tips (ett spill pr kamp, kuponger, verdi-finner for BB Golds pris)
 statistikk.html     Treffprosent for enkeltspill
 avkastning.html     Estimert avkastning for enkeltspill (100 kr pr spill)
+minespill.html      Din egen logg: ekte BB-odds og innsats (lagres bare i nettleseren)
 kuponger.html       Kuponger for seg: treff og estimert avkastning (250 kr pr kupong)
 .github/workflows/  daily-model.yml (daglig) + match-odds.yml (hver halvtime)
 data/               today.json, archive/, combo-history.json, coupon-history.json

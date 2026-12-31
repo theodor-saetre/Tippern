@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mine spill — Tippern</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Spline+Sans+Mono:wght@400;500;600&display=swap');
+  :root {
+    --pitch:#0a1f14; --pitch-line:#16311f; --panel:#11271a; --panel-hi:#163420;
+    --chalk:#eef4ec; --chalk-dim:#8ba894; --flare:#d3f85a; --flare-dim:#a4c73f;
+    --warn:#f5a623; --cool:#4aa3d4; --edge:#23492f; --bad:#d4574a;
+  }
+  * { margin:0; padding:0; box-sizing:border-box; }
+  body { font-family:'Archivo',sans-serif; background:var(--pitch);
+    background-image:linear-gradient(rgba(255,255,255,0.015) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,0.015) 1px,transparent 1px);
+    background-size:44px 44px; color:var(--chalk); min-height:100vh; padding:20px; -webkit-font-smoothing:antialiased; }
+  .wrap { max-width:720px; margin:0 auto; }
+  header { display:flex; align-items:baseline; justify-content:space-between; border-bottom:2px solid var(--edge); padding-bottom:16px; margin-bottom:6px; flex-wrap:wrap; gap:8px; }
+  header h1 { font-size:clamp(24px,5vw,36px); font-weight:900; letter-spacing:-0.03em; text-transform:uppercase; line-height:0.9; }
+  header h1 .accent { color:var(--flare); }
+  header .sub { font-family:'Spline Sans Mono',monospace; font-size:12px; color:var(--chalk-dim); text-transform:uppercase; letter-spacing:0.08em; }
+  nav { display:flex; gap:8px; margin:16px 0 24px; flex-wrap:wrap; }
+  nav a { font-family:'Spline Sans Mono',monospace; font-size:12px; background:var(--panel); color:var(--chalk-dim); border:1px solid var(--edge); border-radius:4px; padding:8px 12px; text-decoration:none; transition:all 0.15s; }
+  nav a:hover { border-color:var(--flare-dim); color:var(--chalk); }
+  nav a.active { background:var(--flare); color:var(--pitch); border-color:var(--flare); font-weight:600; }
+  .status-tag { display:inline-block; font-family:'Spline Sans Mono',monospace; font-size:11px; color:var(--warn); border:1px solid var(--warn); border-radius:3px; padding:3px 8px; margin-bottom:20px; letter-spacing:0.05em; }
+  .headline { background:var(--panel); border:1px solid var(--edge); border-radius:10px; padding:24px; text-align:center; margin-bottom:14px; }
+  .headline .num { font-family:'Spline Sans Mono',monospace; font-size:44px; font-weight:700; line-height:1; }
+  .headline .num.pos { color:var(--flare); }
+  .headline .num.neg { color:var(--bad); }
+  .headline .cap { font-size:12px; text-transform:uppercase; letter-spacing:0.08em; color:var(--chalk-dim); margin-top:8px; }
+  .stat-grid { display:grid; grid-template-columns:1fr 1fr 1fr; gap:12px; margin-bottom:20px; }
+  @media (max-width:520px){ .stat-grid{ grid-template-columns:1fr 1fr; } }
+  .stat-box { background:var(--panel); border:1px solid var(--edge); border-radius:10px; padding:16px; text-align:center; }
+  .stat-box .num { font-family:'Spline Sans Mono',monospace; font-size:22px; font-weight:600; color:var(--chalk); line-height:1; }
+  .stat-box .cap { font-size:11px; text-transform:uppercase; letter-spacing:0.06em; color:var(--chalk-dim); margin-top:6px; }
+  .card { background:var(--panel); border:1px solid var(--edge); border-radius:10px; padding:0 18px; margin-bottom:20px; }
+  .row { display:flex; justify-content:space-between; align-items:center; gap:10px; padding:12px 0; border-bottom:1px solid var(--pitch-line); font-size:14px; }
+  .row:last-child { border-bottom:none; }
+  .row .lbl { font-weight:600; }
+  .row .lbl small { display:block; font-family:'Spline Sans Mono',monospace; font-weight:400; font-size:11px; color:var(--chalk-dim); margin-top:2px; }
+  .row .pl { font-family:'Spline Sans Mono',monospace; font-weight:700; font-size:14px; white-space:nowrap; }
+  .row .pl.pos { color:var(--flare); }
+  .row .pl.neg { color:var(--bad); }
+  .empty { font-family:'Spline Sans Mono',monospace; font-size:13px; color:var(--chalk-dim); padding:30px 0; text-align:center; }
+  .disclaimer { margin-top:22px; padding:14px 16px; background:rgba(245,166,35,0.06); border:1px solid rgba(245,166,35,0.25); border-radius:8px; font-size:12px; line-height:1.55; color:#d8c9a8; }
+  .disclaimer b { color:var(--warn); }
+  .btn { font-family:inherit; font-size:12px; background:var(--panel); color:var(--chalk); border:1px solid var(--edge); border-radius:4px; padding:6px 10px; cursor:pointer; margin:0 8px 8px 0; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>Mine<span class="accent"> spill</span></h1>
+    <div class="sub">Ekte odds og innsats</div>
+  </header>
+  <nav>
+    <a href="index.html">Tips</a>
+    <a href="statistikk.html">Statistikk</a>
+    <a href="avkastning.html">Avkastning</a>
+    <a href="kuponger.html">Kuponger</a>
+    <a href="minespill.html" class="active">Mine spill</a>
+  </nav>
+  <div class="status-tag" id="statusTag">● Laster …</div>
+  <div id="stats"></div>
+  <div id="split"></div>
+  <div id="list"></div>
+  <div style="margin-top:14px;">
+    <button type="button" class="btn" id="exp">Last ned sikkerhetskopi</button>
+    <label class="btn">Hent inn kopi <input type="file" id="imp" accept=".json" style="display:none"></label>
+  </div>
+  <div class="disclaimer">
+    <b>Lagres bare i denne nettleseren.</b> Ingen andre ser loggen, men den forsvinner hvis du sletter nettleserdata, og mobil og PC har hver sin. Bruk sikkerhetskopien til å ta vare på den eller flytte den. «Verdi» betyr at prisen du fikk var minst 3 % over markedets. Spill kun for penger du tåler å tape.
+  </div>
+</div>
+<script>
+const KEY = 'spillogg';
+const read = () => { try { return JSON.parse(localStorage.getItem(KEY)) || []; } catch (e) { return []; } };
+const write = a => { try { localStorage.setItem(KEY, JSON.stringify(a)); } catch (e) {} };
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+const kr = n => (n > 0 ? '+' : '') + Math.round(n).toLocaleString('nb-NO') + ' kr';
+const pct = n => (n * 100).toFixed(0) + '%';
+const num = o => Number(o).toFixed(2).replace('.', ',');
+const box = (n, cap) => '<div class="stat-box"><div class="num">' + n + '</div><div class="cap">' + cap + '</div></div>';
+const RES = { '1': (h, a) => h > a, '2': (h, a) => h < a, '1X': (h, a) => h >= a, 'X2': (h, a) => h <= a, '12': (h, a) => h !== a };
+
+const cache = {};
+async function fixturesFor(date) {
+  if (!cache[date]) cache[date] = (async () => {
+    for (const url of ['data/archive/' + encodeURIComponent(date) + '.json', 'data/today.json']) {
+      try { const r = await fetch(url, { cache: 'no-store' }); if (!r.ok) continue; const d = await r.json(); if (d.date === date) return d.fixtures; } catch (e) {}
+    }
+    return [];
+  })();
+  return cache[date];
+}
+
+async function settle(bet) {
+  const fx = await fixturesFor(bet.date);
+  const legs = bet.legs.map(l => {
+    const f = fx.find(x => x.label === l.match);
+    if (!f || !f.result || !RES[l.result]) return { ...l, hit: null };
+    const h = f.result.home, a = f.result.away;
+    return { ...l, score: h + '-' + a, hit: RES[l.result](h, a) && (l.over ? h + a > l.line : h + a < l.line) };
+  });
+  const hit = legs.some(l => l.hit === false) ? false : legs.every(l => l.hit === true) ? true : null;
+  return {
+    ...bet, legs, hit,
+    p: bet.legs.reduce((x, l) => x * l.p, 1),
+    value: bet.legs.reduce((x, l) => x * l.pMarket, 1) * bet.odds - 1 >= 0.03,
+    late: bet.legs.some(l => new Date(bet.loggedAt) > new Date(l.kickoff)),
+    profit: hit === true ? bet.stake * (bet.odds - 1) : hit === false ? -bet.stake : 0,
+  };
+}
+
+async function load() {
+  const all = await Promise.all(read().map(settle));
+  const done = all.filter(b => b.hit !== null);
+  const sum = (a, f) => a.reduce((x, b) => x + f(b), 0);
+  document.getElementById('statusTag').textContent = '● ' + all.length + ' spill logget · ' + (all.length - done.length) + ' venter på resultat';
+  const profit = sum(done, b => b.profit), staked = sum(done, b => b.stake);
+  document.getElementById('stats').innerHTML = done.length
+    ? '<div class="stat-grid">' + box(kr(profit), 'Gevinst / tap') + box((profit >= 0 ? '+' : '') + (profit / staked * 100).toFixed(1) + '%', 'Avkastning') + box(sum(done, b => b.hit ? 1 : 0) + '/' + done.length, 'Traff (ventet ' + sum(done, b => b.p).toFixed(1).replace('.', ',') + ')') + '</div>'
+    : '';
+  const row = (name, a) => a.length ? '<div class="row"><span class="lbl">' + name + '<small>' + a.length + ' spill · ' + sum(a, b => b.hit ? 1 : 0) + ' traff</small></span><span class="res ' + (sum(a, b => b.profit) >= 0 ? 'hit' : 'miss') + '">' + kr(sum(a, b => b.profit)) + '</span></div>' : '';
+  document.getElementById('split').innerHTML = done.length
+    ? '<div class="card">' + row('Enkeltspill', done.filter(b => b.legs.length === 1)) + row('Kuponger', done.filter(b => b.legs.length > 1)) + row('Med verdi', done.filter(b => b.value)) + row('Uten verdi', done.filter(b => !b.value)) + '</div>'
+    : '';
+  document.getElementById('list').innerHTML = all.length
+    ? '<div class="card">' + [...all].reverse().map(b => '<div class="row"><span class="lbl">'
+        + b.legs.map(l => esc(l.home) + ' – ' + esc(l.away) + ': ' + esc(l.bb) + (l.score ? ' (' + l.score + ')' : '')).join('<br>')
+        + '<small>' + esc(b.date) + ' · odds ' + num(b.odds) + ' · ' + Math.round(b.stake) + ' kr · sjanse ' + pct(b.p) + (b.value ? ' · verdi' : '') + (b.late ? ' · logget etter avspark' : '') + '</small></span>'
+        + '<span style="text-align:right"><span class="res ' + (b.hit === true ? 'hit' : b.hit === false ? 'miss' : '') + '">' + (b.hit === null ? 'venter' : kr(b.profit)) + '</span><br><button type="button" class="btn" data-del="' + esc(b.id) + '" style="margin:6px 0 0">Slett</button></span></div>').join('') + '</div>'
+    : '<div class="empty">Ingen spill logget ennå. Trykk «Logg spill» på Tips-siden.</div>';
+}
+
+document.addEventListener('click', e => {
+  const id = e.target.dataset && e.target.dataset.del;
+  if (id && confirm('Slette dette spillet fra loggen?')) { write(read().filter(b => b.id !== id)); load(); }
+});
+document.getElementById('exp').onclick = () => {
+  const a = document.createElement('a');
+  a.href = URL.createObjectURL(new Blob([JSON.stringify(read(), null, 2)], { type: 'application/json' }));
+  a.download = 'mine-spill.json';
+  a.click();
+};
+document.getElementById('imp').onchange = async e => {
+  try {
+    const have = read(), ids = new Set(have.map(b => b.id));
+    const add = JSON.parse(await e.target.files[0].text()).filter(b => b && b.id && !ids.has(b.id) && Array.isArray(b.legs) && b.odds > 1 && b.stake > 0);
+    write(have.concat(add)); load();
+  } catch (err) { document.getElementById('statusTag').textContent = '● Kunne ikke lese fila'; }
+};
+load();
+</script>
+</body>
+</html>

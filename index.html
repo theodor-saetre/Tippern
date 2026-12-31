@@ -53,6 +53,9 @@
   .need { margin-top:10px; display:flex; justify-content:space-between; gap:10px; font-family:'Spline Sans Mono',monospace; font-size:12px; color:var(--chalk-dim); flex-wrap:wrap; }
   .need b { color:var(--flare); font-size:14px; }
   .vin { font-family:'Spline Sans Mono',monospace; font-size:12px; color:var(--chalk-dim); margin-top:8px; }
+  .logbtn { font-family:inherit; font-size:12px; background:var(--panel-hi); color:var(--chalk); border:1px solid var(--edge); border-radius:4px; padding:4px 10px; cursor:pointer; }
+  .logbtn:hover { border-color:var(--flare-dim); }
+  .logmsg { margin-left:8px; color:var(--flare-dim); }
   .vin input { width:80px; background:var(--pitch); color:var(--chalk); border:1px solid var(--edge); border-radius:4px; padding:4px 6px; font-family:inherit; margin:0 8px 0 4px; }
   .tagsafe { font-family:'Spline Sans Mono',monospace; font-size:10px; color:var(--pitch); background:var(--flare); border-radius:3px; padding:2px 6px; margin-left:8px; vertical-align:middle; }
   .tagres { font-family:'Spline Sans Mono',monospace; font-size:10px; color:var(--warn); border:1px solid var(--warn); border-radius:3px; padding:2px 6px; margin-left:8px; vertical-align:middle; }
@@ -74,6 +77,7 @@
     <a href="statistikk.html">Statistikk</a>
     <a href="avkastning.html">Avkastning</a>
     <a href="kuponger.html">Kuponger</a>
+    <a href="minespill.html">Mine spill</a>
   </nav>
   <div class="status-tag" id="statusTag">● Laster …</div>
   <div id="list"></div>
@@ -137,10 +141,33 @@ async function load() {
   bankrollEl.oninput = () => { LS.set('bankroll', bankrollEl.value); document.querySelectorAll('.bbin').forEach(recalc); };
 
   const need = c => (1 + VALUE_MARGIN) / c.pMarket;
+
+  // --- Logg det du faktisk spiller (lagres bare i denne nettleseren, se «Mine spill») ---
+  const bets = {};
+  const toLeg = (f, c) => ({ match: f.label, home: f.homeName || f.home, away: f.awayName || f.away, kickoff: f.kickoff, bb: c.bb, result: c.result, line: c.line, over: c.over, p: c.p, pMarket: c.pMarket != null ? c.pMarket : 1 / c.fair });
+  const logRow = (id, legs, odds) => {
+    bets[id] = legs;
+    return '<div class="vin">' + (odds ? 'BB odds <input id="' + id + '_odds" type="text" inputmode="decimal"> ' : '')
+      + 'Innsats <input id="' + id + '_kr" type="text" inputmode="numeric" placeholder="kr"><button type="button" class="logbtn" data-bet="' + id + '">Logg spill</button><span class="logmsg" id="' + id + '_msg"></span></div>';
+  };
+  document.addEventListener('click', e => {
+    const id = e.target.dataset && e.target.dataset.bet;
+    if (!id || !bets[id]) return;
+    const val = el => parseFloat(String(el ? el.value : '').replace(',', '.'));
+    const oddsEl = document.getElementById(id + '_odds') || document.getElementById(id);
+    const odds = val(oddsEl), stake = val(document.getElementById(id + '_kr')), msg = document.getElementById(id + '_msg');
+    if (!(odds > 1) || !(stake > 0)) { msg.textContent = 'Skriv inn BB-odds og innsats først'; return; }
+    let log = [];
+    try { log = JSON.parse(LS.get('spillogg', '[]')); } catch (err) {}
+    log.push({ id: Date.now() + '-' + Math.random().toString(36).slice(2, 7), loggedAt: new Date().toISOString(), date: data.date, odds, stake, legs: bets[id] });
+    LS.set('spillogg', JSON.stringify(log));
+    msg.textContent = LS.get('spillogg', '').includes(log[log.length - 1].id) ? 'Logget ✓' : 'Kunne ikke lagre (privat vindu?)';
+  });
+
   const inputRow = (f, c, i) => {
     const id = 'bb_' + f.label.replace(/\W/g, '') + '_' + c.key + '_' + i;
     const key = 'bb:' + data.date + ':' + f.label + ':' + c.key;
-    return '<div class="vin">BB odds <input class="bbin" id="' + id + '" type="text" inputmode="decimal" placeholder="' + fmtOdds(c.estBB) + '" value="' + LS.get(key, '') + '" data-out="' + id + '_o" data-pm="' + c.pMarket + '" data-save="' + key + '"><span id="' + id + '_o" class="bbout"></span></div>';
+    return '<div class="vin">BB odds <input class="bbin" id="' + id + '" type="text" inputmode="decimal" placeholder="' + fmtOdds(c.estBB) + '" value="' + LS.get(key, '') + '" data-out="' + id + '_o" data-pm="' + c.pMarket + '" data-save="' + key + '"><span id="' + id + '_o" class="bbout"></span></div>' + logRow(id, [toLeg(f, c)], false);
   };
 
   // Hvorfor dette spillet: markedets forventede mål og over/under side om side
@@ -191,18 +218,19 @@ async function load() {
   });
 
   // --- Kuponger ---
+  let couponNo = 0;
   const couponCard = (cp, title) => {
     const status = cp.hit === true ? '<span class="badge hit">TRAFF</span>' : cp.hit === false ? '<span class="badge miss">BOM</span>' : '';
     const legs = cp.legs.map(l => '<div class="leg"><span>' + l.home + ' – ' + l.away + '<small>' + hhmm(l.kickoff) + ' · ' + l.bb + '</small></span>'
       + '<span class="r">' + fmtPct(l.p) + '<br>BB ca. ' + fmtOdds(l.estBB) + (l.hit === true ? ' ✓' : l.hit === false ? ' ✗' : '') + '</span></div>').join('');
     return '<div class="card kupong"><div class="top"><span class="pick">' + title + status + '</span></div>' + legs
-      + '<div class="sum"><span>Treffsjanse alle ben <b>' + fmtPct(cp.p) + '</b></span><span>Est. BB-odds <b>' + fmtOdds(cp.estOdds) + '</b></span></div></div>';
+      + '<div class="sum"><span>Treffsjanse alle ben <b>' + fmtPct(cp.p) + '</b></span><span>Est. BB-odds <b>' + fmtOdds(cp.estOdds) + '</b></span></div>' + logRow('kup' + (couponNo++), cp.legs.map(l => toLeg(l, l)), true) + '</div>';
   };
   const dk = data.coupon && data.coupon.dagensKombi;
   const cps = (data.coupon && data.coupon.kombikuponger) || [];
   document.getElementById('dagensKombi').innerHTML = dk
     ? couponCard(dk, 'Dagens kupong · ' + dk.legs.length + ' ben')
-    : '<div class="empty">Ingen dagens kupong i dag (trenger minst 3 kamper med 65 %+).</div>';
+    : '<div class="empty">Ingen dagens kupong i dag (trenger minst 2 kamper med 65 %+).</div>';
   document.getElementById('slotKupong').innerHTML = cps.filter(cp => !cp.single)
     .map(cp => couponCard(cp, 'Kl. ' + cp.slot + ' · ' + cp.legs.length + ' ben')).join('');
 }
