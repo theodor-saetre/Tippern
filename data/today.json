@@ -302,10 +302,13 @@
             "estBB": 1.3566018086781502,
             "fair": 1.3985585656475776
           }
-        ]
+        ],
+        "hit": null
       }
     ],
     "dagensKombi": null
   },
-  "oddsUpdatedAt": "2027-01-01T02:56:53.456Z"
+  "oddsUpdatedAt": "2027-01-01T02:56:53.456Z",
+  "resultsChecked": false,
+  "resultsCheckedAt": "2027-01-01T22:30:55.716Z"
 }
