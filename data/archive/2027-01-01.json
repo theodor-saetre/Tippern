@@ -137,7 +137,8 @@
           "pModel": null,
           "edge": 0.014603126948634415,
           "fairMarket": 1.3985585656475776,
-          "estBB": 1.3566018086781502
+          "estBB": 1.3566018086781502,
+          "hit": true
         },
         {
           "key": "1X_u3.5",
@@ -151,7 +152,8 @@
           "pModel": null,
           "edge": 0.02863974127066471,
           "fairMarket": 1.6784892515923024,
-          "estBB": 1.6281345740445334
+          "estBB": 1.6281345740445334,
+          "hit": false
         },
         {
           "key": "1X_o1.5",
@@ -165,7 +167,8 @@
           "pModel": null,
           "edge": -0.025256269724856173,
           "fairMarket": 1.6650022590628697,
-          "estBB": 1.6317022138816122
+          "estBB": 1.6317022138816122,
+          "hit": true
         }
       ],
       "comboFit": {
@@ -190,7 +193,8 @@
         "pModel": null,
         "edge": 0.014603126948634415,
         "fairMarket": 1.3985585656475776,
-        "estBB": 1.3566018086781502
+        "estBB": 1.3566018086781502,
+        "hit": true
       },
       "comboOver": {
         "key": "1X_o1.5",
@@ -233,7 +237,8 @@
           "pModel": null,
           "edge": 0.014603126948634415,
           "fairMarket": 1.3985585656475776,
-          "estBB": 1.3566018086781502
+          "estBB": 1.3566018086781502,
+          "hit": true
         },
         {
           "key": "1X_u3.5",
@@ -247,7 +252,8 @@
           "pModel": null,
           "edge": 0.02863974127066471,
           "fairMarket": 1.6784892515923024,
-          "estBB": 1.6281345740445334
+          "estBB": 1.6281345740445334,
+          "hit": false
         },
         {
           "key": "1X_o1.5",
@@ -261,7 +267,8 @@
           "pModel": null,
           "edge": -0.025256269724856173,
           "fairMarket": 1.6650022590628697,
-          "estBB": 1.6317022138816122
+          "estBB": 1.6317022138816122,
+          "hit": true
         },
         {
           "key": "12_o1.5",
@@ -275,10 +282,29 @@
           "pModel": null,
           "edge": -0.03307840410712004,
           "fairMarket": 1.8021907345306603,
-          "estBB": 1.766146919840047
+          "estBB": 1.766146919840047,
+          "hit": true
         }
       ],
-      "pickedAt": "2027-01-01T02:56:53.444Z"
+      "pickedAt": "2027-01-01T02:56:53.444Z",
+      "result": {
+        "home": 3,
+        "away": 1
+      },
+      "outcomes": {
+        "pHome": true,
+        "pDraw": false,
+        "pAway": false,
+        "dcHD": true,
+        "dcAD": false,
+        "o15": true,
+        "o25": true,
+        "o35": true,
+        "o45": false,
+        "u35": false,
+        "u45": true,
+        "btts": true
+      }
     }
   ],
   "coupon": {
@@ -300,15 +326,16 @@
             "bb": "1X og Under 4,5",
             "p": 0.7254634534942342,
             "estBB": 1.3566018086781502,
-            "fair": 1.3985585656475776
+            "fair": 1.3985585656475776,
+            "hit": true
           }
         ],
-        "hit": null
+        "hit": true
       }
     ],
     "dagensKombi": null
   },
   "oddsUpdatedAt": "2027-01-01T02:56:53.456Z",
-  "resultsChecked": false,
-  "resultsCheckedAt": "2027-01-01T22:30:55.716Z"
+  "resultsChecked": true,
+  "resultsCheckedAt": "2027-01-02T03:01:22.406Z"
 }

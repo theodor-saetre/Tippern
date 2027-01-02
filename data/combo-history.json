@@ -5221,5 +5221,44 @@
         "hit": true
       }
     ]
+  },
+  {
+    "date": "2027-01-01",
+    "match": "LEE–EVE",
+    "pick": "Leeds United FC eller uavgjort + Under 4,5 mål",
+    "bb": "1X og Under 4,5",
+    "p": 0.7254634534942342,
+    "estOdds": 1.36,
+    "fair": 1.4,
+    "edge": 0.015,
+    "hit": true,
+    "score": "3-1",
+    "draws10": 3,
+    "alts": [
+      {
+        "key": "1X_u4.5",
+        "p": 0.725,
+        "fair": 1.4,
+        "hit": true
+      },
+      {
+        "key": "1X_u3.5",
+        "p": 0.613,
+        "fair": 1.68,
+        "hit": false
+      },
+      {
+        "key": "1X_o1.5",
+        "p": 0.585,
+        "fair": 1.67,
+        "hit": true
+      },
+      {
+        "key": "12_o1.5",
+        "p": 0.537,
+        "fair": 1.8,
+        "hit": true
+      }
+    ]
   }
 ]
